@@ -16,8 +16,8 @@
       "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
       "tipo": "Programa",
       "ano": "2020",
-      "n": 1618,
-      "pub": 905,
+      "n": 1653,
+      "pub": 932,
       "funcoes": [
         "EXTENSIONISTA",
         "MONITOR(A)"
@@ -27,17 +27,10 @@
   "atividades": [
     {
       "ano": "2020",
-      "atividade_id": "22293",
+      "atividade_id": "22295",
       "acao_id": "3140",
-      "atividade": "Marketing Digital do Lampex",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "20333",
-      "acao_id": "3140",
-      "atividade": "Monitoria de Matemática e Programação 2025/01",
-      "pub": 24
+      "atividade": "Atendimentos Personalizados e Monitorias de Extensão Tecnológica - área de Programação e Desenvolvimento",
+      "pub": 17
     },
     {
       "ano": "2020",
@@ -48,10 +41,17 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "22295",
+      "atividade_id": "20333",
       "acao_id": "3140",
-      "atividade": "Atendimentos Personalizados e Monitorias de Extensão Tecnológica - área de Programação e Desenvolvimento",
-      "pub": 17
+      "atividade": "Monitoria de Matemática e Programação 2025/01",
+      "pub": 24
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "22293",
+      "acao_id": "3140",
+      "atividade": "Marketing Digital do Lampex",
+      "pub": 0
     }
   ],
   "imp_coord": 0,
@@ -65,8 +65,18 @@
   ],
   "colaboradores": [
     {
+      "nome": "Ronaldo Aparecida Marques",
+      "slug": "ronaldo-aparecida-marques",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Emmanuel Marques Silva",
       "slug": "emmanuel-marques-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Bruno Cardoso Coutinho",
+      "slug": "bruno-cardoso-coutinho",
       "acoes_comuns": 1
     },
     {
@@ -97,11 +107,6 @@
     {
       "nome": "Adelson Pereira do Nascimento",
       "slug": "adelson-pereira-do-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Bruno Cardoso Coutinho",
-      "slug": "bruno-cardoso-coutinho",
       "acoes_comuns": 1
     },
     {
@@ -272,11 +277,6 @@
     {
       "nome": "Eglalciane de Lyrio Tongo",
       "slug": "eglalciane-de-lyrio-tongo",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ronaldo Aparecida Marques",
-      "slug": "ronaldo-aparecida-marques",
       "acoes_comuns": 1
     },
     {
@@ -882,6 +882,11 @@
     {
       "nome": "Vinicius Prata Lima",
       "slug": "vinicius-prata-lima",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Edilson Luiz do Nascimento",
+      "slug": "edilson-luiz-do-nascimento",
       "acoes_comuns": 1
     }
   ]

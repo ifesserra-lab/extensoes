@@ -5,7 +5,7 @@
   "acao_id": "3140",
   "acao_titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
   "processo": "23158.001185/2020-56",
-  "coordenador_acao": "Emmanuel Marques Silva",
+  "coordenador_acao": "Ronaldo Aparecida Marques",
   "publico_alvo": {
     "total": 2,
     "aprovados": 2,
@@ -15,6 +15,31 @@
     }
   },
   "equipe_execucao": [
+    {
+      "nome": "Ronaldo Aparecida Marques",
+      "funcao": "COORDENADOR(A)",
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "funcao": "COORDENADOR(A) ADJUNTO(A)",
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Ronaldo Aparecida Marques",
+      "funcao": "COORDENADOR(A) ADJUNTO(A)",
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Bruno Cardoso Coutinho",
+      "funcao": "COORDENADOR(A) ADJUNTO(A)",
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "funcao": "COORDENADOR(A)",
+      "vinculo": "Servidor"
+    },
     {
       "nome": "Anna Clara dos Santos Vieira",
       "funcao": "ALUNO(A) BOLSISTA",

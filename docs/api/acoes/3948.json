@@ -14,8 +14,40 @@
   "Data de cadastro": "14/07/2022",
   "Resumo": "Esta proposta de atividade complementar ao ensino consiste no oferecimento de encontros semanais aos estudantes dos cursos técnicos integrados ao Ensino Médio abordando tópicos da área de Matemática não totalmente contemplados no currículo escolar dos estudantes, seja em sua variedade e/ou profundidade.",
   "Campus": "Serra",
-  "total_participacoes": 0,
-  "publico_alvo_total": 0,
-  "atividades": [],
-  "equipe_execucao": []
+  "total_participacoes": 42,
+  "publico_alvo_total": 39,
+  "atividades": [
+    {
+      "atividade_id": "13757",
+      "numero": "001",
+      "atividade": "PEAM – Programa de Estudos Avançados em Matemática",
+      "publico": 39,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 3
+    }
+  ],
+  "equipe_execucao": [
+    {
+      "nome": "Gabriel Nazarh Aprahamian de Oliveira Romão",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Convidado"
+    },
+    {
+      "nome": "Leandro Moreira Vieira",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Convidado"
+    },
+    {
+      "nome": "Paulo Cezar Camargo Guedes",
+      "funcoes": [
+        "COORDENADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    }
+  ]
 }

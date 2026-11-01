@@ -1,0 +1,24 @@
+{
+  "atividade_id": "23020",
+  "numero": "001",
+  "atividade": "Oficina de Redação",
+  "acao_id": "6336",
+  "acao_titulo": "Oficina de Redação",
+  "processo": "23158.002256/2026-19",
+  "coordenador_acao": "Marta Talitha Carvalho Freire Mendes",
+  "publico_alvo": {
+    "total": 18,
+    "aprovados": 0,
+    "certificados": 0,
+    "situacao": {
+      "CURSANDO": 18
+    }
+  },
+  "equipe_execucao": [
+    {
+      "nome": "Ryan Gabriel Freitas Sena",
+      "funcao": "ORGANIZADOR(A)",
+      "vinculo": "Aluno"
+    }
+  ]
+}

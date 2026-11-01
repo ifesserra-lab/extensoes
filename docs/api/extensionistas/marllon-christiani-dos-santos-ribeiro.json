@@ -17,8 +17,8 @@
       "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
       "tipo": "Programa",
       "ano": "2020",
-      "n": 1618,
-      "pub": 905,
+      "n": 1653,
+      "pub": 932,
       "funcoes": [
         "ALUNO(A) BOLSISTA",
         "APOIO TÉCNICO",
@@ -29,41 +29,6 @@
   "atividades": [
     {
       "ano": "2020",
-      "atividade_id": "18018",
-      "acao_id": "3140",
-      "atividade": "Minicurso de Informática Básica – Módulo II",
-      "pub": 7
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "18019",
-      "acao_id": "3140",
-      "atividade": "Produção de Material de Apoio Pedagógico para os Minicursos do Lampex na Edição 2023-2024",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "19902",
-      "acao_id": "3140",
-      "atividade": "Atendimento personalizado à comunidade através de monitorias",
-      "pub": 3
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "19901",
-      "acao_id": "3140",
-      "atividade": "Jogo do Projeto de Extensão do Hucam - Ufes",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "19899",
-      "acao_id": "3140",
-      "atividade": "Site Responsivo Institucional do InovaSerra (Produto)",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
       "atividade_id": "19898",
       "acao_id": "3140",
       "atividade": "Site Institucional da Associação Shalom",
@@ -71,9 +36,9 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "20335",
+      "atividade_id": "18019",
       "acao_id": "3140",
-      "atividade": "Manutenção do Site Institucional da Associação Shalom",
+      "atividade": "Produção de Material de Apoio Pedagógico para os Minicursos do Lampex na Edição 2023-2024",
       "pub": 0
     },
     {
@@ -85,6 +50,13 @@
     },
     {
       "ano": "2020",
+      "atividade_id": "19902",
+      "acao_id": "3140",
+      "atividade": "Atendimento personalizado à comunidade através de monitorias",
+      "pub": 3
+    },
+    {
+      "ano": "2020",
       "atividade_id": "20334",
       "acao_id": "3140",
       "atividade": "Workshop de Inteligência Artificial na Semana da Engenharia",
@@ -92,9 +64,37 @@
     },
     {
       "ano": "2020",
+      "atividade_id": "20335",
+      "acao_id": "3140",
+      "atividade": "Manutenção do Site Institucional da Associação Shalom",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "18018",
+      "acao_id": "3140",
+      "atividade": "Minicurso de Informática Básica – Módulo II",
+      "pub": 7
+    },
+    {
+      "ano": "2020",
       "atividade_id": "19900",
       "acao_id": "3140",
       "atividade": "Apresentação do Lampex na Jornada de Integração do Ifes",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "19899",
+      "acao_id": "3140",
+      "atividade": "Site Responsivo Institucional do InovaSerra (Produto)",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "19901",
+      "acao_id": "3140",
+      "atividade": "Jogo do Projeto de Extensão do Hucam - Ufes",
       "pub": 0
     }
   ],
@@ -109,8 +109,18 @@
   ],
   "colaboradores": [
     {
+      "nome": "Ronaldo Aparecida Marques",
+      "slug": "ronaldo-aparecida-marques",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Emmanuel Marques Silva",
       "slug": "emmanuel-marques-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Bruno Cardoso Coutinho",
+      "slug": "bruno-cardoso-coutinho",
       "acoes_comuns": 1
     },
     {
@@ -136,11 +146,6 @@
     {
       "nome": "Adelson Pereira do Nascimento",
       "slug": "adelson-pereira-do-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Bruno Cardoso Coutinho",
-      "slug": "bruno-cardoso-coutinho",
       "acoes_comuns": 1
     },
     {
@@ -311,11 +316,6 @@
     {
       "nome": "Eglalciane de Lyrio Tongo",
       "slug": "eglalciane-de-lyrio-tongo",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ronaldo Aparecida Marques",
-      "slug": "ronaldo-aparecida-marques",
       "acoes_comuns": 1
     },
     {
@@ -926,6 +926,11 @@
     {
       "nome": "Vinicius Prata Lima",
       "slug": "vinicius-prata-lima",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Edilson Luiz do Nascimento",
+      "slug": "edilson-luiz-do-nascimento",
       "acoes_comuns": 1
     }
   ]
