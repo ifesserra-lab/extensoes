@@ -16,8 +16,8 @@
       "titulo": "ISA SHOW ES 2014 - XIII Seminário e Exposição de Instrumentação, Sistemas, Elétrica e Automação",
       "tipo": "Evento",
       "ano": "2014",
-      "n": 17,
-      "pub": 17
+      "n": 0,
+      "pub": 0
     },
     {
       "acao_id": "466",
@@ -68,13 +68,13 @@
       "pub": 3
     }
   ],
-  "imp_coord": 17,
+  "imp_coord": 0,
   "imp_eq": 18,
-  "impacto": 35,
+  "impacto": 18,
   "temas": [
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 3
+      "n": 2
     }
   ],
   "colaboradores": [

@@ -4,8 +4,7 @@
   "resumo_ia": null,
   "anos": [
     "2015",
-    "2017",
-    "2018"
+    "2017"
   ],
   "funcoes": [
     "COORDENADOR(A)",
@@ -20,17 +19,6 @@
       "ano": "2017",
       "n": 220,
       "pub": 126,
-      "funcoes": [
-        "COORDENADOR(A)"
-      ]
-    },
-    {
-      "acao_id": "1883",
-      "titulo": "Inova Serra",
-      "tipo": "Programa",
-      "ano": "2018",
-      "n": 6,
-      "pub": 0,
       "funcoes": [
         "COORDENADOR(A)"
       ]
@@ -56,13 +44,6 @@
       "pub": 0
     },
     {
-      "ano": "2018",
-      "atividade_id": "5921",
-      "acao_id": "1883",
-      "atividade": "Inova Serra",
-      "pub": 0
-    },
-    {
       "ano": "2015",
       "atividade_id": "1271",
       "acao_id": "569",
@@ -76,7 +57,7 @@
   "temas": [
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 2
+      "n": 1
     },
     {
       "tema": "Robótica e cultura maker",
@@ -87,17 +68,12 @@
     {
       "nome": "Emmanuel Marques Silva",
       "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 3
+      "acoes_comuns": 2
     },
     {
       "nome": "Francisco José Casarim Rapchan",
       "slug": "francisco-jose-casarim-rapchan",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Gilmar Luiz Vassoler",
-      "slug": "gilmar-luiz-vassoler",
-      "acoes_comuns": 2
+      "acoes_comuns": 1
     },
     {
       "nome": "Jennifer Gonçalves do Amaral",
@@ -185,6 +161,11 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Gilmar Luiz Vassoler",
+      "slug": "gilmar-luiz-vassoler",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Roberto Inhance",
       "slug": "roberto-inhance",
       "acoes_comuns": 1
@@ -252,16 +233,6 @@
     {
       "nome": "Daniel Arrais",
       "slug": "daniel-arrais",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Suely Ferreira Augusto",
-      "slug": "suely-ferreira-augusto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "José Geraldo das Neves Orlandi",
-      "slug": "jose-geraldo-das-neves-orlandi",
       "acoes_comuns": 1
     },
     {

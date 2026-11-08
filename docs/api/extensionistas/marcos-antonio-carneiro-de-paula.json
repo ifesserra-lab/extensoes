@@ -7,11 +7,23 @@
     "2019"
   ],
   "funcoes": [
+    "ALUNO(A) BOLSISTA",
     "ALUNO(A) VOLUNTARIO",
     "PALESTRANTE"
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
+    {
+      "acao_id": "2285",
+      "titulo": "ES Na Palma da Mão: Uma Plataforma baseado em serviços para Cidades Humanas, Inteligentes e Sustentáveis",
+      "tipo": "Projeto",
+      "ano": "2019",
+      "n": 12,
+      "pub": 0,
+      "funcoes": [
+        "ALUNO(A) BOLSISTA"
+      ]
+    },
     {
       "acao_id": "2786",
       "titulo": "My Pay: Um ERP em nuvem para foodtrucks",
@@ -38,6 +50,13 @@
   "atividades": [
     {
       "ano": "2019",
+      "atividade_id": "7822",
+      "acao_id": "2285",
+      "atividade": "ES Na Palma da Mão: Uma Plataforma baseado em serviços para Cidades Humanas, Inteligentes e Sustentáveis",
+      "pub": 0
+    },
+    {
+      "ano": "2019",
       "atividade_id": "9580",
       "acao_id": "2786",
       "atividade": "My Pay: Um ERP em nuvem para foodtrucks",
@@ -58,12 +77,56 @@
     {
       "tema": "Empreendedorismo e incubação",
       "n": 2
+    },
+    {
+      "tema": "Software, dados e sistemas",
+      "n": 1
     }
   ],
   "colaboradores": [
     {
       "nome": "Felipe Frechiani de Oliveira",
       "slug": "felipe-frechiani-de-oliveira",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Tarcisio Bruni Rangel",
+      "slug": "tarcisio-bruni-rangel",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Icaro Duarte Gavazza Lima",
+      "slug": "icaro-duarte-gavazza-lima",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Gary Moura da Silva",
+      "slug": "gary-moura-da-silva",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Lucas Gomes Flegler",
+      "slug": "lucas-gomes-flegler",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "David Pantaleão Vilaça",
+      "slug": "david-pantaleao-vilaca",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Paulo Ricardo Viana Ferreira",
+      "slug": "paulo-ricardo-viana-ferreira",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Matheus Kleber Rodrigues Barbosa",
+      "slug": "matheus-kleber-rodrigues-barbosa",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Paulo Sérgio dos Santos Júnior",
+      "slug": "paulo-sergio-dos-santos-junior",
       "acoes_comuns": 2
     },
     {
@@ -82,9 +145,9 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Tarcisio Bruni Rangel",
-      "slug": "tarcisio-bruni-rangel",
-      "acoes_comuns": 2
+      "nome": "David de Moura Marques",
+      "slug": "david-de-moura-marques",
+      "acoes_comuns": 1
     },
     {
       "nome": "Vinicius Freitas Rocha",
@@ -127,11 +190,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Paulo Ricardo Viana Ferreira",
-      "slug": "paulo-ricardo-viana-ferreira",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Andreângelo da Paixão Patuzzo",
       "slug": "andreangelo-da-paixao-patuzzo",
       "acoes_comuns": 1
@@ -154,26 +212,6 @@
     {
       "nome": "Renato de Sant'anna Lopes",
       "slug": "renato-de-sant-anna-lopes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "David Pantaleão Vilaça",
-      "slug": "david-pantaleao-vilaca",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Matheus Kleber Rodrigues Barbosa",
-      "slug": "matheus-kleber-rodrigues-barbosa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lucas Gomes Flegler",
-      "slug": "lucas-gomes-flegler",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gary Moura da Silva",
-      "slug": "gary-moura-da-silva",
       "acoes_comuns": 1
     },
     {
@@ -287,11 +325,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Paulo Sérgio dos Santos Júnior",
-      "slug": "paulo-sergio-dos-santos-junior",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Rodrigo Fernandes Calhau",
       "slug": "rodrigo-fernandes-calhau",
       "acoes_comuns": 1
@@ -304,11 +337,6 @@
     {
       "nome": "Magno Macedo de Oliveira",
       "slug": "magno-macedo-de-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Icaro Duarte Gavazza Lima",
-      "slug": "icaro-duarte-gavazza-lima",
       "acoes_comuns": 1
     },
     {

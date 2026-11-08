@@ -5,7 +5,7 @@
   "acao_id": "3422",
   "acao_titulo": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
   "processo": "23158.001821/2021-50",
-  "coordenador_acao": "Victorio Albani de Carvalho",
+  "coordenador_acao": "Rodrigo Fernandes Calhau",
   "publico_alvo": {
     "total": 0,
     "aprovados": 0,
@@ -13,6 +13,11 @@
     "situacao": {}
   },
   "equipe_execucao": [
+    {
+      "nome": "Rodrigo Fernandes Calhau",
+      "funcao": "COORDENADOR(A)",
+      "vinculo": "Servidor"
+    },
     {
       "nome": "Victorio Albani de Carvalho",
       "funcao": "COORDENADOR(A)",

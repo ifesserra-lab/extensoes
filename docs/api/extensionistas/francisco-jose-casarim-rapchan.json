@@ -31,7 +31,7 @@
       "titulo": "Inova Serra",
       "tipo": "Programa",
       "ano": "2018",
-      "n": 6,
+      "n": 0,
       "pub": 0
     },
     {
@@ -76,17 +76,6 @@
       ]
     },
     {
-      "acao_id": "1883",
-      "titulo": "Inova Serra",
-      "tipo": "Programa",
-      "ano": "2018",
-      "n": 6,
-      "pub": 0,
-      "funcoes": [
-        "COORDENADOR(A)"
-      ]
-    },
-    {
       "acao_id": "3423",
       "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
       "tipo": "Programa",
@@ -124,17 +113,17 @@
   "atividades": [
     {
       "ano": "2017",
-      "atividade_id": "3053",
-      "acao_id": "1116",
-      "atividade": "Programa Local Núcleo Incubador Campus Serra – NIS",
-      "pub": 0
-    },
-    {
-      "ano": "2017",
       "atividade_id": "10997",
       "acao_id": "1116",
       "atividade": "Capacitação em \"Modelagem de Novos Negócios\"",
       "pub": 24
+    },
+    {
+      "ano": "2017",
+      "atividade_id": "3053",
+      "acao_id": "1116",
+      "atividade": "Programa Local Núcleo Incubador Campus Serra – NIS",
+      "pub": 0
     },
     {
       "ano": "2017",
@@ -144,11 +133,11 @@
       "pub": 9
     },
     {
-      "ano": "2018",
-      "atividade_id": "5921",
-      "acao_id": "1883",
-      "atividade": "Inova Serra",
-      "pub": 0
+      "ano": "2021",
+      "atividade_id": "19841",
+      "acao_id": "3423",
+      "atividade": "Inovação e seus Ecossistemas: uma visão panorâmica",
+      "pub": 101
     },
     {
       "ano": "2021",
@@ -156,13 +145,6 @@
       "acao_id": "3423",
       "atividade": "Inovação e seus Ecossistemas: uma visão panorâmica",
       "pub": 40
-    },
-    {
-      "ano": "2021",
-      "atividade_id": "19841",
-      "acao_id": "3423",
-      "atividade": "Inovação e seus Ecossistemas: uma visão panorâmica",
-      "pub": 101
     },
     {
       "ano": "2021",
@@ -192,7 +174,7 @@
   "temas": [
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 7
+      "n": 5
     },
     {
       "tema": "Robótica e cultura maker",
@@ -206,18 +188,8 @@
       "acoes_comuns": 4
     },
     {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 3
-    },
-    {
       "nome": "Karin Satie Komati",
       "slug": "karin-satie-komati",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Gilmar Luiz Vassoler",
-      "slug": "gilmar-luiz-vassoler",
       "acoes_comuns": 3
     },
     {
@@ -226,8 +198,8 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Elton Siqueira Moura",
-      "slug": "elton-siqueira-moura",
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
       "acoes_comuns": 2
     },
     {
@@ -258,6 +230,11 @@
     {
       "nome": "Dirceu Soares Júnior",
       "slug": "dirceu-soares-junior",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Gilmar Luiz Vassoler",
+      "slug": "gilmar-luiz-vassoler",
       "acoes_comuns": 2
     },
     {
@@ -294,6 +271,11 @@
       "nome": "Rosiane Ribeiro Rocha",
       "slug": "rosiane-ribeiro-rocha",
       "acoes_comuns": 2
+    },
+    {
+      "nome": "Elton Siqueira Moura",
+      "slug": "elton-siqueira-moura",
+      "acoes_comuns": 1
     },
     {
       "nome": "Jennifer Gonçalves do Amaral",
@@ -453,16 +435,6 @@
     {
       "nome": "Erley Crevelin Valentim",
       "slug": "erley-crevelin-valentim",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Suely Ferreira Augusto",
-      "slug": "suely-ferreira-augusto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "José Geraldo das Neves Orlandi",
-      "slug": "jose-geraldo-das-neves-orlandi",
       "acoes_comuns": 1
     },
     {

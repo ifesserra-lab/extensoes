@@ -8,6 +8,7 @@
     "2022"
   ],
   "funcoes": [
+    "ALUNO(A) BOLSISTA",
     "ALUNO(A) EM ATIVIDADE CURRICULAR",
     "ALUNO(A) VOLUNTARIO",
     "MONITOR(A)"
@@ -34,6 +35,17 @@
       "pub": 152,
       "funcoes": [
         "ALUNO(A) EM ATIVIDADE CURRICULAR"
+      ]
+    },
+    {
+      "acao_id": "3643",
+      "titulo": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
+      "tipo": "Projeto",
+      "ano": "2022",
+      "n": 15,
+      "pub": 10,
+      "funcoes": [
+        "ALUNO(A) BOLSISTA"
       ]
     },
     {
@@ -72,6 +84,13 @@
     },
     {
       "ano": "2022",
+      "atividade_id": "12942",
+      "acao_id": "3643",
+      "atividade": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
+      "pub": 7
+    },
+    {
+      "ano": "2022",
       "atividade_id": "14475",
       "acao_id": "4210",
       "atividade": "Operador de Computador",
@@ -79,8 +98,8 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 35,
-  "impacto": 35,
+  "imp_eq": 42,
+  "impacto": 42,
   "temas": [
     {
       "tema": "Mulheres e inclusão",
@@ -91,11 +110,20 @@
       "n": 1
     },
     {
+      "tema": "Software, dados e sistemas",
+      "n": 1
+    },
+    {
       "tema": "Cultura e arte",
       "n": 1
     }
   ],
   "colaboradores": [
+    {
+      "nome": "Adelson Pereira do Nascimento",
+      "slug": "adelson-pereira-do-nascimento",
+      "acoes_comuns": 2
+    },
     {
       "nome": "Giordana dos Santos Sperandio",
       "slug": "giordana-dos-santos-sperandio",
@@ -232,11 +260,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Adelson Pereira do Nascimento",
-      "slug": "adelson-pereira-do-nascimento",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Vinicius da Hora Corte",
       "slug": "vinicius-da-hora-corte",
       "acoes_comuns": 1
@@ -329,6 +352,11 @@
     {
       "nome": "Laisa Bernabe do Carmo",
       "slug": "laisa-bernabe-do-carmo",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marlon de Oliveira Silva",
+      "slug": "marlon-de-oliveira-silva",
       "acoes_comuns": 1
     },
     {

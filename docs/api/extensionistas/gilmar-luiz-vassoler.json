@@ -4,12 +4,10 @@
   "resumo_ia": null,
   "anos": [
     "2016",
-    "2017",
-    "2018"
+    "2017"
   ],
   "funcoes": [
     "AVALIADOR(A)",
-    "COLABORADOR(A)",
     "COORDENADOR(A) ADJUNTO(A)",
     "MEMBRO DE COMITÊ GESTOR",
     "ORGANIZADOR(A)"
@@ -49,17 +47,6 @@
       ]
     },
     {
-      "acao_id": "1883",
-      "titulo": "Inova Serra",
-      "tipo": "Programa",
-      "ano": "2018",
-      "n": 6,
-      "pub": 0,
-      "funcoes": [
-        "COLABORADOR(A)"
-      ]
-    },
-    {
       "acao_id": "730",
       "titulo": "Câmara de Assessoramento em Gestão e Tecnologia do Núcleo Incubador do campus Serra do Ifes",
       "tipo": "Projeto",
@@ -74,9 +61,9 @@
   "atividades": [
     {
       "ano": "2017",
-      "atividade_id": "11585",
+      "atividade_id": "3049",
       "acao_id": "1116",
-      "atividade": "Membro do Comtê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
+      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
     },
     {
@@ -88,16 +75,16 @@
     },
     {
       "ano": "2017",
-      "atividade_id": "11584",
+      "atividade_id": "11585",
       "acao_id": "1116",
       "atividade": "Membro do Comtê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
     },
     {
       "ano": "2017",
-      "atividade_id": "3049",
+      "atividade_id": "11584",
       "acao_id": "1116",
-      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
+      "atividade": "Membro do Comtê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
     },
     {
@@ -115,13 +102,6 @@
       "pub": 15
     },
     {
-      "ano": "2018",
-      "atividade_id": "5921",
-      "acao_id": "1883",
-      "atividade": "Inova Serra",
-      "pub": 0
-    },
-    {
       "ano": "2016",
       "atividade_id": "1610",
       "acao_id": "730",
@@ -135,18 +115,13 @@
   "temas": [
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 5
+      "n": 4
     }
   ],
   "colaboradores": [
     {
       "nome": "Emmanuel Marques Silva",
       "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 4
-    },
-    {
-      "nome": "Francisco José Casarim Rapchan",
-      "slug": "francisco-jose-casarim-rapchan",
       "acoes_comuns": 3
     },
     {
@@ -160,8 +135,8 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Elton Siqueira Moura",
-      "slug": "elton-siqueira-moura",
+      "nome": "Francisco José Casarim Rapchan",
+      "slug": "francisco-jose-casarim-rapchan",
       "acoes_comuns": 2
     },
     {
@@ -205,9 +180,9 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "José Geraldo das Neves Orlandi",
-      "slug": "jose-geraldo-das-neves-orlandi",
-      "acoes_comuns": 2
+      "nome": "Elton Siqueira Moura",
+      "slug": "elton-siqueira-moura",
+      "acoes_comuns": 1
     },
     {
       "nome": "Jennifer Gonçalves do Amaral",
@@ -495,8 +470,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Suely Ferreira Augusto",
-      "slug": "suely-ferreira-augusto",
+      "nome": "José Geraldo das Neves Orlandi",
+      "slug": "jose-geraldo-das-neves-orlandi",
       "acoes_comuns": 1
     },
     {

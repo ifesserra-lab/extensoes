@@ -29,13 +29,6 @@
   "atividades": [
     {
       "ano": "2019",
-      "atividade_id": "10567",
-      "acao_id": "2505",
-      "atividade": "Oficina Especializada de Direção de Arte",
-      "pub": 5
-    },
-    {
-      "ano": "2019",
       "atividade_id": "10563",
       "acao_id": "2505",
       "atividade": "Oficina Especializada de Direção",
@@ -50,6 +43,13 @@
     },
     {
       "ano": "2019",
+      "atividade_id": "10568",
+      "acao_id": "2505",
+      "atividade": "Ateliê de Produção Audiovisual",
+      "pub": 12
+    },
+    {
+      "ano": "2019",
       "atividade_id": "10561",
       "acao_id": "2505",
       "atividade": "Oficina Especializada de Roteiro",
@@ -57,10 +57,10 @@
     },
     {
       "ano": "2019",
-      "atividade_id": "10568",
+      "atividade_id": "10567",
       "acao_id": "2505",
-      "atividade": "Ateliê de Produção Audiovisual",
-      "pub": 12
+      "atividade": "Oficina Especializada de Direção de Arte",
+      "pub": 5
     }
   ],
   "imp_coord": 0,

@@ -28,8 +28,8 @@
       "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
       "tipo": "Curso",
       "ano": "2019",
-      "n": 0,
-      "pub": 0
+      "n": 13,
+      "pub": 6
     },
     {
       "acao_id": "2931",
@@ -44,11 +44,22 @@
       "titulo": "Tutoria de Estudos Orientados em Matemática Nº 01/2014",
       "tipo": "Curso",
       "ano": "2015",
-      "n": 0,
-      "pub": 0
+      "n": 38,
+      "pub": 38
     }
   ],
   "participacoes_equipe": [
+    {
+      "acao_id": "1633",
+      "titulo": "Mulheres na Ciência",
+      "tipo": "Projeto",
+      "ano": "2018",
+      "n": 21,
+      "pub": 11,
+      "funcoes": [
+        "PROFESSOR(A)"
+      ]
+    },
     {
       "acao_id": "2082",
       "titulo": "Mulheres na Ciência",
@@ -67,6 +78,17 @@
       "ano": "2019",
       "n": 19,
       "pub": 5,
+      "funcoes": [
+        "COORDENADOR(A)"
+      ]
+    },
+    {
+      "acao_id": "2773",
+      "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "tipo": "Curso",
+      "ano": "2019",
+      "n": 13,
+      "pub": 6,
       "funcoes": [
         "COORDENADOR(A)"
       ]
@@ -97,6 +119,13 @@
   "atividades": [
     {
       "ano": "2018",
+      "atividade_id": "5158",
+      "acao_id": "1633",
+      "atividade": "Mulheres na Ciência",
+      "pub": 11
+    },
+    {
+      "ano": "2018",
       "atividade_id": "6873",
       "acao_id": "2082",
       "atividade": "Mulheres na Ciência",
@@ -108,6 +137,13 @@
       "acao_id": "2675",
       "atividade": "Tutoria de Estudos Orientados: Compartilhando Saberes",
       "pub": 5
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "9562",
+      "acao_id": "2773",
+      "atividade": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "pub": 6
     },
     {
       "ano": "2023",
@@ -124,20 +160,44 @@
       "pub": 24
     }
   ],
-  "imp_coord": 5,
-  "imp_eq": 55,
-  "impacto": 60,
+  "imp_coord": 49,
+  "imp_eq": 66,
+  "impacto": 115,
   "temas": [
     {
       "tema": "Mulheres e inclusão",
-      "n": 5
+      "n": 7
+    },
+    {
+      "tema": "Escola e formação de professores",
+      "n": 2
     }
   ],
   "colaboradores": [
     {
       "nome": "Tatiane Policário Chagas",
       "slug": "tatiane-policario-chagas",
-      "acoes_comuns": 4
+      "acoes_comuns": 5
+    },
+    {
+      "nome": "Alessandra Aguiar Vilarinho",
+      "slug": "alessandra-aguiar-vilarinho",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Giordana dos Santos Sperandio",
+      "slug": "giordana-dos-santos-sperandio",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Adriana Padua Lovatte",
+      "slug": "adriana-padua-lovatte",
+      "acoes_comuns": 2
     },
     {
       "nome": "Ana Rúbia Ramos Vicente",
@@ -145,13 +205,8 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Alessandra Aguiar Vilarinho",
-      "slug": "alessandra-aguiar-vilarinho",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 2
     },
     {
@@ -160,18 +215,33 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Giordana dos Santos Sperandio",
-      "slug": "giordana-dos-santos-sperandio",
+      "nome": "Ingrid de Lima Pella",
+      "slug": "ingrid-de-lima-pella",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Sophia Holzmeister Simon",
+      "slug": "sophia-holzmeister-simon",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Bianca Rodrigues Tinoco",
+      "slug": "bianca-rodrigues-tinoco",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Fabio de Oliveira Lima",
+      "slug": "fabio-de-oliveira-lima",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Geovane de Araujo Ceolin",
+      "slug": "geovane-de-araujo-ceolin",
       "acoes_comuns": 1
     },
     {
       "nome": "Éllen Oliveira Silva Neves",
       "slug": "ellen-oliveira-silva-neves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 1
     },
     {
@@ -217,11 +287,6 @@
     {
       "nome": "Graziela Barboza Guaitolini",
       "slug": "graziela-barboza-guaitolini",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Adriana Padua Lovatte",
-      "slug": "adriana-padua-lovatte",
       "acoes_comuns": 1
     },
     {
@@ -272,6 +337,21 @@
     {
       "nome": "Vitória Maciel de Carvalho",
       "slug": "vitoria-maciel-de-carvalho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Cláudia Ribeiro de Moraes",
+      "slug": "claudia-ribeiro-de-moraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Priscila dos Santos Moreira",
+      "slug": "priscila-dos-santos-moreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Wagner Kirmse Caldas",
+      "slug": "wagner-kirmse-caldas",
       "acoes_comuns": 1
     },
     {

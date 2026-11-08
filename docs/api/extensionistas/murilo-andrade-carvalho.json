@@ -4,11 +4,9 @@
   "resumo_ia": null,
   "anos": [
     "2017",
-    "2018",
     "2019"
   ],
   "funcoes": [
-    "ALUNO(A) VOLUNTARIO",
     "PROFESSOR(A)"
   ],
   "acoes_coordenadas": [],
@@ -22,17 +20,6 @@
       "pub": 33,
       "funcoes": [
         "PROFESSOR(A)"
-      ]
-    },
-    {
-      "acao_id": "2081",
-      "titulo": "O IFES é o meu lugar",
-      "tipo": "Curso",
-      "ano": "2018",
-      "n": 96,
-      "pub": 74,
-      "funcoes": [
-        "ALUNO(A) VOLUNTARIO"
       ]
     },
     {
@@ -67,18 +54,11 @@
       "pub": 33
     },
     {
-      "ano": "2018",
-      "atividade_id": "6836",
-      "acao_id": "2081",
+      "ano": "2019",
+      "atividade_id": "8973",
+      "acao_id": "2591",
       "atividade": "O IFES é o meu lugar",
       "pub": 40
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "6835",
-      "acao_id": "2081",
-      "atividade": "O IFES é o meu lugar",
-      "pub": 34
     },
     {
       "ano": "2019",
@@ -89,10 +69,10 @@
     },
     {
       "ano": "2019",
-      "atividade_id": "8973",
-      "acao_id": "2591",
-      "atividade": "O IFES é o meu lugar",
-      "pub": 40
+      "atividade_id": "9117",
+      "acao_id": "2650",
+      "atividade": "Matemática na Rede",
+      "pub": 34
     },
     {
       "ano": "2019",
@@ -100,22 +80,15 @@
       "acao_id": "2650",
       "atividade": "Matemática na Rede",
       "pub": 0
-    },
-    {
-      "ano": "2019",
-      "atividade_id": "9117",
-      "acao_id": "2650",
-      "atividade": "Matemática na Rede",
-      "pub": 34
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 221,
-  "impacto": 221,
+  "imp_eq": 147,
+  "impacto": 147,
   "temas": [
     {
       "tema": "Captação e ingresso",
-      "n": 3
+      "n": 2
     },
     {
       "tema": "Mulheres e inclusão",
@@ -126,46 +99,31 @@
     {
       "nome": "Alessandro Bermudes Gomes",
       "slug": "alessandro-bermudes-gomes",
-      "acoes_comuns": 3
+      "acoes_comuns": 2
     },
     {
       "nome": "Daniella Araújo Fraga dos Santos",
       "slug": "daniella-araujo-fraga-dos-santos",
-      "acoes_comuns": 3
+      "acoes_comuns": 2
     },
     {
       "nome": "Davi Aragão Ascacibas",
       "slug": "davi-aragao-ascacibas",
-      "acoes_comuns": 3
+      "acoes_comuns": 2
     },
     {
       "nome": "Alexia Coelho Barbosa",
       "slug": "alexia-coelho-barbosa",
-      "acoes_comuns": 3
+      "acoes_comuns": 2
     },
     {
       "nome": "Thiago Machado Oliveira",
       "slug": "thiago-machado-oliveira",
-      "acoes_comuns": 3
+      "acoes_comuns": 2
     },
     {
       "nome": "Paulo Cezar Camargo Guedes",
       "slug": "paulo-cezar-camargo-guedes",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Rowenna Tonani Leão dos Santos",
-      "slug": "rowenna-tonani-leao-dos-santos",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Leonardo Rocha Gomes",
-      "slug": "leonardo-rocha-gomes",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Izis Barbosa Coutinho",
-      "slug": "izis-barbosa-coutinho",
       "acoes_comuns": 2
     },
     {
@@ -209,13 +167,23 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Josinei Rodrigues Filho",
-      "slug": "josinei-rodrigues-filho",
+      "nome": "Gabriela do Nascimento Marin",
+      "slug": "gabriela-do-nascimento-marin",
       "acoes_comuns": 1
     },
     {
-      "nome": "Gabriela do Nascimento Marin",
-      "slug": "gabriela-do-nascimento-marin",
+      "nome": "Rowenna Tonani Leão dos Santos",
+      "slug": "rowenna-tonani-leao-dos-santos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leonardo Rocha Gomes",
+      "slug": "leonardo-rocha-gomes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Izis Barbosa Coutinho",
+      "slug": "izis-barbosa-coutinho",
       "acoes_comuns": 1
     },
     {

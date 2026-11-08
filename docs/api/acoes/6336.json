@@ -14,26 +14,8 @@
   "Data de cadastro": "14/10/2026",
   "Resumo": "A Oficina de Redação tem como objetivo proporcionar aos estudantes uma experiência \nextracurricular de desenvolvimento de estratégias de escrita, análise, revisão e \naprimoramento de textos dissertativo-argumentativos, com foco na produção de redações no \nformato do Exame Nacional do Ensino Médio (ENEM). A proposta busca ampliar a autonomia \ndos participantes para analisar seus próprios textos, identificar problemas e aplicar estratégias \nde melhoria. \nA atividade será conduzida de forma dinâmica e participativa. Inicialmente, serão \napresentados aspectos relevantes da produção de uma redação no formato ENEM, incluindo \norganização textual, construção da tese, desenvolvimento argumentativo, coesão, coerência, \nrepertório sociocultural, adequação linguística e conclusão. Em seguida, o professor realizará \numa correção coletiva, demonstrando estratégias de análise e revisão. \nNa sequência, será desenvolvida a atividade “Caça aos erros”, na qual os estudantes \nidentificarão problemas textuais e discutirão possibilidades de aprimoramento. Também serão \napresentados exemplos de trechos antes e depois da revisão, permitindo compreender as \nestratégias utilizadas para tornar a escrita mais clara, organizada e argumentativa. \nNa etapa prática, os participantes analisarão suas próprias produções utilizando uma ficha de \navaliação. Para essa atividade, deverão levar de duas a três redações previamente produzidas, \nconforme as orientações fornecidas no momento da inscrição. As produções serão utilizadas \nnas atividades de análise e revisão e poderão receber comentários individualizados do \nprofessor, que serão posteriormente encaminhados aos participantes.",
   "Campus": "Serra",
-  "total_participacoes": 19,
-  "publico_alvo_total": 18,
-  "atividades": [
-    {
-      "atividade_id": "23020",
-      "numero": "001",
-      "atividade": "Oficina de Redação",
-      "publico": 18,
-      "aprovados": 0,
-      "certificados": 0,
-      "equipe": 1
-    }
-  ],
-  "equipe_execucao": [
-    {
-      "nome": "Ryan Gabriel Freitas Sena",
-      "funcoes": [
-        "ORGANIZADOR(A)"
-      ],
-      "vinculo": "Aluno"
-    }
-  ]
+  "total_participacoes": 0,
+  "publico_alvo_total": 0,
+  "atividades": [],
+  "equipe_execucao": []
 }

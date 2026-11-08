@@ -19,7 +19,7 @@
       "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
       "tipo": "Projeto",
       "ano": "2018",
-      "n": 5,
+      "n": 0,
       "pub": 0
     },
     {
@@ -57,17 +57,6 @@
       "pub": 0,
       "funcoes": [
         "COORDENADOR(A) ADJUNTO(A)"
-      ]
-    },
-    {
-      "acao_id": "1847",
-      "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
-      "tipo": "Projeto",
-      "ano": "2018",
-      "n": 5,
-      "pub": 0,
-      "funcoes": [
-        "COORDENADOR(A)"
       ]
     },
     {
@@ -135,13 +124,6 @@
       "pub": 0
     },
     {
-      "ano": "2018",
-      "atividade_id": "5788",
-      "acao_id": "1847",
-      "atividade": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
-      "pub": 0
-    },
-    {
       "ano": "2019",
       "atividade_id": "7600",
       "acao_id": "2193",
@@ -183,7 +165,7 @@
   "temas": [
     {
       "tema": "Saúde e bem-estar",
-      "n": 7
+      "n": 5
     },
     {
       "tema": "Cultura e arte",
@@ -196,23 +178,13 @@
   ],
   "colaboradores": [
     {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
-      "acoes_comuns": 4
-    },
-    {
       "nome": "Paulo Sérgio dos Santos Júnior",
       "slug": "paulo-sergio-dos-santos-junior",
       "acoes_comuns": 4
     },
     {
-      "nome": "Moisés Savedra Omena",
-      "slug": "moises-savedra-omena",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Andreângelo da Paixão Patuzzo",
-      "slug": "andreangelo-da-paixao-patuzzo",
+      "nome": "Felipe Frechiani de Oliveira",
+      "slug": "felipe-frechiani-de-oliveira",
       "acoes_comuns": 3
     },
     {
@@ -221,13 +193,18 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Rafaela Amorim Pessin",
-      "slug": "rafaela-amorim-pessin",
+      "nome": "Moisés Savedra Omena",
+      "slug": "moises-savedra-omena",
       "acoes_comuns": 2
     },
     {
-      "nome": "Rafael Afonso dos Anjos",
-      "slug": "rafael-afonso-dos-anjos",
+      "nome": "Andreângelo da Paixão Patuzzo",
+      "slug": "andreangelo-da-paixao-patuzzo",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Rafaela Amorim Pessin",
+      "slug": "rafaela-amorim-pessin",
       "acoes_comuns": 2
     },
     {
@@ -378,6 +355,11 @@
     {
       "nome": "Paulo Ricardo Viana Ferreira",
       "slug": "paulo-ricardo-viana-ferreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rafael Afonso dos Anjos",
+      "slug": "rafael-afonso-dos-anjos",
       "acoes_comuns": 1
     },
     {

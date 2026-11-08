@@ -9,7 +9,6 @@
   ],
   "funcoes": [
     "ALUNO(A) BOLSISTA",
-    "ALUNO(A) VOLUNTARIO",
     "ORGANIZADOR(A)",
     "PALESTRANTE"
   ],
@@ -35,17 +34,6 @@
       "pub": 0,
       "funcoes": [
         "ALUNO(A) BOLSISTA"
-      ]
-    },
-    {
-      "acao_id": "723",
-      "titulo": "Acorde Musical",
-      "tipo": "Projeto",
-      "ano": "2016",
-      "n": 5,
-      "pub": 0,
-      "funcoes": [
-        "ALUNO(A) VOLUNTARIO"
       ]
     },
     {
@@ -78,13 +66,6 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "1577",
-      "acao_id": "723",
-      "atividade": "Acorde Musical",
-      "pub": 0
-    },
-    {
-      "ano": "2016",
       "atividade_id": "10019",
       "acao_id": "901",
       "atividade": "Palestra: Apresentação de Projetos LEDS",
@@ -109,18 +90,9 @@
     {
       "tema": "Ciência e divulgação",
       "n": 1
-    },
-    {
-      "tema": "Cultura e arte",
-      "n": 1
     }
   ],
   "colaboradores": [
-    {
-      "nome": "Moisés Savedra Omena",
-      "slug": "moises-savedra-omena",
-      "acoes_comuns": 3
-    },
     {
       "nome": "Tarcisio Bruni Rangel",
       "slug": "tarcisio-bruni-rangel",
@@ -142,6 +114,11 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Moisés Savedra Omena",
+      "slug": "moises-savedra-omena",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Helen França Medeiros",
       "slug": "helen-franca-medeiros",
       "acoes_comuns": 2
@@ -159,11 +136,6 @@
     {
       "nome": "Sergio Nery Simões",
       "slug": "sergio-nery-simoes",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "André Spadetto Leão",
-      "slug": "andre-spadetto-leao",
       "acoes_comuns": 2
     },
     {
@@ -254,16 +226,6 @@
     {
       "nome": "Adriana Padua Lovatte",
       "slug": "adriana-padua-lovatte",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Juciéli Alves da Costa",
-      "slug": "jucieli-alves-da-costa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Aurélia Hubner Peixouto",
-      "slug": "aurelia-hubner-peixouto",
       "acoes_comuns": 1
     },
     {
@@ -404,6 +366,11 @@
     {
       "nome": "Brendon Mauro",
       "slug": "brendon-mauro",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "André Spadetto Leão",
+      "slug": "andre-spadetto-leao",
       "acoes_comuns": 1
     },
     {
