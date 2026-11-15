@@ -14,8 +14,26 @@
   "Data de cadastro": "11/06/2025",
   "Resumo": "O Clube de Leitura propõe a aproximação dos alunos com a prática leitora \nvisando à expansão de conhecimento, a uma visão de mundo mais refinada e crítica, ao \ncrescimento pessoal e à formação cidadã. A proposta partirá da escolha – conduzida pelos \nprofessores envolvidos – de uma obra significativa para ser lida e discutida no espaço de um \nmês, a partir de dois encontros quinzenais, em formato híbrido (presencial e on line). Dessa \nforma, oportunizará o compartilhamento de impressões sobre as obras lidas, aprimorando a \ncomunicação e o pensamento crítico, além do acesso a diferentes culturas e perspectivas.",
   "Campus": "Serra",
-  "total_participacoes": 0,
+  "total_participacoes": 1,
   "publico_alvo_total": 0,
-  "atividades": [],
-  "equipe_execucao": []
+  "atividades": [
+    {
+      "atividade_id": "20328",
+      "numero": "001",
+      "atividade": "Clube de leitura",
+      "publico": 0,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 1
+    }
+  ],
+  "equipe_execucao": [
+    {
+      "nome": "Alexander Jeferson Nassau Borges",
+      "funcoes": [
+        "COORDENADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    }
+  ]
 }

@@ -29,9 +29,16 @@
   "atividades": [
     {
       "ano": "2020",
-      "atividade_id": "19898",
+      "atividade_id": "19902",
       "acao_id": "3140",
-      "atividade": "Site Institucional da Associação Shalom",
+      "atividade": "Atendimento personalizado à comunidade através de monitorias",
+      "pub": 3
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "19901",
+      "acao_id": "3140",
+      "atividade": "Jogo do Projeto de Extensão do Hucam - Ufes",
       "pub": 0
     },
     {
@@ -43,30 +50,16 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "11184",
+      "atividade_id": "20335",
       "acao_id": "3140",
-      "atividade": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-      "pub": 2
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "19902",
-      "acao_id": "3140",
-      "atividade": "Atendimento personalizado à comunidade através de monitorias",
-      "pub": 3
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "20334",
-      "acao_id": "3140",
-      "atividade": "Workshop de Inteligência Artificial na Semana da Engenharia",
+      "atividade": "Manutenção do Site Institucional da Associação Shalom",
       "pub": 0
     },
     {
       "ano": "2020",
-      "atividade_id": "20335",
+      "atividade_id": "19898",
       "acao_id": "3140",
-      "atividade": "Manutenção do Site Institucional da Associação Shalom",
+      "atividade": "Site Institucional da Associação Shalom",
       "pub": 0
     },
     {
@@ -78,10 +71,10 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "19900",
+      "atividade_id": "11184",
       "acao_id": "3140",
-      "atividade": "Apresentação do Lampex na Jornada de Integração do Ifes",
-      "pub": 0
+      "atividade": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+      "pub": 2
     },
     {
       "ano": "2020",
@@ -92,9 +85,16 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "19901",
+      "atividade_id": "20334",
       "acao_id": "3140",
-      "atividade": "Jogo do Projeto de Extensão do Hucam - Ufes",
+      "atividade": "Workshop de Inteligência Artificial na Semana da Engenharia",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "19900",
+      "acao_id": "3140",
+      "atividade": "Apresentação do Lampex na Jornada de Integração do Ifes",
       "pub": 0
     }
   ],

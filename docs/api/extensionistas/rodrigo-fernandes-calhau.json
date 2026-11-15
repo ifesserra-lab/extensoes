@@ -8,8 +8,7 @@
     "2017",
     "2018",
     "2020",
-    "2021",
-    "2022"
+    "2021"
   ],
   "funcoes": [
     "AUXILIAR TÉCNICO",
@@ -18,8 +17,7 @@
     "COORDENADOR(A) ADJUNTO(A)",
     "EXPOSITOR(A)",
     "INSTRUTOR(A)",
-    "MENTOR(A)",
-    "ORIENTADOR(A)"
+    "MENTOR(A)"
   ],
   "acoes_coordenadas": [
     {
@@ -93,17 +91,6 @@
       ]
     },
     {
-      "acao_id": "4034",
-      "titulo": "SmartIdea - Validação de Problemas e Ideias",
-      "tipo": "Projeto",
-      "ano": "2022",
-      "n": 31,
-      "pub": 3,
-      "funcoes": [
-        "COLABORADOR(A)"
-      ]
-    },
-    {
       "acao_id": "569",
       "titulo": "Desafio Ifes de Negócios Socais",
       "tipo": "Evento",
@@ -112,18 +99,6 @@
       "pub": 0,
       "funcoes": [
         "COORDENADOR(A)"
-      ]
-    },
-    {
-      "acao_id": "708",
-      "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
-      "tipo": "Curso",
-      "ano": "2016",
-      "n": 77,
-      "pub": 29,
-      "funcoes": [
-        "INSTRUTOR(A)",
-        "ORIENTADOR(A)"
       ]
     },
     {
@@ -188,13 +163,6 @@
       "pub": 0
     },
     {
-      "ano": "2022",
-      "atividade_id": "13928",
-      "acao_id": "4034",
-      "atividade": "SmartIdea - Validação de Problemas e Ideias",
-      "pub": 1
-    },
-    {
       "ano": "2015",
       "atividade_id": "1271",
       "acao_id": "569",
@@ -203,17 +171,10 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "1523",
-      "acao_id": "708",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
-      "pub": 14
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "1524",
-      "acao_id": "708",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
-      "pub": 15
+      "atividade_id": "10017",
+      "acao_id": "901",
+      "atividade": "Minicurso: Introdução a metodologia LEDS",
+      "pub": 10
     },
     {
       "ano": "2016",
@@ -231,13 +192,6 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "10017",
-      "acao_id": "901",
-      "atividade": "Minicurso: Introdução a metodologia LEDS",
-      "pub": 10
-    },
-    {
-      "ano": "2016",
       "atividade_id": "2286",
       "acao_id": "947",
       "atividade": "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
@@ -245,16 +199,16 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 67,
-  "impacto": 67,
+  "imp_eq": 37,
+  "impacto": 37,
   "temas": [
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 5
+      "n": 4
     },
     {
       "tema": "Robótica e cultura maker",
-      "n": 3
+      "n": 2
     },
     {
       "tema": "Software, dados e sistemas",
@@ -267,83 +221,28 @@
   ],
   "colaboradores": [
     {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
-      "acoes_comuns": 6
-    },
-    {
       "nome": "Moisés Savedra Omena",
       "slug": "moises-savedra-omena",
-      "acoes_comuns": 5
+      "acoes_comuns": 4
+    },
+    {
+      "nome": "Felipe Frechiani de Oliveira",
+      "slug": "felipe-frechiani-de-oliveira",
+      "acoes_comuns": 4
     },
     {
       "nome": "Paulo Sérgio dos Santos Júnior",
       "slug": "paulo-sergio-dos-santos-junior",
-      "acoes_comuns": 5
+      "acoes_comuns": 4
     },
     {
       "nome": "Emmanuel Marques Silva",
       "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Luis Henrique Rosado Torres",
-      "slug": "luis-henrique-rosado-torres",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Flávio Barcelos Braz da Silva",
-      "slug": "flavio-barcelos-braz-da-silva",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Karin Satie Komati",
-      "slug": "karin-satie-komati",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Ronaldo Aparecida Marques",
-      "slug": "ronaldo-aparecida-marques",
       "acoes_comuns": 2
     },
     {
       "nome": "Sandro de Freitas Nascimento",
       "slug": "sandro-de-freitas-nascimento",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Humberto Henrique Ramos Brotto",
-      "slug": "humberto-henrique-ramos-brotto",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Christian Mariani Lucas dos Santos",
-      "slug": "christian-mariani-lucas-dos-santos",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Elizangela Campos da Rosa Broetto",
-      "slug": "elizangela-campos-da-rosa-broetto",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Leonardo Azevedo Scardua",
-      "slug": "leonardo-azevedo-scardua",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Giovani Zanetti Neto",
-      "slug": "giovani-zanetti-neto",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Edilson Luiz do Nascimento",
-      "slug": "edilson-luiz-do-nascimento",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 2
     },
     {
@@ -402,11 +301,6 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Carlos Lins Borges Azevedo",
-      "slug": "carlos-lins-borges-azevedo",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Marcos Simão Guimarães",
       "slug": "marcos-simao-guimaraes",
       "acoes_comuns": 1
@@ -422,8 +316,28 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Luis Henrique Rosado Torres",
+      "slug": "luis-henrique-rosado-torres",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Emerson Atílio Birchler",
       "slug": "emerson-atilio-birchler",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Flávio Barcelos Braz da Silva",
+      "slug": "flavio-barcelos-braz-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Karin Satie Komati",
+      "slug": "karin-satie-komati",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ronaldo Aparecida Marques",
+      "slug": "ronaldo-aparecida-marques",
       "acoes_comuns": 1
     },
     {
@@ -432,8 +346,33 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Humberto Henrique Ramos Brotto",
+      "slug": "humberto-henrique-ramos-brotto",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Christian Mariani Lucas dos Santos",
+      "slug": "christian-mariani-lucas-dos-santos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Elizangela Campos da Rosa Broetto",
+      "slug": "elizangela-campos-da-rosa-broetto",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Jefferson Ribeiro de Lima",
       "slug": "jefferson-ribeiro-de-lima",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leonardo Azevedo Scardua",
+      "slug": "leonardo-azevedo-scardua",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Giovani Zanetti Neto",
+      "slug": "giovani-zanetti-neto",
       "acoes_comuns": 1
     },
     {
@@ -444,6 +383,16 @@
     {
       "nome": "Dirceu Soares Júnior",
       "slug": "dirceu-soares-junior",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Edilson Luiz do Nascimento",
+      "slug": "edilson-luiz-do-nascimento",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 1
     },
     {
@@ -479,86 +428,6 @@
     {
       "nome": "Bruno da Fonseca Chevitarese",
       "slug": "bruno-da-fonseca-chevitarese",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "João Pedro Spinassé Viana",
-      "slug": "joao-pedro-spinasse-viana",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Samuel Ferreira Alves",
-      "slug": "samuel-ferreira-alves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Maressa Karen Henrique da Silva",
-      "slug": "maressa-karen-henrique-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Harian Adami Chagas Radaelli",
-      "slug": "harian-adami-chagas-radaelli",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Mateus Lannes Cunha",
-      "slug": "mateus-lannes-cunha",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Kaua Mateus de Barros Terra",
-      "slug": "kaua-mateus-de-barros-terra",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lucas Machado Santos",
-      "slug": "lucas-machado-santos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lorenzzo Gabriel Ramos Doelinger Oliveira",
-      "slug": "lorenzzo-gabriel-ramos-doelinger-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Edimar Antonio da Cruz",
-      "slug": "edimar-antonio-da-cruz",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Carlos Henrique Costa Matos",
-      "slug": "carlos-henrique-costa-matos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Arthur Delpupo Coelho",
-      "slug": "arthur-delpupo-coelho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rubens do Nascimento Corrêa Júnior",
-      "slug": "rubens-do-nascimento-correa-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcela Starling Ferreira Lage",
-      "slug": "marcela-starling-ferreira-lage",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Larissa Batista Rangel",
-      "slug": "larissa-batista-rangel",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Fernanda Jaimara do Nascimento",
-      "slug": "fernanda-jaimara-do-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Eduardo Alves Figueiredo",
-      "slug": "eduardo-alves-figueiredo",
       "acoes_comuns": 1
     },
     {
@@ -709,26 +578,6 @@
     {
       "nome": "Kamila Maria Vieira Pralon",
       "slug": "kamila-maria-vieira-pralon",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Aguinaldo Barata",
-      "slug": "aguinaldo-barata",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Daniel Cruz Cavalieri",
-      "slug": "daniel-cruz-cavalieri",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Cassius Zanetti Resende",
-      "slug": "cassius-zanetti-resende",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Wagner Teixeira da Costa",
-      "slug": "wagner-teixeira-da-costa",
       "acoes_comuns": 1
     },
     {
@@ -884,6 +733,11 @@
     {
       "nome": "Flávio Lopes da Silva",
       "slug": "flavio-lopes-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Carlos Lins Borges Azevedo",
+      "slug": "carlos-lins-borges-azevedo",
       "acoes_comuns": 1
     },
     {

@@ -33,17 +33,6 @@
       "funcoes": [
         "ALUNO(A) BOLSISTA"
       ]
-    },
-    {
-      "acao_id": "4034",
-      "titulo": "SmartIdea - Validação de Problemas e Ideias",
-      "tipo": "Projeto",
-      "ano": "2022",
-      "n": 31,
-      "pub": 3,
-      "funcoes": [
-        "ALUNO(A) EM ATIVIDADE CURRICULAR"
-      ]
     }
   ],
   "atividades": [
@@ -63,9 +52,9 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "19173",
+      "atividade_id": "19179",
       "acao_id": "4033",
-      "atividade": "Participação em mentorias do Sebrae",
+      "atividade": "Modelagem e implementação do banco de dados da solução Pink Pepper Qualifier - Etapa 2",
       "pub": 0
     },
     {
@@ -91,13 +80,6 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "19179",
-      "acao_id": "4033",
-      "atividade": "Modelagem e implementação do banco de dados da solução Pink Pepper Qualifier - Etapa 2",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
       "atividade_id": "19170",
       "acao_id": "4033",
       "atividade": "Implementações do front-end do sistema Pink Pepper Qualifier - Etapa 2",
@@ -105,31 +87,26 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "17191",
-      "acao_id": "4034",
-      "atividade": "Oficina de Design Sprint",
-      "pub": 2
+      "atividade_id": "19173",
+      "acao_id": "4033",
+      "atividade": "Participação em mentorias do Sebrae",
+      "pub": 0
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 9,
-  "impacto": 9,
+  "imp_eq": 7,
+  "impacto": 7,
   "temas": [
     {
-      "tema": "Robótica e cultura maker",
-      "n": 2
+      "tema": "Empreendedorismo e incubação",
+      "n": 1
     },
     {
-      "tema": "Empreendedorismo e incubação",
+      "tema": "Robótica e cultura maker",
       "n": 1
     }
   ],
   "colaboradores": [
-    {
-      "nome": "Larissa Batista Rangel",
-      "slug": "larissa-batista-rangel",
-      "acoes_comuns": 2
-    },
     {
       "nome": "Francisco José Casarim Rapchan",
       "slug": "francisco-jose-casarim-rapchan",
@@ -138,6 +115,11 @@
     {
       "nome": "Jéssika de Oliveira Ferreira",
       "slug": "jessika-de-oliveira-ferreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Larissa Batista Rangel",
+      "slug": "larissa-batista-rangel",
       "acoes_comuns": 1
     },
     {
@@ -348,91 +330,6 @@
     {
       "nome": "Filipe Anunciação Batista de Moura",
       "slug": "filipe-anunciacao-batista-de-moura",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Moisés Savedra Omena",
-      "slug": "moises-savedra-omena",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "João Pedro Spinassé Viana",
-      "slug": "joao-pedro-spinasse-viana",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Samuel Ferreira Alves",
-      "slug": "samuel-ferreira-alves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Maressa Karen Henrique da Silva",
-      "slug": "maressa-karen-henrique-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Harian Adami Chagas Radaelli",
-      "slug": "harian-adami-chagas-radaelli",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Mateus Lannes Cunha",
-      "slug": "mateus-lannes-cunha",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Kaua Mateus de Barros Terra",
-      "slug": "kaua-mateus-de-barros-terra",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lucas Machado Santos",
-      "slug": "lucas-machado-santos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lorenzzo Gabriel Ramos Doelinger Oliveira",
-      "slug": "lorenzzo-gabriel-ramos-doelinger-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Edimar Antonio da Cruz",
-      "slug": "edimar-antonio-da-cruz",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Carlos Henrique Costa Matos",
-      "slug": "carlos-henrique-costa-matos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rubens do Nascimento Corrêa Júnior",
-      "slug": "rubens-do-nascimento-correa-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcela Starling Ferreira Lage",
-      "slug": "marcela-starling-ferreira-lage",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Fernanda Jaimara do Nascimento",
-      "slug": "fernanda-jaimara-do-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Eduardo Alves Figueiredo",
-      "slug": "eduardo-alves-figueiredo",
       "acoes_comuns": 1
     }
   ]

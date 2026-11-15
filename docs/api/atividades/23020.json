@@ -7,14 +7,34 @@
   "processo": "23158.002256/2026-19",
   "coordenador_acao": "Marta Talitha Carvalho Freire Mendes",
   "publico_alvo": {
-    "total": 18,
-    "aprovados": 0,
-    "certificados": 0,
+    "total": 19,
+    "aprovados": 19,
+    "certificados": 19,
     "situacao": {
-      "CURSANDO": 18
+      "APROVADO": 19
     }
   },
   "equipe_execucao": [
+    {
+      "nome": "Alexander Jeferson Nassau Borges",
+      "funcao": "PROFESSOR(A)",
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Marta Talitha Carvalho Freire Mendes",
+      "funcao": "PROFESSOR(A)",
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Thiane Couto Santos",
+      "funcao": "PALESTRANTE",
+      "vinculo": "Convidado"
+    },
+    {
+      "nome": "Hiata Anderson Silva do Nascimento",
+      "funcao": "PALESTRANTE",
+      "vinculo": "Servidor"
+    },
     {
       "nome": "Ryan Gabriel Freitas Sena",
       "funcao": "ORGANIZADOR(A)",

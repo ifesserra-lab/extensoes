@@ -1,0 +1,22 @@
+{
+  "atividade_id": "20328",
+  "numero": "001",
+  "atividade": "Clube de leitura",
+  "acao_id": "5546",
+  "acao_titulo": "Clube de leitura",
+  "processo": "23158.000898/2025-94",
+  "coordenador_acao": "Alexander Jeferson Nassau Borges",
+  "publico_alvo": {
+    "total": 0,
+    "aprovados": 0,
+    "certificados": 0,
+    "situacao": {}
+  },
+  "equipe_execucao": [
+    {
+      "nome": "Alexander Jeferson Nassau Borges",
+      "funcao": "COORDENADOR(A)",
+      "vinculo": "Servidor"
+    }
+  ]
+}

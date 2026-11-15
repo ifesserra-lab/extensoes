@@ -8,7 +8,6 @@
     "2019"
   ],
   "funcoes": [
-    "AUXILIAR TÉCNICO",
     "COLABORADOR(A)",
     "COORDENADOR(A)",
     "COORDENADOR(A) ADJUNTO(A)"
@@ -19,7 +18,7 @@
       "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
       "tipo": "Projeto",
       "ano": "2018",
-      "n": 0,
+      "n": 5,
       "pub": 0
     },
     {
@@ -60,6 +59,17 @@
       ]
     },
     {
+      "acao_id": "1847",
+      "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
+      "tipo": "Projeto",
+      "ano": "2018",
+      "n": 5,
+      "pub": 0,
+      "funcoes": [
+        "COORDENADOR(A)"
+      ]
+    },
+    {
       "acao_id": "2193",
       "titulo": "LifeBox: transporte e monitoramento de córnea de forma inteligente",
       "tipo": "Projeto",
@@ -79,17 +89,6 @@
       "pub": 0,
       "funcoes": [
         "COORDENADOR(A)"
-      ]
-    },
-    {
-      "acao_id": "708",
-      "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
-      "tipo": "Curso",
-      "ano": "2016",
-      "n": 77,
-      "pub": 29,
-      "funcoes": [
-        "AUXILIAR TÉCNICO"
       ]
     },
     {
@@ -124,6 +123,13 @@
       "pub": 0
     },
     {
+      "ano": "2018",
+      "atividade_id": "5788",
+      "acao_id": "1847",
+      "atividade": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
+      "pub": 0
+    },
+    {
       "ano": "2019",
       "atividade_id": "7600",
       "acao_id": "2193",
@@ -136,13 +142,6 @@
       "acao_id": "2599",
       "atividade": "Sistema de apoio para rastreio e geolocalização de transtornos mentaiscomuns na atenção primária a saúde",
       "pub": 0
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "1523",
-      "acao_id": "708",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
-      "pub": 14
     },
     {
       "ano": "2016",
@@ -160,12 +159,12 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 14,
-  "impacto": 14,
+  "imp_eq": 0,
+  "impacto": 0,
   "temas": [
     {
       "tema": "Saúde e bem-estar",
-      "n": 5
+      "n": 7
     },
     {
       "tema": "Cultura e arte",
@@ -173,14 +172,19 @@
     },
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 2
+      "n": 1
     }
   ],
   "colaboradores": [
     {
-      "nome": "Paulo Sérgio dos Santos Júnior",
-      "slug": "paulo-sergio-dos-santos-junior",
-      "acoes_comuns": 4
+      "nome": "Moisés Savedra Omena",
+      "slug": "moises-savedra-omena",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Andreângelo da Paixão Patuzzo",
+      "slug": "andreangelo-da-paixao-patuzzo",
+      "acoes_comuns": 3
     },
     {
       "nome": "Felipe Frechiani de Oliveira",
@@ -193,18 +197,18 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Moisés Savedra Omena",
-      "slug": "moises-savedra-omena",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Andreângelo da Paixão Patuzzo",
-      "slug": "andreangelo-da-paixao-patuzzo",
-      "acoes_comuns": 2
+      "nome": "Paulo Sérgio dos Santos Júnior",
+      "slug": "paulo-sergio-dos-santos-junior",
+      "acoes_comuns": 3
     },
     {
       "nome": "Rafaela Amorim Pessin",
       "slug": "rafaela-amorim-pessin",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Rafael Afonso dos Anjos",
+      "slug": "rafael-afonso-dos-anjos",
       "acoes_comuns": 2
     },
     {
@@ -220,11 +224,6 @@
     {
       "nome": "Irisson Junio Máximo Borges",
       "slug": "irisson-junio-maximo-borges",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
       "acoes_comuns": 2
     },
     {
@@ -253,86 +252,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Edilson Luiz do Nascimento",
-      "slug": "edilson-luiz-do-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Elizangela Campos da Rosa Broetto",
-      "slug": "elizangela-campos-da-rosa-broetto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Karin Satie Komati",
-      "slug": "karin-satie-komati",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Luis Henrique Rosado Torres",
-      "slug": "luis-henrique-rosado-torres",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ronaldo Aparecida Marques",
-      "slug": "ronaldo-aparecida-marques",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Giovani Zanetti Neto",
-      "slug": "giovani-zanetti-neto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Aguinaldo Barata",
-      "slug": "aguinaldo-barata",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Christian Mariani Lucas dos Santos",
-      "slug": "christian-mariani-lucas-dos-santos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Daniel Cruz Cavalieri",
-      "slug": "daniel-cruz-cavalieri",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Cassius Zanetti Resende",
-      "slug": "cassius-zanetti-resende",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Leonardo Azevedo Scardua",
-      "slug": "leonardo-azevedo-scardua",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Wagner Teixeira da Costa",
-      "slug": "wagner-teixeira-da-costa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Flávio Barcelos Braz da Silva",
-      "slug": "flavio-barcelos-braz-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Humberto Henrique Ramos Brotto",
-      "slug": "humberto-henrique-ramos-brotto",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Antonione da Silva Mascarenhas Pinho",
       "slug": "antonione-da-silva-mascarenhas-pinho",
       "acoes_comuns": 1
@@ -355,11 +274,6 @@
     {
       "nome": "Paulo Ricardo Viana Ferreira",
       "slug": "paulo-ricardo-viana-ferreira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rafael Afonso dos Anjos",
-      "slug": "rafael-afonso-dos-anjos",
       "acoes_comuns": 1
     },
     {
@@ -495,6 +409,11 @@
     {
       "nome": "Sergio Nery Simões",
       "slug": "sergio-nery-simoes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rodrigo Fernandes Calhau",
+      "slug": "rodrigo-fernandes-calhau",
       "acoes_comuns": 1
     },
     {
