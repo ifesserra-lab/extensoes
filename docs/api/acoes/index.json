@@ -51,7 +51,7 @@
     "natureza": "Extensão",
     "coordenador": "Francisco José Casarim Rapchan",
     "ano": "2017",
-    "total_participacoes": 0,
+    "total_participacoes": 220,
     "url": "api/acoes/1116.json"
   },
   {
@@ -194,7 +194,7 @@
     "natureza": "Ensino",
     "coordenador": "Ricardo Ramos Costa",
     "ano": "2018",
-    "total_participacoes": 0,
+    "total_participacoes": 16,
     "url": "api/acoes/1602.json"
   },
   {
@@ -216,7 +216,7 @@
     "natureza": "Ensino",
     "coordenador": "Flavio Severiano Lamas de Souza",
     "ano": "2018",
-    "total_participacoes": 0,
+    "total_participacoes": 11,
     "url": "api/acoes/1613.json"
   },
   {
@@ -227,7 +227,7 @@
     "natureza": "Ensino",
     "coordenador": "Celio Proliciano Maioli",
     "ano": "2018",
-    "total_participacoes": 0,
+    "total_participacoes": 24,
     "url": "api/acoes/1614.json"
   },
   {
@@ -238,7 +238,7 @@
     "natureza": "Extensão",
     "coordenador": "Giordana dos Santos Sperandio",
     "ano": "2018",
-    "total_participacoes": 0,
+    "total_participacoes": 21,
     "url": "api/acoes/1633.json"
   },
   {
@@ -271,7 +271,7 @@
     "natureza": "Extensão",
     "coordenador": "Tatiane Policário Chagas",
     "ano": "2018",
-    "total_participacoes": 0,
+    "total_participacoes": 387,
     "url": "api/acoes/1702.json"
   },
   {
@@ -293,7 +293,7 @@
     "natureza": "Extensão",
     "coordenador": "Moisés Savedra Omena",
     "ano": "2018",
-    "total_participacoes": 7,
+    "total_participacoes": 0,
     "url": "api/acoes/1795.json"
   },
   {
@@ -359,7 +359,7 @@
     "natureza": "Extensão",
     "coordenador": "Felipe Frechiani de Oliveira",
     "ano": "2018",
-    "total_participacoes": 4,
+    "total_participacoes": 0,
     "url": "api/acoes/1838.json"
   },
   {
@@ -370,7 +370,7 @@
     "natureza": "Extensão",
     "coordenador": "Carlos Lins Borges Azevedo",
     "ano": "2018",
-    "total_participacoes": 5,
+    "total_participacoes": 0,
     "url": "api/acoes/1847.json"
   },
   {
@@ -524,7 +524,7 @@
     "natureza": "Ensino",
     "coordenador": "Emmanuel Marques Silva",
     "ano": "2014",
-    "total_participacoes": 16,
+    "total_participacoes": 0,
     "url": "api/acoes/234.json"
   },
   {
@@ -590,7 +590,7 @@
     "natureza": "Extensão",
     "coordenador": "Amarildo Mendes Lemos",
     "ano": "2019",
-    "total_participacoes": 231,
+    "total_participacoes": 0,
     "url": "api/acoes/2505.json"
   },
   {
@@ -634,7 +634,7 @@
     "natureza": "Extensão",
     "coordenador": "Carlos Lins Borges Azevedo",
     "ano": "2019",
-    "total_participacoes": 3,
+    "total_participacoes": 0,
     "url": "api/acoes/2599.json"
   },
   {
@@ -689,7 +689,7 @@
     "natureza": "Extensão",
     "coordenador": "Bruno Ramos Gonzaga",
     "ano": "2019",
-    "total_participacoes": 0,
+    "total_participacoes": 13,
     "url": "api/acoes/2773.json"
   },
   {
@@ -821,7 +821,7 @@
     "natureza": "Extensão",
     "coordenador": "Rosiane Ribeiro Rocha",
     "ano": "2020",
-    "total_participacoes": 9,
+    "total_participacoes": 0,
     "url": "api/acoes/3139.json"
   },
   {
@@ -876,7 +876,7 @@
     "natureza": "Ensino",
     "coordenador": "Marco Antônio de Souza Leite Cuadros",
     "ano": "2014",
-    "total_participacoes": 0,
+    "total_participacoes": 5,
     "url": "api/acoes/337.json"
   },
   {
@@ -887,7 +887,7 @@
     "natureza": "Ensino",
     "coordenador": "Marco Antônio de Souza Leite Cuadros",
     "ano": "2014",
-    "total_participacoes": 14,
+    "total_participacoes": 0,
     "url": "api/acoes/339.json"
   },
   {
@@ -898,7 +898,7 @@
     "natureza": "Ensino",
     "coordenador": "Flávio Lopes da Silva",
     "ano": "2014",
-    "total_participacoes": 0,
+    "total_participacoes": 26,
     "url": "api/acoes/340.json"
   },
   {
@@ -909,7 +909,7 @@
     "natureza": "Ensino",
     "coordenador": "Flávio Lopes da Silva",
     "ano": "2014",
-    "total_participacoes": 0,
+    "total_participacoes": 16,
     "url": "api/acoes/341.json"
   },
   {
@@ -920,7 +920,7 @@
     "natureza": "Extensão",
     "coordenador": "Rodrigo Fernandes Calhau",
     "ano": "2021",
-    "total_participacoes": 7,
+    "total_participacoes": 0,
     "url": "api/acoes/3422.json"
   },
   {
@@ -975,7 +975,7 @@
     "natureza": "Ensino",
     "coordenador": "Maikon Chaider Silva Scaldaferro",
     "ano": "2021",
-    "total_participacoes": 0,
+    "total_participacoes": 9,
     "url": "api/acoes/3526.json"
   },
   {
@@ -1085,7 +1085,7 @@
     "natureza": "Ensino",
     "coordenador": "Bruno Ramos Gonzaga",
     "ano": "2014",
-    "total_participacoes": 12,
+    "total_participacoes": 0,
     "url": "api/acoes/388.json"
   },
   {
@@ -1096,7 +1096,7 @@
     "natureza": "Ensino",
     "coordenador": "Flávio Lopes da Silva",
     "ano": "2015",
-    "total_participacoes": 0,
+    "total_participacoes": 23,
     "url": "api/acoes/391.json"
   },
   {
@@ -1349,7 +1349,7 @@
     "natureza": "Extensão",
     "coordenador": "Bruno Ramos Gonzaga",
     "ano": "2015",
-    "total_participacoes": 38,
+    "total_participacoes": 0,
     "url": "api/acoes/451.json"
   },
   {
@@ -1371,7 +1371,7 @@
     "natureza": "Ensino",
     "coordenador": "Wagner Kirmse Caldas",
     "ano": "2023",
-    "total_participacoes": 0,
+    "total_participacoes": 37,
     "url": "api/acoes/4564.json"
   },
   {
@@ -1503,7 +1503,7 @@
     "natureza": "Extensão",
     "coordenador": "Tatiane Policário Chagas",
     "ano": "2023",
-    "total_participacoes": 74,
+    "total_participacoes": 0,
     "url": "api/acoes/4820.json"
   },
   {
@@ -1536,7 +1536,7 @@
     "natureza": "Ensino",
     "coordenador": "Augusto Cesar Machado Ramos",
     "ano": "2023",
-    "total_participacoes": 0,
+    "total_participacoes": 2,
     "url": "api/acoes/4847.json"
   },
   {
@@ -1613,7 +1613,7 @@
     "natureza": "Ensino",
     "coordenador": "Emilene Coco dos Santos",
     "ano": "2024",
-    "total_participacoes": 222,
+    "total_participacoes": 0,
     "url": "api/acoes/5138.json"
   },
   {
@@ -1624,7 +1624,7 @@
     "natureza": "Ensino",
     "coordenador": "Vinícius Secchin de Melo",
     "ano": "2024",
-    "total_participacoes": 0,
+    "total_participacoes": 12,
     "url": "api/acoes/5184.json"
   },
   {
@@ -1800,7 +1800,7 @@
     "natureza": "Ensino",
     "coordenador": "Milainy Ludmila Santos Goulart",
     "ano": "2026",
-    "total_participacoes": 0,
+    "total_participacoes": 207,
     "url": "api/acoes/6146.json"
   },
   {
@@ -1877,7 +1877,7 @@
     "natureza": "Ensino",
     "coordenador": "Weverthon Lobo de Oliveira",
     "ano": "2026",
-    "total_participacoes": 15,
+    "total_participacoes": 193,
     "url": "api/acoes/6297.json"
   },
   {
@@ -1943,7 +1943,7 @@
     "natureza": "Extensão",
     "coordenador": "Emmanuel Marques Silva",
     "ano": "2016",
-    "total_participacoes": 0,
+    "total_participacoes": 77,
     "url": "api/acoes/708.json"
   },
   {
@@ -1987,7 +1987,7 @@
     "natureza": "Extensão",
     "coordenador": "Moisés Savedra Omena",
     "ano": "2016",
-    "total_participacoes": 5,
+    "total_participacoes": 0,
     "url": "api/acoes/723.json"
   },
   {
@@ -2075,7 +2075,7 @@
     "natureza": "Ensino",
     "coordenador": "Richard Junior Manuel Godinez Tello",
     "ano": "2016",
-    "total_participacoes": 0,
+    "total_participacoes": 43,
     "url": "api/acoes/902.json"
   },
   {
@@ -2097,7 +2097,7 @@
     "natureza": "Extensão",
     "coordenador": "Emmanuel Marques Silva",
     "ano": "2016",
-    "total_participacoes": 0,
+    "total_participacoes": 21,
     "url": "api/acoes/912.json"
   },
   {

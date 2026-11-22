@@ -14,77 +14,8 @@
   "Data de cadastro": "14/07/2021",
   "Resumo": "O programa Laboratório de Extensão em Desenvolvimento de Soluções (LEDS) cria dentro do IFES campus Serra um ambiente que disponibiliza a alunos, professores, servidores e parceiros externos a participarem de um ou mais projetos. Nesse ambiente, os alunos se beneficiam da\nexperiência profissional de servidores e parceiros que orientam o desenvolvimento de produtos, processos e serviços, para a sociedade. O LEDS propicia um aprendizado vivencial para alunos e servidores por meio da cooperação mútua. Além disso, ele proporciona um ambiente prático e de experimentação no qual alunos, servidores e parceiros de instituições públicas e privadas podem interagir e, assim, gerar conhecimento e inovações que beneficiem a sociedade. O programa funciona a partir do envolvimento de três atores: Público alvo, Executores, coordenadores de projetos:\n? O público alvo são clientes ou usuários dos produtos, processos e serviços do programa. Dentre esses, estão a indústria, os órgãos públicos e a sociedade organizada, entre outros.\n? Os coordenadores de projetos são servidores responsáveis pelo suporte técnico, metodológico, gerencial e empreendedor e inovativo de cada projeto no qual estão alocados os executores, visando atender a demanda do público alvo. Dessa forma, os coordenadores de projetos serão beneficiados com um ambiente em que possam colocar em prática assuntos geralmente tratados no campo teórico em disciplinas curriculares.\n? Os executores são os alunos ou colaboradores das entidades parceiras. Eles são orientados pelos coordenadores de projetos e têm a oportunidade de desenvolver competências diversas, incluindo, gestão, empreendedorismo e inovação.",
   "Campus": "Serra",
-  "total_participacoes": 7,
+  "total_participacoes": 0,
   "publico_alvo_total": 0,
-  "atividades": [
-    {
-      "atividade_id": "11938",
-      "numero": "001",
-      "atividade": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-      "publico": 0,
-      "aprovados": 0,
-      "certificados": 0,
-      "equipe": 3
-    },
-    {
-      "atividade_id": "23048",
-      "numero": "002",
-      "atividade": "Ação de Extensão: Análise e Desenvolvimento de Sistema para a Vara de Execuções Penais e Medidas Alternativas (VEPEMA) do Tribunal de Justiça do ES (TJES)",
-      "publico": 0,
-      "aprovados": 0,
-      "certificados": 0,
-      "equipe": 4
-    }
-  ],
-  "equipe_execucao": [
-    {
-      "nome": "Bruno da Fonseca Chevitarese",
-      "funcoes": [
-        "ALUNO(A) BOLSISTA"
-      ],
-      "vinculo": "Aluno"
-    },
-    {
-      "nome": "Fabiano Borges Ruy",
-      "funcoes": [
-        "COORDENADOR(A) TÉCNICO-CIENTÍFICO"
-      ],
-      "vinculo": "Servidor"
-    },
-    {
-      "nome": "Felipe Frechiani de Oliveira",
-      "funcoes": [
-        "COORDENADOR(A)"
-      ],
-      "vinculo": "Servidor"
-    },
-    {
-      "nome": "Matheus Morôni Arçari Barcellos",
-      "funcoes": [
-        "ALUNO(A) BOLSISTA"
-      ],
-      "vinculo": "Aluno"
-    },
-    {
-      "nome": "Renzo Fraga Loureiro Marinho",
-      "funcoes": [
-        "ALUNO(A) BOLSISTA"
-      ],
-      "vinculo": "Aluno"
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "funcoes": [
-        "COORDENADOR(A)"
-      ],
-      "vinculo": "Servidor"
-    },
-    {
-      "nome": "Victorio Albani de Carvalho",
-      "funcoes": [
-        "COORDENADOR(A)"
-      ],
-      "vinculo": "Servidor"
-    }
-  ]
+  "atividades": [],
+  "equipe_execucao": []
 }

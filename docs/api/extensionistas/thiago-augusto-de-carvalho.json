@@ -49,13 +49,6 @@
   "atividades": [
     {
       "ano": "2022",
-      "atividade_id": "13927",
-      "acao_id": "4033",
-      "atividade": "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
       "atividade_id": "19171",
       "acao_id": "4033",
       "atividade": "Implementações do front-end do sistema Pink Pepper Qualifier - Etapa 3",
@@ -70,6 +63,13 @@
     },
     {
       "ano": "2022",
+      "atividade_id": "13927",
+      "acao_id": "4033",
+      "atividade": "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
+      "pub": 0
+    },
+    {
+      "ano": "2022",
       "atividade_id": "19167",
       "acao_id": "4033",
       "atividade": "Implementações do back-end do sistema Pink Pepper Qualifier - Etapa 2",
@@ -77,16 +77,16 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "19180",
+      "atividade_id": "19168",
       "acao_id": "4033",
-      "atividade": "Modelagem e implementação do banco de dados da solução Pink Pepper Qualifier - Etapa 3",
+      "atividade": "Implementações do back-end do sistema Pink Pepper Qualifier - Etapa 3",
       "pub": 0
     },
     {
       "ano": "2022",
-      "atividade_id": "19168",
+      "atividade_id": "19180",
       "acao_id": "4033",
-      "atividade": "Implementações do back-end do sistema Pink Pepper Qualifier - Etapa 3",
+      "atividade": "Modelagem e implementação do banco de dados da solução Pink Pepper Qualifier - Etapa 3",
       "pub": 0
     },
     {

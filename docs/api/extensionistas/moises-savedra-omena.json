@@ -24,7 +24,7 @@
       "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
       "tipo": "Projeto",
       "ano": "2018",
-      "n": 7,
+      "n": 0,
       "pub": 0
     },
     {
@@ -88,7 +88,7 @@
       "titulo": "Acorde Musical",
       "tipo": "Projeto",
       "ano": "2016",
-      "n": 5,
+      "n": 0,
       "pub": 0
     },
     {
@@ -113,17 +113,6 @@
       ]
     },
     {
-      "acao_id": "1795",
-      "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
-      "tipo": "Projeto",
-      "ano": "2018",
-      "n": 7,
-      "pub": 0,
-      "funcoes": [
-        "COORDENADOR(A)"
-      ]
-    },
-    {
       "acao_id": "1816",
       "titulo": "Maratona de Programação",
       "tipo": "Evento",
@@ -143,17 +132,6 @@
       "pub": 0,
       "funcoes": [
         "COORDENADOR(A)"
-      ]
-    },
-    {
-      "acao_id": "1847",
-      "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
-      "tipo": "Projeto",
-      "ano": "2018",
-      "n": 5,
-      "pub": 0,
-      "funcoes": [
-        "COORDENADOR(A) ADJUNTO(A)"
       ]
     },
     {
@@ -245,17 +223,6 @@
       ]
     },
     {
-      "acao_id": "723",
-      "titulo": "Acorde Musical",
-      "tipo": "Projeto",
-      "ano": "2016",
-      "n": 5,
-      "pub": 0,
-      "funcoes": [
-        "COORDENADOR(A)"
-      ]
-    },
-    {
       "acao_id": "849",
       "titulo": "Sistema para auxiliar a gestão da Produção Agropecuária capixaba",
       "tipo": "Projeto",
@@ -288,13 +255,6 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "5638",
-      "acao_id": "1795",
-      "atividade": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
       "atividade_id": "5720",
       "acao_id": "1816",
       "atividade": "Maratona de Programação",
@@ -305,13 +265,6 @@
       "atividade_id": "5763",
       "acao_id": "1834",
       "atividade": "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "5788",
-      "acao_id": "1847",
-      "atividade": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
       "pub": 0
     },
     {
@@ -372,13 +325,6 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "1577",
-      "acao_id": "723",
-      "atividade": "Acorde Musical",
-      "pub": 0
-    },
-    {
-      "ano": "2016",
       "atividade_id": "1940",
       "acao_id": "849",
       "atividade": "Sistema para auxiliar a gestão da Produção Agropecuária capixaba",
@@ -398,19 +344,15 @@
   "temas": [
     {
       "tema": "Saúde e bem-estar",
-      "n": 7
-    },
-    {
-      "tema": "Cultura e arte",
-      "n": 7
+      "n": 6
     },
     {
       "tema": "Robótica e cultura maker",
       "n": 5
     },
     {
-      "tema": "Ciência e divulgação",
-      "n": 2
+      "tema": "Cultura e arte",
+      "n": 5
     },
     {
       "tema": "Software, dados e sistemas",
@@ -423,28 +365,8 @@
   ],
   "colaboradores": [
     {
-      "nome": "Paulo Sérgio dos Santos Júnior",
-      "slug": "paulo-sergio-dos-santos-junior",
-      "acoes_comuns": 5
-    },
-    {
       "nome": "Rodrigo Fernandes Calhau",
       "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 4
-    },
-    {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
-      "acoes_comuns": 4
-    },
-    {
-      "nome": "Sergio Nery Simões",
-      "slug": "sergio-nery-simoes",
-      "acoes_comuns": 4
-    },
-    {
-      "nome": "Andreângelo da Paixão Patuzzo",
-      "slug": "andreangelo-da-paixao-patuzzo",
       "acoes_comuns": 4
     },
     {
@@ -453,18 +375,13 @@
       "acoes_comuns": 4
     },
     {
-      "nome": "Helen França Medeiros",
-      "slug": "helen-franca-medeiros",
-      "acoes_comuns": 3
+      "nome": "Paulo Sérgio dos Santos Júnior",
+      "slug": "paulo-sergio-dos-santos-junior",
+      "acoes_comuns": 4
     },
     {
-      "nome": "Magno Macedo de Oliveira",
-      "slug": "magno-macedo-de-oliveira",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Lucas Gomes Flegler",
-      "slug": "lucas-gomes-flegler",
+      "nome": "Felipe Frechiani de Oliveira",
+      "slug": "felipe-frechiani-de-oliveira",
       "acoes_comuns": 3
     },
     {
@@ -478,13 +395,18 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Carlos Lins Borges Azevedo",
-      "slug": "carlos-lins-borges-azevedo",
+      "nome": "Andreângelo da Paixão Patuzzo",
+      "slug": "andreangelo-da-paixao-patuzzo",
       "acoes_comuns": 3
     },
     {
       "nome": "Alessandra Aguiar Vilarinho",
       "slug": "alessandra-aguiar-vilarinho",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Sergio Nery Simões",
+      "slug": "sergio-nery-simoes",
       "acoes_comuns": 3
     },
     {
@@ -518,8 +440,8 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Rafael Afonso dos Anjos",
-      "slug": "rafael-afonso-dos-anjos",
+      "nome": "Carlos Lins Borges Azevedo",
+      "slug": "carlos-lins-borges-azevedo",
       "acoes_comuns": 2
     },
     {
@@ -528,8 +450,18 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Lucas Gomes Flegler",
+      "slug": "lucas-gomes-flegler",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Icaro Duarte Gavazza Lima",
       "slug": "icaro-duarte-gavazza-lima",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Helen França Medeiros",
+      "slug": "helen-franca-medeiros",
       "acoes_comuns": 2
     },
     {
@@ -558,11 +490,6 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Aurélia Hubner Peixouto",
-      "slug": "aurelia-hubner-peixouto",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Marcos Vinícius Forecchi Accioly",
       "slug": "marcos-vinicius-forecchi-accioly",
       "acoes_comuns": 2
@@ -570,11 +497,6 @@
     {
       "nome": "Marlon Woelffel Candoti",
       "slug": "marlon-woelffel-candoti",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "André Spadetto Leão",
-      "slug": "andre-spadetto-leao",
       "acoes_comuns": 2
     },
     {
@@ -685,11 +607,6 @@
     {
       "nome": "Francisco José Casarim Rapchan",
       "slug": "francisco-jose-casarim-rapchan",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Adriana Padua Lovatte",
-      "slug": "adriana-padua-lovatte",
       "acoes_comuns": 1
     },
     {
@@ -878,6 +795,11 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Aurélia Hubner Peixouto",
+      "slug": "aurelia-hubner-peixouto",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Leticia Schulthais Senna",
       "slug": "leticia-schulthais-senna",
       "acoes_comuns": 1
@@ -978,11 +900,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Juciéli Alves da Costa",
-      "slug": "jucieli-alves-da-costa",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Sarah Silva Ferreira",
       "slug": "sarah-silva-ferreira",
       "acoes_comuns": 1
@@ -990,6 +907,11 @@
     {
       "nome": "Olavo Jose Ferreira Curatola",
       "slug": "olavo-jose-ferreira-curatola",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rafael Afonso dos Anjos",
+      "slug": "rafael-afonso-dos-anjos",
       "acoes_comuns": 1
     },
     {
@@ -1078,6 +1000,11 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "André Spadetto Leão",
+      "slug": "andre-spadetto-leao",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Flávio Giraldeli Bianca",
       "slug": "flavio-giraldeli-bianca",
       "acoes_comuns": 1
@@ -1085,6 +1012,11 @@
     {
       "nome": "Flávio Lopes da Silva",
       "slug": "flavio-lopes-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Magno Macedo de Oliveira",
+      "slug": "magno-macedo-de-oliveira",
       "acoes_comuns": 1
     },
     {

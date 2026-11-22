@@ -20,8 +20,8 @@
       "titulo": "IFES Contra a Covid-19",
       "tipo": "Projeto",
       "ano": "2020",
-      "n": 9,
-      "pub": 1
+      "n": 0,
+      "pub": 0
     },
     {
       "acao_id": "5641",
@@ -41,17 +41,6 @@
     }
   ],
   "participacoes_equipe": [
-    {
-      "acao_id": "3139",
-      "titulo": "IFES Contra a Covid-19",
-      "tipo": "Projeto",
-      "ano": "2020",
-      "n": 9,
-      "pub": 1,
-      "funcoes": [
-        "COORDENADOR(A)"
-      ]
-    },
     {
       "acao_id": "3140",
       "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
@@ -100,13 +89,6 @@
   "atividades": [
     {
       "ano": "2020",
-      "atividade_id": "11183",
-      "acao_id": "3139",
-      "atividade": "IFES Contra a Covid-19",
-      "pub": 1
-    },
-    {
-      "ano": "2020",
       "atividade_id": "18721",
       "acao_id": "3140",
       "atividade": "Minicurso \"Introdução à Siderurgia\"",
@@ -134,17 +116,13 @@
       "pub": 0
     }
   ],
-  "imp_coord": 18,
+  "imp_coord": 17,
   "imp_eq": 165,
-  "impacto": 183,
+  "impacto": 182,
   "temas": [
     {
       "tema": "Robótica e cultura maker",
       "n": 5
-    },
-    {
-      "tema": "Saúde e bem-estar",
-      "n": 2
     }
   ],
   "colaboradores": [
@@ -197,31 +175,6 @@
       "nome": "Ícaro Lessa Secchin",
       "slug": "icaro-lessa-secchin",
       "acoes_comuns": 2
-    },
-    {
-      "nome": "Vitor Almeida Nascimento Lopes",
-      "slug": "vitor-almeida-nascimento-lopes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lucas Eduardo da Silva Pacheco",
-      "slug": "lucas-eduardo-da-silva-pacheco",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcus Romano Salles Bernardes de Souza",
-      "slug": "marcus-romano-salles-bernardes-de-souza",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Victor Laurentino Subtil",
-      "slug": "victor-laurentino-subtil",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gabriel Ravani do Rosario",
-      "slug": "gabriel-ravani-do-rosario",
-      "acoes_comuns": 1
     },
     {
       "nome": "Ronaldo Aparecida Marques",
@@ -609,8 +562,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {

@@ -1,0 +1,44 @@
+{
+  "atividade_id": "23231",
+  "numero": "002",
+  "atividade": "Mostra Tecnológica",
+  "acao_id": "6297",
+  "acao_titulo": "Projeto Competição de Construção de Pontes de Palitos e Macarrão",
+  "processo": "23151.001872/2026-12",
+  "coordenador_acao": "Weverthon Lobo de Oliveira",
+  "publico_alvo": {
+    "total": 174,
+    "aprovados": 0,
+    "certificados": 0,
+    "situacao": {
+      "CURSANDO": 174
+    }
+  },
+  "equipe_execucao": [
+    {
+      "nome": "João Vitor Gomes Paixão",
+      "funcao": "EXPOSITOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Pedro Henrique Nascimento Vieira",
+      "funcao": "EXPOSITOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Johnny Anjos Alves Pereira",
+      "funcao": "EXPOSITOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Maria Eduarda Vitorino Eler",
+      "funcao": "EXPOSITOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Bryan Roberto Batista de Souza",
+      "funcao": "EXPOSITOR(A)",
+      "vinculo": "Aluno"
+    }
+  ]
+}

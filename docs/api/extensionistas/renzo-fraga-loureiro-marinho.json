@@ -3,11 +3,9 @@
   "nome": "Renzo Fraga Loureiro Marinho",
   "resumo_ia": null,
   "anos": [
-    "2020",
-    "2021"
+    "2020"
   ],
   "funcoes": [
-    "ALUNO(A) BOLSISTA",
     "MONITOR(A)"
   ],
   "acoes_coordenadas": [],
@@ -22,17 +20,6 @@
       "funcoes": [
         "MONITOR(A)"
       ]
-    },
-    {
-      "acao_id": "3422",
-      "titulo": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-      "tipo": "Programa",
-      "ano": "2021",
-      "n": 7,
-      "pub": 0,
-      "funcoes": [
-        "ALUNO(A) BOLSISTA"
-      ]
     }
   ],
   "atividades": [
@@ -42,13 +29,6 @@
       "acao_id": "3140",
       "atividade": "Atendimentos Personalizados e Monitorias de Extensão Tecnológica - área de Programação e Desenvolvimento",
       "pub": 17
-    },
-    {
-      "ano": "2021",
-      "atividade_id": "23048",
-      "acao_id": "3422",
-      "atividade": "Ação de Extensão: Análise e Desenvolvimento de Sistema para a Vara de Execuções Penais e Medidas Alternativas (VEPEMA) do Tribunal de Justiça do ES (TJES)",
-      "pub": 0
     }
   ],
   "imp_coord": 0,
@@ -58,18 +38,9 @@
     {
       "tema": "Robótica e cultura maker",
       "n": 1
-    },
-    {
-      "tema": "Empreendedorismo e incubação",
-      "n": 1
     }
   ],
   "colaboradores": [
-    {
-      "nome": "Bruno da Fonseca Chevitarese",
-      "slug": "bruno-da-fonseca-chevitarese",
-      "acoes_comuns": 2
-    },
     {
       "nome": "Ronaldo Aparecida Marques",
       "slug": "ronaldo-aparecida-marques",
@@ -223,6 +194,11 @@
     {
       "nome": "Julio Cesar da Silva",
       "slug": "julio-cesar-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Bruno da Fonseca Chevitarese",
+      "slug": "bruno-da-fonseca-chevitarese",
       "acoes_comuns": 1
     },
     {
@@ -481,8 +457,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {
@@ -888,31 +864,6 @@
     {
       "nome": "Edilson Luiz do Nascimento",
       "slug": "edilson-luiz-do-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Victorio Albani de Carvalho",
-      "slug": "victorio-albani-de-carvalho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Fabiano Borges Ruy",
-      "slug": "fabiano-borges-ruy",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Matheus Morôni Arçari Barcellos",
-      "slug": "matheus-moroni-arcari-barcellos",
       "acoes_comuns": 1
     }
   ]

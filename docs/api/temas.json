@@ -4,18 +4,18 @@
     "medida": "atendimentos",
     "crumb_all": "Todos os temas",
     "colors": {
-      "Programa em Rede": "var(--c2)",
-      "Evento": "var(--c3)",
       "Programa": "var(--c2)",
+      "Programa em Rede": "var(--c2)",
+      "Curso": "var(--c1)",
       "Projeto": "var(--c4)",
-      "Curso": "var(--c1)"
+      "Evento": "var(--c3)"
     },
     "labels": {
-      "Programa em Rede": "Programa em Rede",
-      "Evento": "Evento",
       "Programa": "Programa",
+      "Programa em Rede": "Programa em Rede",
+      "Curso": "Curso",
       "Projeto": "Projeto",
-      "Curso": "Curso"
+      "Evento": "Evento"
     },
     "groups": [
       {
@@ -48,11 +48,11 @@
           ],
           [
             "Programa",
-            177
+            303
           ],
           [
             "Curso",
-            79
+            111
           ],
           [
             "Projeto",
@@ -61,25 +61,51 @@
         ]
       },
       {
-        "nome": "Mulheres e inclusão",
+        "nome": "Captação e ingresso",
         "parts": [
           [
+            "Programa",
+            385
+          ],
+          [
             "Curso",
-            222
+            108
           ],
           [
             "Projeto",
-            147
+            3
+          ]
+        ]
+      },
+      {
+        "nome": "Mulheres e inclusão",
+        "parts": [
+          [
+            "Projeto",
+            158
+          ],
+          [
+            "Curso",
+            122
+          ]
+        ]
+      },
+      {
+        "nome": "Saúde e bem-estar",
+        "parts": [
+          [
+            "Projeto",
+            122
+          ],
+          [
+            "Curso",
+            83
           ]
         ]
       },
       {
         "nome": "Cultura e arte",
         "parts": [
-          [
-            "Projeto",
-            193
-          ],
           [
             "Curso",
             70
@@ -93,34 +119,12 @@
             18
           ],
           [
+            "Projeto",
+            1
+          ],
+          [
             "Programa em Rede",
             0
-          ]
-        ]
-      },
-      {
-        "nome": "Saúde e bem-estar",
-        "parts": [
-          [
-            "Projeto",
-            123
-          ],
-          [
-            "Curso",
-            83
-          ]
-        ]
-      },
-      {
-        "nome": "Captação e ingresso",
-        "parts": [
-          [
-            "Curso",
-            108
-          ],
-          [
-            "Projeto",
-            3
           ]
         ]
       },
@@ -130,10 +134,6 @@
           [
             "Curso",
             74
-          ],
-          [
-            "Programa",
-            1
           ]
         ]
       },
@@ -151,11 +151,11 @@
         ]
       },
       {
-        "nome": "Ciência e divulgação",
+        "nome": "Escola e formação de professores",
         "parts": [
           [
-            "Projeto",
-            0
+            "Curso",
+            6
           ]
         ]
       }
@@ -166,11 +166,6 @@
           "t": "Curso de Auxiliar Administrativo",
           "c": "Curso",
           "v": 74
-        },
-        {
-          "t": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
-          "c": "Programa",
-          "v": 1
         }
       ],
       "Saúde e bem-estar": [
@@ -193,53 +188,6 @@
           "t": "SISTEMA PARA PREDIÇÃO DE TRANSTORNOS MENTAIS COMUNS NA ATENÇ",
           "c": "Projeto",
           "v": 7
-        },
-        {
-          "t": "IFES Contra a Covid-19",
-          "c": "Projeto",
-          "v": 1
-        }
-      ],
-      "Mulheres e inclusão": [
-        {
-          "t": "QUÍMICA VERDE APLICADA: oficinas e workshops",
-          "c": "Projeto",
-          "v": 142
-        },
-        {
-          "t": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensã",
-          "c": "Curso",
-          "v": 62
-        },
-        {
-          "t": "Tutoria de Estudos Orientados em Matemática Nº 01/2014",
-          "c": "Curso",
-          "v": 38
-        },
-        {
-          "t": "PRÉ – IFES Campus Serra",
-          "c": "Curso",
-          "v": 33
-        },
-        {
-          "t": "Informática Básica Para Agentes Multiplicadores.",
-          "c": "Curso",
-          "v": 32
-        },
-        {
-          "t": "Asas para o Futuro - Eletricista Instalador Predial em Baixa",
-          "c": "Curso",
-          "v": 29
-        },
-        {
-          "t": "Mulheres na Ciência",
-          "c": "Curso",
-          "v": 28
-        },
-        {
-          "t": "Tutoria de Estudos Orientados: Compartilhando Saberes",
-          "c": "Projeto",
-          "v": 5
         }
       ],
       "Empreendedorismo e incubação": [
@@ -254,6 +202,11 @@
           "v": 152
         },
         {
+          "t": "Programa Local Núcleo Incubador Campus Serra – NIS",
+          "c": "Programa",
+          "v": 126
+        },
+        {
           "t": "Academia Cisco nas Escolas Municipais da Serra - ES",
           "c": "Projeto",
           "v": 44
@@ -262,6 +215,11 @@
           "t": "Curso de Pré-Incubação para Empreendedores – Modalidade Comp",
           "c": "Curso",
           "v": 37
+        },
+        {
+          "t": "Curso de Pré-Incubação para Empreendedores – Modalidade Comp",
+          "c": "Curso",
+          "v": 29
         },
         {
           "t": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluçõe",
@@ -289,17 +247,54 @@
           "v": 8
         },
         {
+          "t": "Curso de Pré-Incubação de Empreendimentos – modalidade Resid",
+          "c": "Curso",
+          "v": 3
+        },
+        {
           "t": "My Pay: Um ERP em nuvem para foodtrucks",
           "c": "Projeto",
           "v": 1
         }
       ],
-      "Cultura e arte": [
+      "Mulheres e inclusão": [
         {
-          "t": "Circuito Audiovisual",
+          "t": "QUÍMICA VERDE APLICADA: oficinas e workshops",
           "c": "Projeto",
-          "v": 192
+          "v": 142
         },
+        {
+          "t": "PRÉ – IFES Campus Serra",
+          "c": "Curso",
+          "v": 33
+        },
+        {
+          "t": "Informática Básica Para Agentes Multiplicadores.",
+          "c": "Curso",
+          "v": 32
+        },
+        {
+          "t": "Asas para o Futuro - Eletricista Instalador Predial em Baixa",
+          "c": "Curso",
+          "v": 29
+        },
+        {
+          "t": "Mulheres na Ciência",
+          "c": "Curso",
+          "v": 28
+        },
+        {
+          "t": "Mulheres na Ciência",
+          "c": "Projeto",
+          "v": 11
+        },
+        {
+          "t": "Tutoria de Estudos Orientados: Compartilhando Saberes",
+          "c": "Projeto",
+          "v": 5
+        }
+      ],
+      "Cultura e arte": [
         {
           "t": "Despertar da Força - Processos e Ferramentas para o Gerencia",
           "c": "Curso",
@@ -329,6 +324,28 @@
           "t": "Programa Regular de Promoção da Cultura e da Arte no Ifes Ca",
           "c": "Programa",
           "v": 1
+        }
+      ],
+      "Captação e ingresso": [
+        {
+          "t": "Ifes Portas Abertas",
+          "c": "Programa",
+          "v": 385
+        },
+        {
+          "t": "O IFES é o meu lugar",
+          "c": "Curso",
+          "v": 74
+        },
+        {
+          "t": "Matemática na Rede",
+          "c": "Curso",
+          "v": 34
+        },
+        {
+          "t": "Física ao Alcance de Todos",
+          "c": "Projeto",
+          "v": 3
         }
       ],
       "Robótica e cultura maker": [
@@ -383,21 +400,11 @@
           "v": 1
         }
       ],
-      "Captação e ingresso": [
+      "Escola e formação de professores": [
         {
-          "t": "O IFES é o meu lugar",
+          "t": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
           "c": "Curso",
-          "v": 74
-        },
-        {
-          "t": "Matemática na Rede",
-          "c": "Curso",
-          "v": 34
-        },
-        {
-          "t": "Física ao Alcance de Todos",
-          "c": "Projeto",
-          "v": 3
+          "v": 6
         }
       ],
       "Software, dados e sistemas": [
@@ -415,10 +422,9 @@
     },
     "zero": {
       "Software, dados e sistemas": 4,
-      "Ciência e divulgação": 1,
-      "Saúde e bem-estar": 6,
-      "Empreendedorismo e incubação": 4,
-      "Cultura e arte": 5,
+      "Saúde e bem-estar": 4,
+      "Empreendedorismo e incubação": 3,
+      "Cultura e arte": 4,
       "Mulheres e inclusão": 1,
       "Robótica e cultura maker": 3,
       "Captação e ingresso": 1
@@ -484,24 +490,24 @@
     },
     {
       "tema": "Empreendedorismo e incubação",
-      "acoes": 14,
-      "publico": 1355,
-      "pessoas": 629,
+      "acoes": 16,
+      "publico": 1513,
+      "pessoas": 777,
       "coordenadores": [
         {
           "nome": "Emmanuel Marques Silva",
           "slug": "emmanuel-marques-silva",
+          "n": 5
+        },
+        {
+          "nome": "Francisco José Casarim Rapchan",
+          "slug": "francisco-jose-casarim-rapchan",
           "n": 3
         },
         {
           "nome": "Felipe Frechiani de Oliveira",
           "slug": "felipe-frechiani-de-oliveira",
           "n": 3
-        },
-        {
-          "nome": "Francisco José Casarim Rapchan",
-          "slug": "francisco-jose-casarim-rapchan",
-          "n": 2
         },
         {
           "nome": "Gilmar Luiz Vassoler",
@@ -514,12 +520,16 @@
           "n": 1
         },
         {
-          "nome": "Rodrigo Fernandes Calhau",
-          "slug": "rodrigo-fernandes-calhau",
+          "nome": "Wagner Teixeira da Costa",
+          "slug": "wagner-teixeira-da-costa",
           "n": 1
         }
       ],
       "exemplos": [
+        {
+          "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+          "acao_id": "1116"
+        },
         {
           "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Comp",
           "acao_id": "1261"
@@ -531,33 +541,71 @@
         {
           "titulo": "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
           "acao_id": "1426"
+        }
+      ],
+      "resumo": null
+    },
+    {
+      "tema": "Captação e ingresso",
+      "acoes": 5,
+      "publico": 496,
+      "pessoas": 496,
+      "coordenadores": [
+        {
+          "nome": "Paulo Cezar Camargo Guedes",
+          "slug": "paulo-cezar-camargo-guedes",
+          "n": 2
         },
         {
-          "titulo": "Academia Cisco nas Escolas Municipais da Serra - ES",
-          "acao_id": "1818"
+          "nome": "Tatiane Policário Chagas",
+          "slug": "tatiane-policario-chagas",
+          "n": 1
+        },
+        {
+          "nome": "Rosilene de Sá Ribeiro",
+          "slug": "rosilene-de-sa-ribeiro",
+          "n": 1
+        },
+        {
+          "nome": "Jefferson Ribeiro de Lima",
+          "slug": "jefferson-ribeiro-de-lima",
+          "n": 1
+        }
+      ],
+      "exemplos": [
+        {
+          "titulo": "Ifes Portas Abertas",
+          "acao_id": "1702"
+        },
+        {
+          "titulo": "O IFES é o meu lugar",
+          "acao_id": "2081"
+        },
+        {
+          "titulo": "Matemática na Rede",
+          "acao_id": "2650"
+        },
+        {
+          "titulo": "Física ao Alcance de Todos",
+          "acao_id": "3768"
         }
       ],
       "resumo": null
     },
     {
       "tema": "Mulheres e inclusão",
-      "acoes": 9,
-      "publico": 369,
-      "pessoas": 341,
+      "acoes": 8,
+      "publico": 280,
+      "pessoas": 246,
       "coordenadores": [
+        {
+          "nome": "Giordana dos Santos Sperandio",
+          "slug": "giordana-dos-santos-sperandio",
+          "n": 2
+        },
         {
           "nome": "Bruno Cardoso Coutinho",
           "slug": "bruno-cardoso-coutinho",
-          "n": 2
-        },
-        {
-          "nome": "Bruno Ramos Gonzaga",
-          "slug": "bruno-ramos-gonzaga",
-          "n": 2
-        },
-        {
-          "nome": "Tatiane Policário Chagas",
-          "slug": "tatiane-policario-chagas",
           "n": 2
         },
         {
@@ -566,13 +614,18 @@
           "n": 1
         },
         {
-          "nome": "Giordana dos Santos Sperandio",
-          "slug": "giordana-dos-santos-sperandio",
+          "nome": "Bruno Ramos Gonzaga",
+          "slug": "bruno-ramos-gonzaga",
           "n": 1
         },
         {
           "nome": "Nauvia Maria Cancelieri",
           "slug": "nauvia-maria-cancelieri",
+          "n": 1
+        },
+        {
+          "nome": "Tatiane Policário Chagas",
+          "slug": "tatiane-policario-chagas",
           "n": 1
         }
       ],
@@ -583,81 +636,24 @@
         },
         {
           "titulo": "Mulheres na Ciência",
+          "acao_id": "1633"
+        },
+        {
+          "titulo": "Mulheres na Ciência",
           "acao_id": "2082"
         },
         {
           "titulo": "Incluir & Multiplicar",
           "acao_id": "2595"
-        },
-        {
-          "titulo": "Tutoria de Estudos Orientados: Compartilhando Saberes",
-          "acao_id": "2675"
-        }
-      ],
-      "resumo": null
-    },
-    {
-      "tema": "Cultura e arte",
-      "acoes": 12,
-      "publico": 318,
-      "pessoas": 195,
-      "coordenadores": [
-        {
-          "nome": "Victorio Albani de Carvalho",
-          "slug": "victorio-albani-de-carvalho",
-          "n": 2
-        },
-        {
-          "nome": "Ana Paula Klauck",
-          "slug": "ana-paula-klauck",
-          "n": 2
-        },
-        {
-          "nome": "Moisés Savedra Omena",
-          "slug": "moises-savedra-omena",
-          "n": 2
-        },
-        {
-          "nome": "Alessandro Bermudes Gomes",
-          "slug": "alessandro-bermudes-gomes",
-          "n": 1
-        },
-        {
-          "nome": "Flavio Severiano Lamas de Souza",
-          "slug": "flavio-severiano-lamas-de-souza",
-          "n": 1
-        },
-        {
-          "nome": "Carlos Lins Borges Azevedo",
-          "slug": "carlos-lins-borges-azevedo",
-          "n": 1
-        }
-      ],
-      "exemplos": [
-        {
-          "titulo": "Ifes para todos",
-          "acao_id": "1546"
-        },
-        {
-          "titulo": "Maratona de Programação",
-          "acao_id": "1816"
-        },
-        {
-          "titulo": "LifeBox: transporte e monitoramento de córnea de forma intel",
-          "acao_id": "2193"
-        },
-        {
-          "titulo": "Circuito Audiovisual",
-          "acao_id": "2505"
         }
       ],
       "resumo": null
     },
     {
       "tema": "Saúde e bem-estar",
-      "acoes": 11,
-      "publico": 206,
-      "pessoas": 177,
+      "acoes": 8,
+      "publico": 205,
+      "pessoas": 176,
       "coordenadores": [
         {
           "nome": "Moisés Savedra Omena",
@@ -665,19 +661,9 @@
           "n": 3
         },
         {
-          "nome": "Carlos Lins Borges Azevedo",
-          "slug": "carlos-lins-borges-azevedo",
-          "n": 3
-        },
-        {
           "nome": "Elizangela Campos da Rosa Broetto",
           "slug": "elizangela-campos-da-rosa-broetto",
           "n": 2
-        },
-        {
-          "nome": "Rosiane Ribeiro Rocha",
-          "slug": "rosiane-ribeiro-rocha",
-          "n": 1
         },
         {
           "nome": "Paulo Sérgio dos Santos Júnior",
@@ -687,6 +673,11 @@
         {
           "nome": "Vitor Faiçal Campana",
           "slug": "vitor-faical-campana",
+          "n": 1
+        },
+        {
+          "nome": "Carlos Lins Borges Azevedo",
+          "slug": "carlos-lins-borges-azevedo",
           "n": 1
         }
       ],
@@ -704,68 +695,78 @@
           "acao_id": "1834"
         },
         {
-          "titulo": "Sistema de apoio para rastreio e geolocalização de transtorn",
-          "acao_id": "1847"
+          "titulo": "Sistema para predição de transtornos mentais comuns na atenç",
+          "acao_id": "2600"
         }
       ],
       "resumo": null
     },
     {
-      "tema": "Captação e ingresso",
-      "acoes": 4,
-      "publico": 111,
-      "pessoas": 111,
+      "tema": "Cultura e arte",
+      "acoes": 10,
+      "publico": 126,
+      "pessoas": 126,
       "coordenadores": [
         {
-          "nome": "Paulo Cezar Camargo Guedes",
-          "slug": "paulo-cezar-camargo-guedes",
+          "nome": "Victorio Albani de Carvalho",
+          "slug": "victorio-albani-de-carvalho",
           "n": 2
         },
         {
-          "nome": "Rosilene de Sá Ribeiro",
-          "slug": "rosilene-de-sa-ribeiro",
+          "nome": "Ana Paula Klauck",
+          "slug": "ana-paula-klauck",
+          "n": 2
+        },
+        {
+          "nome": "Alessandro Bermudes Gomes",
+          "slug": "alessandro-bermudes-gomes",
           "n": 1
         },
         {
-          "nome": "Jefferson Ribeiro de Lima",
-          "slug": "jefferson-ribeiro-de-lima",
+          "nome": "Flavio Severiano Lamas de Souza",
+          "slug": "flavio-severiano-lamas-de-souza",
+          "n": 1
+        },
+        {
+          "nome": "Carlos Lins Borges Azevedo",
+          "slug": "carlos-lins-borges-azevedo",
+          "n": 1
+        },
+        {
+          "nome": "Sergio Nery Simões",
+          "slug": "sergio-nery-simoes",
           "n": 1
         }
       ],
       "exemplos": [
         {
-          "titulo": "O IFES é o meu lugar",
-          "acao_id": "2081"
+          "titulo": "Ifes para todos",
+          "acao_id": "1546"
         },
         {
-          "titulo": "Matemática na Rede",
-          "acao_id": "2650"
+          "titulo": "Maratona de Programação",
+          "acao_id": "1816"
         },
         {
-          "titulo": "Física ao Alcance de Todos",
-          "acao_id": "3768"
+          "titulo": "LifeBox: transporte e monitoramento de córnea de forma intel",
+          "acao_id": "2193"
         },
         {
-          "titulo": "APEXT 2026 – Atendimentos Personalizados e Monitorias de Ext",
-          "acao_id": "6104"
+          "titulo": "Operador de Computador",
+          "acao_id": "4210"
         }
       ],
       "resumo": null
     },
     {
       "tema": "Outros / formação",
-      "acoes": 2,
-      "publico": 75,
-      "pessoas": 75,
+      "acoes": 1,
+      "publico": 74,
+      "pessoas": 74,
       "coordenadores": [
         {
           "nome": "Elizangela Campos da Rosa Broetto",
           "slug": "elizangela-campos-da-rosa-broetto",
-          "n": 1
-        },
-        {
-          "nome": "Felipe Frechiani de Oliveira",
-          "slug": "felipe-frechiani-de-oliveira",
           "n": 1
         }
       ],
@@ -773,10 +774,6 @@
         {
           "titulo": "Curso de Auxiliar Administrativo",
           "acao_id": "108"
-        },
-        {
-          "titulo": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
-          "acao_id": "1838"
         }
       ],
       "resumo": null
@@ -839,21 +836,21 @@
       "resumo": null
     },
     {
-      "tema": "Ciência e divulgação",
+      "tema": "Escola e formação de professores",
       "acoes": 1,
-      "publico": 0,
-      "pessoas": 0,
+      "publico": 6,
+      "pessoas": 6,
       "coordenadores": [
         {
-          "nome": "Moisés Savedra Omena",
-          "slug": "moises-savedra-omena",
+          "nome": "Bruno Ramos Gonzaga",
+          "slug": "bruno-ramos-gonzaga",
           "n": 1
         }
       ],
       "exemplos": [
         {
-          "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empreg",
-          "acao_id": "1795"
+          "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+          "acao_id": "2773"
         }
       ],
       "resumo": null

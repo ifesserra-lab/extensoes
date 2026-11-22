@@ -14,8 +14,36 @@
   "Data de cadastro": "03/07/2026",
   "Resumo": "Os Jogos Internos do Campus Serra serão realizados em duas etapas durante o ano\nletivo de 2026. Nos meses de julho e outubro, alunos e servidores do campus terão a oportunidade de\nparticiparem de competições esportivas e prestigiarem apresentações artístico-culturais. Surge como\nproposta de formação visando o fomento ao lazer, esporte e cultura.",
   "Campus": "Serra",
-  "total_participacoes": 0,
-  "publico_alvo_total": 0,
-  "atividades": [],
+  "total_participacoes": 207,
+  "publico_alvo_total": 207,
+  "atividades": [
+    {
+      "atividade_id": "22613",
+      "numero": "001",
+      "atividade": "Jogos Internos do Campus Serra (JICS)",
+      "publico": 2,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 0
+    },
+    {
+      "atividade_id": "22614",
+      "numero": "002",
+      "atividade": "Jogos Internos do Campus Serra – Etapa 1",
+      "publico": 59,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 0
+    },
+    {
+      "atividade_id": "22615",
+      "numero": "003",
+      "atividade": "Jogos Internos do Campus Serra – Etapa 2",
+      "publico": 146,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 0
+    }
+  ],
   "equipe_execucao": []
 }

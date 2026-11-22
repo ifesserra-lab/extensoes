@@ -38,6 +38,13 @@
   "atividades": [
     {
       "ano": "2020",
+      "atividade_id": "14031",
+      "acao_id": "3140",
+      "atividade": "Palestra empreendedorismo - da visão a ação",
+      "pub": 70
+    },
+    {
+      "ano": "2020",
       "atividade_id": "15049",
       "acao_id": "3140",
       "atividade": "visita técnica ao Enjoy Work Coworking",
@@ -49,13 +56,6 @@
       "acao_id": "3140",
       "atividade": "Roadshow programas de inovação FINDESLAB",
       "pub": 32
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "14031",
-      "acao_id": "3140",
-      "atividade": "Palestra empreendedorismo - da visão a ação",
-      "pub": 70
     },
     {
       "ano": "2021",
@@ -500,8 +500,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {

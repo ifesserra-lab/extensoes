@@ -39,13 +39,6 @@
   "atividades": [
     {
       "ano": "2018",
-      "atividade_id": "9595",
-      "acao_id": "2021",
-      "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
       "atividade_id": "7750",
       "acao_id": "2021",
       "atividade": "Trabalho de Iniciação Científica",
@@ -64,6 +57,13 @@
       "acao_id": "2021",
       "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
       "pub": 30
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9595",
+      "acao_id": "2021",
+      "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 0
     },
     {
       "ano": "2018",

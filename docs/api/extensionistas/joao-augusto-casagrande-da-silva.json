@@ -59,13 +59,6 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "21456",
-      "acao_id": "3140",
-      "atividade": "Apoio Técnico em Informática para o Curso de Extensão “Psicologia da Felicidade e do Bem-estar” do Grupo de Estudos e Práticas em Psicologia Positiva - Ufes *",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
       "atividade_id": "21059",
       "acao_id": "3140",
       "atividade": "Criação de site para gamificação do descarte de resíduos para o HUCAM-Ufes",
@@ -83,6 +76,13 @@
       "atividade_id": "19901",
       "acao_id": "3140",
       "atividade": "Jogo do Projeto de Extensão do Hucam - Ufes",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "21456",
+      "acao_id": "3140",
+      "atividade": "Apoio Técnico em Informática para o Curso de Extensão “Psicologia da Felicidade e do Bem-estar” do Grupo de Estudos e Práticas em Psicologia Positiva - Ufes *",
       "pub": 0
     },
     {
@@ -582,8 +582,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {

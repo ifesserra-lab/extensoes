@@ -29,13 +29,6 @@
   "atividades": [
     {
       "ano": "2017",
-      "atividade_id": "4819",
-      "acao_id": "1261",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-      "pub": 9
-    },
-    {
-      "ano": "2017",
       "atividade_id": "4818",
       "acao_id": "1261",
       "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
@@ -47,6 +40,13 @@
       "acao_id": "1261",
       "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
       "pub": 15
+    },
+    {
+      "ano": "2017",
+      "atividade_id": "4819",
+      "acao_id": "1261",
+      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
+      "pub": 9
     }
   ],
   "imp_coord": 0,

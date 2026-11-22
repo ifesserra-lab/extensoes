@@ -3,28 +3,15 @@
   "nome": "Vinicius da Hora Corte",
   "resumo_ia": null,
   "anos": [
-    "2019",
     "2021",
     "2024"
   ],
   "funcoes": [
-    "ALUNO(A) BOLSISTA",
     "ALUNO(A) EM ATIVIDADE CURRICULAR",
     "ALUNO(A) VOLUNTARIO"
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
-    {
-      "acao_id": "2599",
-      "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais",
-      "tipo": "Projeto",
-      "ano": "2019",
-      "n": 3,
-      "pub": 0,
-      "funcoes": [
-        "ALUNO(A) BOLSISTA"
-      ]
-    },
     {
       "acao_id": "3423",
       "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
@@ -50,13 +37,6 @@
   ],
   "atividades": [
     {
-      "ano": "2019",
-      "atividade_id": "10936",
-      "acao_id": "2599",
-      "atividade": "Sistema de apoio para rastreio e geolocalização de transtornos mentaiscomuns na atenção primária a saúde",
-      "pub": 0
-    },
-    {
       "ano": "2021",
       "atividade_id": "15044",
       "acao_id": "3423",
@@ -78,10 +58,6 @@
     {
       "tema": "Empreendedorismo e incubação",
       "n": 2
-    },
-    {
-      "tema": "Saúde e bem-estar",
-      "n": 1
     }
   ],
   "colaboradores": [
@@ -94,16 +70,6 @@
       "nome": "Adelson Pereira do Nascimento",
       "slug": "adelson-pereira-do-nascimento",
       "acoes_comuns": 2
-    },
-    {
-      "nome": "Carlos Lins Borges Azevedo",
-      "slug": "carlos-lins-borges-azevedo",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Vitor Siqueira da Silva",
-      "slug": "vitor-siqueira-da-silva",
-      "acoes_comuns": 1
     },
     {
       "nome": "Francisco José Casarim Rapchan",

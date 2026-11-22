@@ -4,12 +4,10 @@
   "resumo_ia": null,
   "anos": [
     "2018",
-    "2019",
     "2020"
   ],
   "funcoes": [
     "APOIO TÉCNICO",
-    "ASSESSOR(A)",
     "INSTRUTOR(A)",
     "ORGANIZADOR(A)",
     "PALESTRANTE"
@@ -25,17 +23,6 @@
       "pub": 25,
       "funcoes": [
         "PALESTRANTE"
-      ]
-    },
-    {
-      "acao_id": "2505",
-      "titulo": "Circuito Audiovisual",
-      "tipo": "Projeto",
-      "ano": "2019",
-      "n": 231,
-      "pub": 86,
-      "funcoes": [
-        "ASSESSOR(A)"
       ]
     },
     {
@@ -61,48 +48,6 @@
       "pub": 17
     },
     {
-      "ano": "2019",
-      "atividade_id": "10575",
-      "acao_id": "2505",
-      "atividade": "Ação Cineclubista \"O Silêncio dos Homens\"",
-      "pub": 3
-    },
-    {
-      "ano": "2019",
-      "atividade_id": "10560",
-      "acao_id": "2505",
-      "atividade": "Oficina de Sensibilização",
-      "pub": 13
-    },
-    {
-      "ano": "2019",
-      "atividade_id": "8630",
-      "acao_id": "2505",
-      "atividade": "Circuito Audiovisual",
-      "pub": 0
-    },
-    {
-      "ano": "2019",
-      "atividade_id": "10568",
-      "acao_id": "2505",
-      "atividade": "Ateliê de Produção Audiovisual",
-      "pub": 12
-    },
-    {
-      "ano": "2019",
-      "atividade_id": "10576",
-      "acao_id": "2505",
-      "atividade": "Ação Cineclubista \"produção Polo 3\"",
-      "pub": 13
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "18849",
-      "acao_id": "3140",
-      "atividade": "I Workshop de Formação sobre Mediação EaD – Curso de Tecnologia em Sistemas para Internet",
-      "pub": 22
-    },
-    {
       "ano": "2020",
       "atividade_id": "18850",
       "acao_id": "3140",
@@ -115,18 +60,21 @@
       "acao_id": "3140",
       "atividade": "Visita à Unidade Tubarão da ArcelorMittal - Projeto Conectar",
       "pub": 28
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "18849",
+      "acao_id": "3140",
+      "atividade": "I Workshop de Formação sobre Mediação EaD – Curso de Tecnologia em Sistemas para Internet",
+      "pub": 22
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 140,
-  "impacto": 140,
+  "imp_eq": 99,
+  "impacto": 99,
   "temas": [
     {
       "tema": "Mulheres e inclusão",
-      "n": 1
-    },
-    {
-      "tema": "Cultura e arte",
       "n": 1
     },
     {
@@ -218,66 +166,6 @@
     {
       "nome": "Adriana Padua Lovatte",
       "slug": "adriana-padua-lovatte",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Amarildo Mendes Lemos",
-      "slug": "amarildo-mendes-lemos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "André Malverdes",
-      "slug": "andre-malverdes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcos Valério Guimarães",
-      "slug": "marcos-valerio-guimaraes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Diego do Nascimento Rodrigues Flores",
-      "slug": "diego-do-nascimento-rodrigues-flores",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Diego Ramiro Araoz Alves",
-      "slug": "diego-ramiro-araoz-alves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Denise Carla Goldner Coelho",
-      "slug": "denise-carla-goldner-coelho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Brígida Penna Rocha Moreira",
-      "slug": "brigida-penna-rocha-moreira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Edson Ferreira da Silva Júnior",
-      "slug": "edson-ferreira-da-silva-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Hugo Leonardo Castilhos dos Reis",
-      "slug": "hugo-leonardo-castilhos-dos-reis",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Francisco Xavier Pereira Neto",
-      "slug": "francisco-xavier-pereira-neto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gustavo Senna Martins de Almeida",
-      "slug": "gustavo-senna-martins-de-almeida",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ursula Dart Bottrel do Nascimento",
-      "slug": "ursula-dart-bottrel-do-nascimento",
       "acoes_comuns": 1
     },
     {
@@ -681,8 +569,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {

@@ -41,9 +41,9 @@
   "atividades": [
     {
       "ano": "2020",
-      "atividade_id": "19900",
+      "atividade_id": "19897",
       "acao_id": "3140",
-      "atividade": "Apresentação do Lampex na Jornada de Integração do Ifes",
+      "atividade": "Minicurso de Git/Github para a Jornada de Integração do IFES",
       "pub": 0
     },
     {
@@ -55,9 +55,9 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "19897",
+      "atividade_id": "19900",
       "acao_id": "3140",
-      "atividade": "Minicurso de Git/Github para a Jornada de Integração do IFES",
+      "atividade": "Apresentação do Lampex na Jornada de Integração do Ifes",
       "pub": 0
     },
     {
@@ -503,8 +503,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {

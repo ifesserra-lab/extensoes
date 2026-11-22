@@ -29,10 +29,31 @@
   "atividades": [
     {
       "ano": "2020",
+      "atividade_id": "20334",
+      "acao_id": "3140",
+      "atividade": "Workshop de Inteligência Artificial na Semana da Engenharia",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "19898",
+      "acao_id": "3140",
+      "atividade": "Site Institucional da Associação Shalom",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
       "atividade_id": "19902",
       "acao_id": "3140",
       "atividade": "Atendimento personalizado à comunidade através de monitorias",
       "pub": 3
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "19900",
+      "acao_id": "3140",
+      "atividade": "Apresentação do Lampex na Jornada de Integração do Ifes",
+      "pub": 0
     },
     {
       "ano": "2020",
@@ -50,24 +71,17 @@
     },
     {
       "ano": "2020",
+      "atividade_id": "19899",
+      "acao_id": "3140",
+      "atividade": "Site Responsivo Institucional do InovaSerra (Produto)",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
       "atividade_id": "20335",
       "acao_id": "3140",
       "atividade": "Manutenção do Site Institucional da Associação Shalom",
       "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "19898",
-      "acao_id": "3140",
-      "atividade": "Site Institucional da Associação Shalom",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "18018",
-      "acao_id": "3140",
-      "atividade": "Minicurso de Informática Básica – Módulo II",
-      "pub": 7
     },
     {
       "ano": "2020",
@@ -78,24 +92,10 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "19899",
+      "atividade_id": "18018",
       "acao_id": "3140",
-      "atividade": "Site Responsivo Institucional do InovaSerra (Produto)",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "20334",
-      "acao_id": "3140",
-      "atividade": "Workshop de Inteligência Artificial na Semana da Engenharia",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "19900",
-      "acao_id": "3140",
-      "atividade": "Apresentação do Lampex na Jornada de Integração do Ifes",
-      "pub": 0
+      "atividade": "Minicurso de Informática Básica – Módulo II",
+      "pub": 7
     }
   ],
   "imp_coord": 0,
@@ -519,8 +519,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {

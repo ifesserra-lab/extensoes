@@ -20,8 +20,8 @@
       "titulo": "Ifes Portas Abertas",
       "tipo": "Programa",
       "ano": "2018",
-      "n": 0,
-      "pub": 0
+      "n": 387,
+      "pub": 385
     },
     {
       "acao_id": "2107",
@@ -36,8 +36,8 @@
       "titulo": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
       "tipo": "Curso",
       "ano": "2023",
-      "n": 74,
-      "pub": 62
+      "n": 0,
+      "pub": 0
     },
     {
       "acao_id": "5357",
@@ -80,6 +80,17 @@
       ]
     },
     {
+      "acao_id": "2773",
+      "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "tipo": "Curso",
+      "ano": "2019",
+      "n": 13,
+      "pub": 6,
+      "funcoes": [
+        "PROFESSOR(A)"
+      ]
+    },
+    {
       "acao_id": "4209",
       "titulo": "ELETRICISTA INSTALADOR PREDIAL DE BAIXA TENSÃO",
       "tipo": "Curso",
@@ -88,17 +99,6 @@
       "pub": 23,
       "funcoes": [
         "COORDENADOR(A) ADJUNTO(A)"
-      ]
-    },
-    {
-      "acao_id": "4820",
-      "titulo": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
-      "tipo": "Curso",
-      "ano": "2023",
-      "n": 74,
-      "pub": 62,
-      "funcoes": [
-        "COORDENADOR(A)"
       ]
     },
     {
@@ -129,25 +129,18 @@
       "pub": 5
     },
     {
+      "ano": "2019",
+      "atividade_id": "9562",
+      "acao_id": "2773",
+      "atividade": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "pub": 6
+    },
+    {
       "ano": "2022",
       "atividade_id": "14474",
       "acao_id": "4209",
       "atividade": "ELETRICISTA INSTALADOR PREDIAL DE BAIXA TENSÃO",
       "pub": 23
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "20470",
-      "acao_id": "4820",
-      "atividade": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
-      "pub": 20
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "17244",
-      "acao_id": "4820",
-      "atividade": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
-      "pub": 42
     },
     {
       "ano": "2025",
@@ -157,13 +150,21 @@
       "pub": 29
     }
   ],
-  "imp_coord": 91,
-  "imp_eq": 45,
-  "impacto": 136,
+  "imp_coord": 414,
+  "imp_eq": 51,
+  "impacto": 465,
   "temas": [
     {
       "tema": "Mulheres e inclusão",
-      "n": 6
+      "n": 4
+    },
+    {
+      "tema": "Captação e ingresso",
+      "n": 1
+    },
+    {
+      "tema": "Escola e formação de professores",
+      "n": 1
     },
     {
       "tema": "Empreendedorismo e incubação",
@@ -177,9 +178,14 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Marcos Paulo Kohler Caldas",
-      "slug": "marcos-paulo-kohler-caldas",
-      "acoes_comuns": 3
+      "nome": "Fidelis Zanetti de Castro",
+      "slug": "fidelis-zanetti-de-castro",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Wagner Kirmse Caldas",
+      "slug": "wagner-kirmse-caldas",
+      "acoes_comuns": 2
     },
     {
       "nome": "Ana Rúbia Ramos Vicente",
@@ -187,18 +193,18 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Gina Carla Maciel",
-      "slug": "gina-carla-maciel",
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 2
     },
     {
-      "nome": "Eglalciane de Lyrio Tongo",
-      "slug": "eglalciane-de-lyrio-tongo",
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
       "acoes_comuns": 2
     },
     {
-      "nome": "Matheus Policário Amorim",
-      "slug": "matheus-policario-amorim",
+      "nome": "Marcos Paulo Kohler Caldas",
+      "slug": "marcos-paulo-kohler-caldas",
       "acoes_comuns": 2
     },
     {
@@ -217,28 +223,13 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Nauvia Maria Cancelieri",
       "slug": "nauvia-maria-cancelieri",
       "acoes_comuns": 1
     },
     {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Ana Paula Klauck",
       "slug": "ana-paula-klauck",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Fidelis Zanetti de Castro",
-      "slug": "fidelis-zanetti-de-castro",
       "acoes_comuns": 1
     },
     {
@@ -327,6 +318,16 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Cláudia Ribeiro de Moraes",
+      "slug": "claudia-ribeiro-de-moraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Priscila dos Santos Moreira",
+      "slug": "priscila-dos-santos-moreira",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Renner Sartório Camargo",
       "slug": "renner-sartorio-camargo",
       "acoes_comuns": 1
@@ -337,23 +338,23 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Edjane Martins da Silva",
-      "slug": "edjane-martins-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "David de Assis",
-      "slug": "david-de-assis",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Cynthia Kruger Quinino",
-      "slug": "cynthia-kruger-quinino",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Elika Capucho Delazare",
       "slug": "elika-capucho-delazare",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Gina Carla Maciel",
+      "slug": "gina-carla-maciel",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Eglalciane de Lyrio Tongo",
+      "slug": "eglalciane-de-lyrio-tongo",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Matheus Policário Amorim",
+      "slug": "matheus-policario-amorim",
       "acoes_comuns": 1
     },
     {

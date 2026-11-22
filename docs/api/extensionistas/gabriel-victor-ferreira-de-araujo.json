@@ -72,17 +72,17 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "11195",
-      "acao_id": "3140",
-      "atividade": "Desenvolvimento de uma Sistemática para Acompanhamento e Controle de Atendimento Discente no LAMPEX",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
       "atividade_id": "11192",
       "acao_id": "3140",
       "atividade": "Desenvolvimento de uma Sistemática para Agendamento do Atendimento à Comunidade no LAMPEX",
       "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "11184",
+      "acao_id": "3140",
+      "atividade": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+      "pub": 2
     },
     {
       "ano": "2020",
@@ -93,10 +93,10 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "11184",
+      "atividade_id": "11195",
       "acao_id": "3140",
-      "atividade": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-      "pub": 2
+      "atividade": "Desenvolvimento de uma Sistemática para Acompanhamento e Controle de Atendimento Discente no LAMPEX",
+      "pub": 0
     }
   ],
   "imp_coord": 0,
@@ -544,8 +544,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {

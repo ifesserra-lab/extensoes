@@ -6,6 +6,7 @@
     "2016",
     "2017",
     "2018",
+    "2019",
     "2020",
     "2021",
     "2024",
@@ -13,6 +14,7 @@
   ],
   "funcoes": [
     "APOIO TÉCNICO",
+    "AUXILIAR TÉCNICO",
     "COLABORADOR(A)",
     "COORDENADOR(A)",
     "COORDENADOR(A) ADJUNTO(A)",
@@ -94,6 +96,17 @@
       ]
     },
     {
+      "acao_id": "2773",
+      "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "tipo": "Curso",
+      "ano": "2019",
+      "n": 13,
+      "pub": 6,
+      "funcoes": [
+        "PALESTRANTE"
+      ]
+    },
+    {
       "acao_id": "3140",
       "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
       "tipo": "Programa",
@@ -152,6 +165,17 @@
       ]
     },
     {
+      "acao_id": "708",
+      "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
+      "tipo": "Curso",
+      "ano": "2016",
+      "n": 77,
+      "pub": 29,
+      "funcoes": [
+        "AUXILIAR TÉCNICO"
+      ]
+    },
+    {
       "acao_id": "899",
       "titulo": "SEMANA DE CONTROLE E AUTOMAÇÃO",
       "tipo": "Evento",
@@ -180,17 +204,17 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "9596",
-      "acao_id": "2021",
-      "atividade": "Minicurso: Ideias para brincar: Programando com Arduino e Raspberry Pi na Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 29
-    },
-    {
-      "ano": "2018",
       "atividade_id": "6522",
       "acao_id": "2021",
       "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
       "pub": 30
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9596",
+      "acao_id": "2021",
+      "atividade": "Minicurso: Ideias para brincar: Programando com Arduino e Raspberry Pi na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 29
     },
     {
       "ano": "2018",
@@ -201,24 +225,24 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "10619",
-      "acao_id": "2082",
-      "atividade": "Palestra \"Uma introdução à Robótica de Reabilitação e Robótica Vestível (Wearables Robotics)",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
       "atividade_id": "6874",
       "acao_id": "2082",
       "atividade": "Mulheres na Ciência",
       "pub": 17
     },
     {
-      "ano": "2020",
-      "atividade_id": "19126",
-      "acao_id": "3140",
-      "atividade": "27th Brazilian Symposium on Formal Methods",
+      "ano": "2018",
+      "atividade_id": "10619",
+      "acao_id": "2082",
+      "atividade": "Palestra \"Uma introdução à Robótica de Reabilitação e Robótica Vestível (Wearables Robotics)",
       "pub": 0
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "9562",
+      "acao_id": "2773",
+      "atividade": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "pub": 6
     },
     {
       "ano": "2020",
@@ -226,6 +250,13 @@
       "acao_id": "3140",
       "atividade": "Visita Técnica à Brametal",
       "pub": 9
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "19126",
+      "acao_id": "3140",
+      "atividade": "27th Brazilian Symposium on Formal Methods",
+      "pub": 0
     },
     {
       "ano": "2020",
@@ -250,10 +281,10 @@
     },
     {
       "ano": "2024",
-      "atividade_id": "20161",
+      "atividade_id": "21813",
       "acao_id": "5086",
-      "atividade": "I Torneio e Mostra Tecnológica de Robótica do Ifes - Campus Serra (TMTR)",
-      "pub": 51
+      "atividade": "Minicurso: Treinamento em Robótica",
+      "pub": 9
     },
     {
       "ano": "2024",
@@ -264,10 +295,10 @@
     },
     {
       "ano": "2024",
-      "atividade_id": "21813",
+      "atividade_id": "20161",
       "acao_id": "5086",
-      "atividade": "Minicurso: Treinamento em Robótica",
-      "pub": 9
+      "atividade": "I Torneio e Mostra Tecnológica de Robótica do Ifes - Campus Serra (TMTR)",
+      "pub": 51
     },
     {
       "ano": "2025",
@@ -278,6 +309,13 @@
     },
     {
       "ano": "2016",
+      "atividade_id": "1524",
+      "acao_id": "708",
+      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
+      "pub": 15
+    },
+    {
+      "ano": "2016",
       "atividade_id": "2732",
       "acao_id": "899",
       "atividade": "SEMANA DE CONTROLE E AUTOMAÇÃO",
@@ -285,8 +323,8 @@
     }
   ],
   "imp_coord": 169,
-  "imp_eq": 169,
-  "impacto": 338,
+  "imp_eq": 190,
+  "impacto": 359,
   "temas": [
     {
       "tema": "Robótica e cultura maker",
@@ -294,10 +332,14 @@
     },
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 1
+      "n": 2
     },
     {
       "tema": "Mulheres e inclusão",
+      "n": 1
+    },
+    {
+      "tema": "Escola e formação de professores",
       "n": 1
     }
   ],
@@ -305,7 +347,12 @@
     {
       "nome": "Emmanuel Marques Silva",
       "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 5
+      "acoes_comuns": 7
+    },
+    {
+      "nome": "Karin Satie Komati",
+      "slug": "karin-satie-komati",
+      "acoes_comuns": 4
     },
     {
       "nome": "Rosiane Ribeiro Rocha",
@@ -318,8 +365,33 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Karin Satie Komati",
-      "slug": "karin-satie-komati",
+      "nome": "Luis Henrique Rosado Torres",
+      "slug": "luis-henrique-rosado-torres",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Flávio Barcelos Braz da Silva",
+      "slug": "flavio-barcelos-braz-da-silva",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Ronaldo Aparecida Marques",
+      "slug": "ronaldo-aparecida-marques",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Christian Mariani Lucas dos Santos",
+      "slug": "christian-mariani-lucas-dos-santos",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Elizangela Campos da Rosa Broetto",
+      "slug": "elizangela-campos-da-rosa-broetto",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Edilson Luiz do Nascimento",
+      "slug": "edilson-luiz-do-nascimento",
       "acoes_comuns": 3
     },
     {
@@ -328,28 +400,13 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Luis Henrique Rosado Torres",
-      "slug": "luis-henrique-rosado-torres",
+      "nome": "Humberto Henrique Ramos Brotto",
+      "slug": "humberto-henrique-ramos-brotto",
       "acoes_comuns": 2
     },
     {
-      "nome": "Flávio Barcelos Braz da Silva",
-      "slug": "flavio-barcelos-braz-da-silva",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Ronaldo Aparecida Marques",
-      "slug": "ronaldo-aparecida-marques",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Christian Mariani Lucas dos Santos",
-      "slug": "christian-mariani-lucas-dos-santos",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Elizangela Campos da Rosa Broetto",
-      "slug": "elizangela-campos-da-rosa-broetto",
+      "nome": "Rodrigo Fernandes Calhau",
+      "slug": "rodrigo-fernandes-calhau",
       "acoes_comuns": 2
     },
     {
@@ -358,8 +415,18 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Edilson Luiz do Nascimento",
-      "slug": "edilson-luiz-do-nascimento",
+      "nome": "Leonardo Azevedo Scardua",
+      "slug": "leonardo-azevedo-scardua",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Giovani Zanetti Neto",
+      "slug": "giovani-zanetti-neto",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Felipe Frechiani de Oliveira",
+      "slug": "felipe-frechiani-de-oliveira",
       "acoes_comuns": 2
     },
     {
@@ -408,6 +475,16 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Bruno Ramos Gonzaga",
+      "slug": "bruno-ramos-gonzaga",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Tatiane Policário Chagas",
+      "slug": "tatiane-policario-chagas",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Wagner Scopel Falcão",
       "slug": "wagner-scopel-falcao",
       "acoes_comuns": 2
@@ -418,6 +495,11 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Wagner Kirmse Caldas",
+      "slug": "wagner-kirmse-caldas",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Bruno Cardoso Coutinho",
       "slug": "bruno-cardoso-coutinho",
       "acoes_comuns": 2
@@ -425,6 +507,11 @@
     {
       "nome": "Adelson Pereira do Nascimento",
       "slug": "adelson-pereira-do-nascimento",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Daniel Cruz Cavalieri",
+      "slug": "daniel-cruz-cavalieri",
       "acoes_comuns": 2
     },
     {
@@ -488,26 +575,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Humberto Henrique Ramos Brotto",
-      "slug": "humberto-henrique-ramos-brotto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Leonardo Azevedo Scardua",
-      "slug": "leonardo-azevedo-scardua",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Giovani Zanetti Neto",
-      "slug": "giovani-zanetti-neto",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Alessandro Bermudes Gomes",
       "slug": "alessandro-bermudes-gomes",
       "acoes_comuns": 1
@@ -520,11 +587,6 @@
     {
       "nome": "Dirceu Soares Júnior",
       "slug": "dirceu-soares-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
       "acoes_comuns": 1
     },
     {
@@ -768,11 +830,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Bruno Ramos Gonzaga",
-      "slug": "bruno-ramos-gonzaga",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Nauvia Maria Cancelieri",
       "slug": "nauvia-maria-cancelieri",
       "acoes_comuns": 1
@@ -780,11 +837,6 @@
     {
       "nome": "Ana Paula Klauck",
       "slug": "ana-paula-klauck",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Tatiane Policário Chagas",
-      "slug": "tatiane-policario-chagas",
       "acoes_comuns": 1
     },
     {
@@ -810,6 +862,16 @@
     {
       "nome": "Adriana Padua Lovatte",
       "slug": "adriana-padua-lovatte",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Cláudia Ribeiro de Moraes",
+      "slug": "claudia-ribeiro-de-moraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Priscila dos Santos Moreira",
+      "slug": "priscila-dos-santos-moreira",
       "acoes_comuns": 1
     },
     {
@@ -1048,11 +1110,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Daniel Cruz Cavalieri",
-      "slug": "daniel-cruz-cavalieri",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Kamila Scalzer",
       "slug": "kamila-scalzer",
       "acoes_comuns": 1
@@ -1153,8 +1210,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {
@@ -1443,11 +1500,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Wagner Kirmse Caldas",
-      "slug": "wagner-kirmse-caldas",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Maxine Amorim Silva Gois",
       "slug": "maxine-amorim-silva-gois",
       "acoes_comuns": 1
@@ -1720,6 +1772,31 @@
     {
       "nome": "Leticia Comissario da Silva",
       "slug": "leticia-comissario-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Carlos Lins Borges Azevedo",
+      "slug": "carlos-lins-borges-azevedo",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Aguinaldo Barata",
+      "slug": "aguinaldo-barata",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Cassius Zanetti Resende",
+      "slug": "cassius-zanetti-resende",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Wagner Teixeira da Costa",
+      "slug": "wagner-teixeira-da-costa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Paulo Sérgio dos Santos Júnior",
+      "slug": "paulo-sergio-dos-santos-junior",
       "acoes_comuns": 1
     },
     {

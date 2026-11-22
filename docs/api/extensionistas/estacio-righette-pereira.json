@@ -45,17 +45,17 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "6520",
-      "acao_id": "2021",
-      "atividade": "Exposição de experimentos em física - Mostra científica",
-      "pub": 9
-    },
-    {
-      "ano": "2018",
       "atividade_id": "9595",
       "acao_id": "2021",
       "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
       "pub": 0
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "6520",
+      "acao_id": "2021",
+      "atividade": "Exposição de experimentos em física - Mostra científica",
+      "pub": 9
     },
     {
       "ano": "2018",

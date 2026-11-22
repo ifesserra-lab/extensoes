@@ -52,30 +52,9 @@
   "atividades": [
     {
       "ano": "2020",
-      "atividade_id": "19126",
-      "acao_id": "3140",
-      "atividade": "27th Brazilian Symposium on Formal Methods",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "21062",
-      "acao_id": "3140",
-      "atividade": "Equipe de organização do SCAI 2025",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
       "atividade_id": "19128",
       "acao_id": "3140",
       "atividade": "9th School of Theoretical Computer Science and Formal Methods",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "21060",
-      "acao_id": "3140",
-      "atividade": "Desenvolvimento do perfil da rede social Linkedin para o Lampex",
       "pub": 0
     },
     {
@@ -90,6 +69,27 @@
       "atividade_id": "19900",
       "acao_id": "3140",
       "atividade": "Apresentação do Lampex na Jornada de Integração do Ifes",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "19126",
+      "acao_id": "3140",
+      "atividade": "27th Brazilian Symposium on Formal Methods",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "21060",
+      "acao_id": "3140",
+      "atividade": "Desenvolvimento do perfil da rede social Linkedin para o Lampex",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "21062",
+      "acao_id": "3140",
+      "atividade": "Equipe de organização do SCAI 2025",
       "pub": 0
     },
     {
@@ -542,8 +542,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Isabella Bissoli",
-      "slug": "isabella-bissoli",
+      "nome": "Isabella Bissoli Guimarães",
+      "slug": "isabella-bissoli-guimaraes",
       "acoes_comuns": 1
     },
     {
