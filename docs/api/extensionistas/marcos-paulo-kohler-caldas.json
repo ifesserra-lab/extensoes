@@ -4,11 +4,15 @@
   "resumo_ia": null,
   "anos": [
     "2022",
+    "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
   ],
   "funcoes": [
+    "COLABORADOR(A)",
     "MEMBRO DE COMITÊ GESTOR",
+    "ORIENTADOR(A)",
     "PROFESSOR(A)"
   ],
   "acoes_coordenadas": [],
@@ -21,6 +25,18 @@
       "n": 26,
       "pub": 23,
       "funcoes": [
+        "PROFESSOR(A)"
+      ]
+    },
+    {
+      "acao_id": "4820",
+      "titulo": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
+      "tipo": "Curso",
+      "ano": "2023",
+      "n": 74,
+      "pub": 62,
+      "funcoes": [
+        "ORIENTADOR(A)",
         "PROFESSOR(A)"
       ]
     },
@@ -45,6 +61,17 @@
       "funcoes": [
         "PROFESSOR(A)"
       ]
+    },
+    {
+      "acao_id": "5852",
+      "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
+      "tipo": "Projeto",
+      "ano": "2026",
+      "n": 398,
+      "pub": 265,
+      "funcoes": [
+        "COLABORADOR(A)"
+      ]
     }
   ],
   "atividades": [
@@ -56,11 +83,18 @@
       "pub": 23
     },
     {
-      "ano": "2024",
-      "atividade_id": "22201",
-      "acao_id": "5086",
-      "atividade": "II Torneio e Mostra Tecnológica de Robótica do Ifes - Campus Serra (TMTR)",
-      "pub": 112
+      "ano": "2023",
+      "atividade_id": "17244",
+      "acao_id": "4820",
+      "atividade": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
+      "pub": 42
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "20470",
+      "acao_id": "4820",
+      "atividade": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
+      "pub": 20
     },
     {
       "ano": "2024",
@@ -70,17 +104,35 @@
       "pub": 51
     },
     {
+      "ano": "2024",
+      "atividade_id": "22201",
+      "acao_id": "5086",
+      "atividade": "II Torneio e Mostra Tecnológica de Robótica do Ifes - Campus Serra (TMTR)",
+      "pub": 112
+    },
+    {
       "ano": "2025",
       "atividade_id": "20642",
       "acao_id": "5645",
       "atividade": "Asas para o Futuro - Eletricista Instalador Predial em Baixa Tensão",
       "pub": 29
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22066",
+      "acao_id": "5852",
+      "atividade": "Palestra promovida pelo LIEFIS: \"Finanças Pessoais: Eu, Meu Dinheiro e Minhas Decisões.",
+      "pub": 27
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 215,
-  "impacto": 215,
+  "imp_eq": 304,
+  "impacto": 304,
   "temas": [
+    {
+      "tema": "Mulheres e inclusão",
+      "n": 3
+    },
     {
       "tema": "Empreendedorismo e incubação",
       "n": 1
@@ -88,16 +140,37 @@
     {
       "tema": "Robótica e cultura maker",
       "n": 1
-    },
-    {
-      "tema": "Mulheres e inclusão",
-      "n": 1
     }
   ],
   "colaboradores": [
     {
       "nome": "Tatiane Policário Chagas",
       "slug": "tatiane-policario-chagas",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Eglalciane de Lyrio Tongo",
+      "slug": "eglalciane-de-lyrio-tongo",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Gina Carla Maciel",
+      "slug": "gina-carla-maciel",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Matheus Policário Amorim",
+      "slug": "matheus-policario-amorim",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Luma Tavares Lopes de Souza",
+      "slug": "luma-tavares-lopes-de-souza",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Thiago Almeida Deps Caldeira",
+      "slug": "thiago-almeida-deps-caldeira",
       "acoes_comuns": 2
     },
     {
@@ -108,6 +181,26 @@
     {
       "nome": "Nicolas Nasário Ferreira",
       "slug": "nicolas-nasario-ferreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Edjane Martins da Silva",
+      "slug": "edjane-martins-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "David de Assis",
+      "slug": "david-de-assis",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Bruno Ramos Gonzaga",
+      "slug": "bruno-ramos-gonzaga",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Cynthia Kruger Quinino",
+      "slug": "cynthia-kruger-quinino",
       "acoes_comuns": 1
     },
     {
@@ -123,11 +216,6 @@
     {
       "nome": "Amanda Frasson Nascimento Martins",
       "slug": "amanda-frasson-nascimento-martins",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Luma Tavares Lopes de Souza",
-      "slug": "luma-tavares-lopes-de-souza",
       "acoes_comuns": 1
     },
     {
@@ -188,11 +276,6 @@
     {
       "nome": "Thiago Henrique Ezequiel dos Santos",
       "slug": "thiago-henrique-ezequiel-dos-santos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Thiago Almeida Deps Caldeira",
-      "slug": "thiago-almeida-deps-caldeira",
       "acoes_comuns": 1
     },
     {
@@ -296,23 +379,128 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Gina Carla Maciel",
-      "slug": "gina-carla-maciel",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Eglalciane de Lyrio Tongo",
-      "slug": "eglalciane-de-lyrio-tongo",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Matheus Policário Amorim",
-      "slug": "matheus-policario-amorim",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Manuelly Soares Silva",
       "slug": "manuelly-soares-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Elinario Santos Costa",
+      "slug": "elinario-santos-costa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ronaldo Aparecida Marques",
+      "slug": "ronaldo-aparecida-marques",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Edilson Luiz do Nascimento",
+      "slug": "edilson-luiz-do-nascimento",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Jefferson Ribeiro de Lima",
+      "slug": "jefferson-ribeiro-de-lima",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Alessandro Bermudes Gomes",
+      "slug": "alessandro-bermudes-gomes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Juliano Antônio da Silveira",
+      "slug": "juliano-antonio-da-silveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Irlane Schmidt da Silva Alves",
+      "slug": "irlane-schmidt-da-silva-alves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Irene Schmidt da Silva Alves",
+      "slug": "irene-schmidt-da-silva-alves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Mafe Mattos",
+      "slug": "mafe-mattos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Thalison Vinícius Euzebio Ribeiro",
+      "slug": "thalison-vinicius-euzebio-ribeiro",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Alex Rossoni Junior",
+      "slug": "alex-rossoni-junior",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Luiz Guilherme de Souza Zottich",
+      "slug": "luiz-guilherme-de-souza-zottich",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "João Pedro Pagotto da Costa",
+      "slug": "joao-pedro-pagotto-da-costa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Gustavo Laube Schwartz",
+      "slug": "gustavo-laube-schwartz",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Nicole Ribeiro Schayder da Silva",
+      "slug": "nicole-ribeiro-schayder-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Lorenzzo Gabriel Ramos Doelinger Oliveira",
+      "slug": "lorenzzo-gabriel-ramos-doelinger-oliveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Renata Baptista",
+      "slug": "renata-baptista",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Patricia Maria Bortolon",
+      "slug": "patricia-maria-bortolon",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Pedro Carvalho Goularte",
+      "slug": "pedro-carvalho-goularte",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Felipe Becalli Trindade",
+      "slug": "felipe-becalli-trindade",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Maycon Pequeno Silva",
+      "slug": "maycon-pequeno-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Guilherme Borges Cabral",
+      "slug": "guilherme-borges-cabral",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leila de Fátima Silva de Abreu",
+      "slug": "leila-de-fatima-silva-de-abreu",
       "acoes_comuns": 1
     }
   ]

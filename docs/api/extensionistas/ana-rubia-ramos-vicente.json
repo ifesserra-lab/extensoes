@@ -9,7 +9,6 @@
   ],
   "funcoes": [
     "ALUNO(A) VOLUNTARIO",
-    "MONITOR(A)",
     "PALESTRANTE"
   ],
   "acoes_coordenadas": [],
@@ -23,17 +22,6 @@
       "pub": 37,
       "funcoes": [
         "ALUNO(A) VOLUNTARIO"
-      ]
-    },
-    {
-      "acao_id": "2082",
-      "titulo": "Mulheres na Ciência",
-      "tipo": "Curso",
-      "ano": "2018",
-      "n": 53,
-      "pub": 25,
-      "funcoes": [
-        "MONITOR(A)"
       ]
     },
     {
@@ -80,13 +68,6 @@
       "pub": 37
     },
     {
-      "ano": "2018",
-      "atividade_id": "6873",
-      "acao_id": "2082",
-      "atividade": "Mulheres na Ciência",
-      "pub": 11
-    },
-    {
       "ano": "2019",
       "atividade_id": "9225",
       "acao_id": "2675",
@@ -109,8 +90,8 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 54,
-  "impacto": 54,
+  "imp_eq": 43,
+  "impacto": 43,
   "temas": [
     {
       "tema": "Cultura e arte",
@@ -118,7 +99,7 @@
     },
     {
       "tema": "Mulheres e inclusão",
-      "n": 2
+      "n": 1
     },
     {
       "tema": "Empreendedorismo e incubação",
@@ -139,21 +120,6 @@
     {
       "nome": "Paulo Ricardo Viana Ferreira",
       "slug": "paulo-ricardo-viana-ferreira",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Bruno Ramos Gonzaga",
-      "slug": "bruno-ramos-gonzaga",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Tatiane Policário Chagas",
-      "slug": "tatiane-policario-chagas",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Sarah Silva Ferreira",
-      "slug": "sarah-silva-ferreira",
       "acoes_comuns": 2
     },
     {
@@ -222,73 +188,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Giordana dos Santos Sperandio",
-      "slug": "giordana-dos-santos-sperandio",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Éllen Oliveira Silva Neves",
-      "slug": "ellen-oliveira-silva-neves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Alessandra Aguiar Vilarinho",
-      "slug": "alessandra-aguiar-vilarinho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Nauvia Maria Cancelieri",
-      "slug": "nauvia-maria-cancelieri",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ana Paula Klauck",
-      "slug": "ana-paula-klauck",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Fidelis Zanetti de Castro",
-      "slug": "fidelis-zanetti-de-castro",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ernani Leite Ribeiro Filho",
-      "slug": "ernani-leite-ribeiro-filho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Josué Rego da Silva",
-      "slug": "josue-rego-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Wagner Scopel Falcão",
-      "slug": "wagner-scopel-falcao",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Maria Gabriela Siqueira Tavares",
-      "slug": "maria-gabriela-siqueira-tavares",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Graziela Barboza Guaitolini",
-      "slug": "graziela-barboza-guaitolini",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Adriana Padua Lovatte",
-      "slug": "adriana-padua-lovatte",
+      "nome": "Bruno Ramos Gonzaga",
+      "slug": "bruno-ramos-gonzaga",
       "acoes_comuns": 1
     },
     {
@@ -337,8 +238,18 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Tatiane Policário Chagas",
+      "slug": "tatiane-policario-chagas",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Felipe Frechiani de Oliveira",
       "slug": "felipe-frechiani-de-oliveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Sarah Silva Ferreira",
+      "slug": "sarah-silva-ferreira",
       "acoes_comuns": 1
     },
     {

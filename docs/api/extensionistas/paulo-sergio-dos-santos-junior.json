@@ -13,7 +13,8 @@
     "COLABORADOR(A)",
     "COORDENADOR(A)",
     "COORDENADOR(A) ADJUNTO(A)",
-    "INSTRUTOR(A)"
+    "INSTRUTOR(A)",
+    "SUPERVISOR(A)"
   ],
   "acoes_coordenadas": [
     {
@@ -51,6 +52,17 @@
       "pub": 0,
       "funcoes": [
         "COORDENADOR(A)"
+      ]
+    },
+    {
+      "acao_id": "1795",
+      "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
+      "tipo": "Projeto",
+      "ano": "2018",
+      "n": 7,
+      "pub": 0,
+      "funcoes": [
+        "SUPERVISOR(A)"
       ]
     },
     {
@@ -162,6 +174,13 @@
       "pub": 0
     },
     {
+      "ano": "2018",
+      "atividade_id": "5638",
+      "acao_id": "1795",
+      "atividade": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
+      "pub": 0
+    },
+    {
       "ano": "2019",
       "atividade_id": "7600",
       "acao_id": "2193",
@@ -246,6 +265,10 @@
       "n": 2
     },
     {
+      "tema": "Ciência e divulgação",
+      "n": 1
+    },
+    {
       "tema": "Robótica e cultura maker",
       "n": 1
     }
@@ -255,6 +278,16 @@
       "nome": "Rodrigo Fernandes Calhau",
       "slug": "rodrigo-fernandes-calhau",
       "acoes_comuns": 5
+    },
+    {
+      "nome": "Moisés Savedra Omena",
+      "slug": "moises-savedra-omena",
+      "acoes_comuns": 5
+    },
+    {
+      "nome": "Sergio Nery Simões",
+      "slug": "sergio-nery-simoes",
+      "acoes_comuns": 4
     },
     {
       "nome": "Carlos Lins Borges Azevedo",
@@ -267,18 +300,8 @@
       "acoes_comuns": 4
     },
     {
-      "nome": "Moisés Savedra Omena",
-      "slug": "moises-savedra-omena",
-      "acoes_comuns": 4
-    },
-    {
       "nome": "Felipe Frechiani de Oliveira",
       "slug": "felipe-frechiani-de-oliveira",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Sergio Nery Simões",
-      "slug": "sergio-nery-simoes",
       "acoes_comuns": 3
     },
     {
@@ -294,6 +317,21 @@
     {
       "nome": "Maria Luiza Guimaraes Silva",
       "slug": "maria-luiza-guimaraes-silva",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Helen França Medeiros",
+      "slug": "helen-franca-medeiros",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Magno Macedo de Oliveira",
+      "slug": "magno-macedo-de-oliveira",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Lucas Gomes Flegler",
+      "slug": "lucas-gomes-flegler",
       "acoes_comuns": 2
     },
     {
@@ -349,6 +387,11 @@
     {
       "nome": "Yago Souza Santos",
       "slug": "yago-souza-santos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Adriana Padua Lovatte",
+      "slug": "adriana-padua-lovatte",
       "acoes_comuns": 1
     },
     {
@@ -712,11 +755,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Lucas Gomes Flegler",
-      "slug": "lucas-gomes-flegler",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Tarcisio Bruni Rangel",
       "slug": "tarcisio-bruni-rangel",
       "acoes_comuns": 1
@@ -774,16 +812,6 @@
     {
       "nome": "Flávio Giraldeli Bianca",
       "slug": "flavio-giraldeli-bianca",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Helen França Medeiros",
-      "slug": "helen-franca-medeiros",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Magno Macedo de Oliveira",
-      "slug": "magno-macedo-de-oliveira",
       "acoes_comuns": 1
     },
     {

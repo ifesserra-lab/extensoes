@@ -1,0 +1,34 @@
+{
+  "atividade_id": "22072",
+  "numero": "008",
+  "atividade": "SOF - Serviço de Orientação Financeira",
+  "acao_id": "5852",
+  "acao_titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
+  "processo": "23158.002622/2025-41",
+  "coordenador_acao": "Emmanuel Marques Silva",
+  "publico_alvo": {
+    "total": 10,
+    "aprovados": 10,
+    "certificados": 10,
+    "situacao": {
+      "APROVADO": 10
+    }
+  },
+  "equipe_execucao": [
+    {
+      "nome": "Irene Schmidt da Silva Alves",
+      "funcao": "COLABORADOR(A)",
+      "vinculo": "Convidado"
+    },
+    {
+      "nome": "Juliano Antônio da Silveira",
+      "funcao": "EXTENSIONISTA",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "funcao": "ORIENTADOR(A)",
+      "vinculo": "Servidor"
+    }
+  ]
+}

@@ -15,8 +15,8 @@
       "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
       "tipo": "Projeto",
       "ano": "2026",
-      "n": 343,
-      "pub": 252,
+      "n": 398,
+      "pub": 265,
       "funcoes": [
         "PALESTRANTE"
       ]
@@ -54,6 +54,11 @@
     {
       "nome": "Ronaldo Aparecida Marques",
       "slug": "ronaldo-aparecida-marques",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marcos Paulo Kohler Caldas",
+      "slug": "marcos-paulo-kohler-caldas",
       "acoes_comuns": 1
     },
     {
@@ -164,6 +169,11 @@
     {
       "nome": "Guilherme Borges Cabral",
       "slug": "guilherme-borges-cabral",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leila de Fátima Silva de Abreu",
+      "slug": "leila-de-fatima-silva-de-abreu",
       "acoes_comuns": 1
     }
   ]

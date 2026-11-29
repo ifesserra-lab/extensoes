@@ -1,6 +1,20 @@
 {
   "com": [
     {
+      "acao_id": "5989",
+      "titulo": "I COLÓQUIO DE PRODUÇÃO E CRIATIVIDADE – CAMPUS SERRA",
+      "tipo": "Evento",
+      "coordenador": "Adrianna Machado Meneguelli",
+      "coordenador_slug": null,
+      "ano": "2026",
+      "inicio": "20/10/2025",
+      "termino": "21/10/2025",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 0,
+      "eq": 1
+    },
+    {
       "acao_id": "5546",
       "titulo": "Clube de leitura",
       "tipo": "Curso",
@@ -29,25 +43,25 @@
       "eq": 1
     },
     {
-      "acao_id": "4847",
-      "titulo": "Projeto Avançar – Nivelamento em Matemática",
-      "tipo": "Curso",
+      "acao_id": "4597",
+      "titulo": "O IFES é o meu lugar",
+      "tipo": "Projeto",
       "coordenador": "Augusto Cesar Machado Ramos",
       "coordenador_slug": "augusto-cesar-machado-ramos",
       "ano": "2023",
-      "inicio": "18/03/2024",
-      "termino": "29/11/2024",
+      "inicio": "03/04/2023",
+      "termino": "22/11/2023",
       "ultimo": "nunca enviado",
       "pendente": true,
-      "pub": 0,
-      "eq": 2
+      "pub": 79,
+      "eq": 8
     },
     {
       "acao_id": "2522",
       "titulo": "I Seminário do Núcleo de Estudos Afro-Brasileiros e Indígenas do Ifes Campus Serra – Levantamento das referências culturais de São José do Queimado, Serra/ES",
       "tipo": "Evento",
       "coordenador": "Diego Ramiro Araoz Alves",
-      "coordenador_slug": null,
+      "coordenador_slug": "diego-ramiro-araoz-alves",
       "ano": "2019",
       "inicio": "04/07/2019",
       "termino": "05/07/2019",
@@ -55,6 +69,20 @@
       "pendente": true,
       "pub": 0,
       "eq": 1
+    },
+    {
+      "acao_id": "4629",
+      "titulo": "“Conversando sobre”",
+      "tipo": "Evento",
+      "coordenador": "Erica Giles Bragança",
+      "coordenador_slug": null,
+      "ano": "2023",
+      "inicio": "29/08/2023",
+      "termino": "29/08/2023",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 2,
+      "eq": 2
     },
     {
       "acao_id": "1263",
@@ -141,25 +169,11 @@
       "eq": 0
     },
     {
-      "acao_id": "2366",
-      "titulo": "Fitoterápicos em Horta: Compostos Químicos em Ação",
-      "tipo": "Projeto",
-      "coordenador": "Nauvia Maria Cancelieri",
-      "coordenador_slug": "nauvia-maria-cancelieri",
-      "ano": "2019",
-      "inicio": "09/09/2018",
-      "termino": "12/12/2020",
-      "ultimo": "nunca enviado",
-      "pendente": true,
-      "pub": 34,
-      "eq": 1
-    },
-    {
       "acao_id": "3946",
       "titulo": "Estudos e Práticas para Simulação de Organizações Internacionais e Direitos Humanos",
       "tipo": "Programa",
       "coordenador": "Nicole Silva Loss",
-      "coordenador_slug": null,
+      "coordenador_slug": "nicole-silva-loss",
       "ano": "2022",
       "inicio": "08/08/2022",
       "termino": "25/08/2022",
@@ -211,18 +225,32 @@
       "eq": 15
     },
     {
-      "acao_id": "3140",
-      "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-      "tipo": "Programa",
-      "coordenador": "Ronaldo Aparecida Marques",
-      "coordenador_slug": "ronaldo-aparecida-marques",
+      "acao_id": "2913",
+      "titulo": "Projeto \"Física e Química na Prática\"",
+      "tipo": "Projeto",
+      "coordenador": "Rosiane Ribeiro Rocha",
+      "coordenador_slug": "rosiane-ribeiro-rocha",
       "ano": "2020",
-      "inicio": "24/07/2020",
-      "termino": "30/11/2030",
+      "inicio": "10/02/2020",
+      "termino": "09/02/2021",
       "ultimo": "nunca enviado",
       "pendente": true,
-      "pub": 932,
-      "eq": 166
+      "pub": 0,
+      "eq": 4
+    },
+    {
+      "acao_id": "1945",
+      "titulo": "Intenção Profissional",
+      "tipo": "Projeto",
+      "coordenador": "Wallas Gusmão Thomas",
+      "coordenador_slug": "wallas-gusmao-thomas",
+      "ano": "2018",
+      "inicio": "01/08/2018",
+      "termino": "09/11/2018",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 52,
+      "eq": 8
     },
     {
       "acao_id": "6297",
@@ -240,6 +268,20 @@
     }
   ],
   "zero": [
+    {
+      "acao_id": "3643",
+      "titulo": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
+      "tipo": "Projeto",
+      "coordenador": "Adelson Pereira do Nascimento",
+      "coordenador_slug": "adelson-pereira-do-nascimento",
+      "ano": "2022",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "15/12/2024",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
     {
       "acao_id": "5199",
       "titulo": "JOVEM APRENDIZ IFES CAMPUS SERRA",
@@ -283,6 +325,34 @@
       "eq": 0
     },
     {
+      "acao_id": "1597",
+      "titulo": "Oficina de Crochê Tramando",
+      "tipo": "Curso",
+      "coordenador": "Alessandra Aguiar Vilarinho",
+      "coordenador_slug": "alessandra-aguiar-vilarinho",
+      "ano": "2018",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "02/03/2018",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "6012",
+      "titulo": "Oficina de Crochê Tramando",
+      "tipo": "Projeto",
+      "coordenador": "Alessandra Aguiar Vilarinho",
+      "coordenador_slug": "alessandra-aguiar-vilarinho",
+      "ano": "2026",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 0,
+      "eq": 0
+    },
+    {
       "acao_id": "1648",
       "titulo": "Projeto Expedição IFES – Conhecendo o Brasil",
       "tipo": "Projeto",
@@ -311,20 +381,6 @@
       "eq": 0
     },
     {
-      "acao_id": "2505",
-      "titulo": "Circuito Audiovisual",
-      "tipo": "Projeto",
-      "coordenador": "Amarildo Mendes Lemos",
-      "coordenador_slug": "amarildo-mendes-lemos",
-      "ano": "2019",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "17/09/2021",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
       "acao_id": "392",
       "titulo": "Curso de Leitura em Língua Inglesa",
       "tipo": "Curso",
@@ -339,6 +395,20 @@
       "eq": 0
     },
     {
+      "acao_id": "628",
+      "titulo": "Gametalk: vamos falar sobre games?",
+      "tipo": "Curso",
+      "coordenador": "Ana Paula Klauck",
+      "coordenador_slug": "ana-paula-klauck",
+      "ano": "2016",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "09/08/2016",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
       "acao_id": "709",
       "titulo": "Let's Talk: Conversação em língua inglesa",
       "tipo": "Projeto",
@@ -348,6 +418,20 @@
       "inicio": "",
       "termino": "",
       "ultimo": "nunca enviado",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "718",
+      "titulo": "Programa Regular de Promoção da Cultura e da Arte no Ifes Campus Serra",
+      "tipo": "Programa",
+      "coordenador": "Ana Paula Klauck",
+      "coordenador_slug": "ana-paula-klauck",
+      "ano": "2016",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "22/09/2017",
       "pendente": false,
       "pub": 0,
       "eq": 0
@@ -423,9 +507,9 @@
       "eq": 0
     },
     {
-      "acao_id": "4597",
-      "titulo": "O IFES é o meu lugar",
-      "tipo": "Projeto",
+      "acao_id": "4847",
+      "titulo": "Projeto Avançar – Nivelamento em Matemática",
+      "tipo": "Curso",
       "coordenador": "Augusto Cesar Machado Ramos",
       "coordenador_slug": "augusto-cesar-machado-ramos",
       "ano": "2023",
@@ -437,43 +521,15 @@
       "eq": 0
     },
     {
-      "acao_id": "4617",
-      "titulo": "Projeto Expedição IFES",
-      "tipo": "Evento",
-      "coordenador": "Bene Regis Figueiredo",
-      "coordenador_slug": "bene-regis-figueiredo",
-      "ano": "2023",
+      "acao_id": "3431",
+      "titulo": "Lampex + empreendedor",
+      "tipo": "Projeto",
+      "coordenador": "Bruno Cardoso Coutinho",
+      "coordenador_slug": "bruno-cardoso-coutinho",
+      "ano": "2021",
       "inicio": "",
       "termino": "",
-      "ultimo": "06/10/2023",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "388",
-      "titulo": "Curso de Aprofundamento de Estudos em Matemática Aplicada à Engenharia",
-      "tipo": "Curso",
-      "coordenador": "Bruno Ramos Gonzaga",
-      "coordenador_slug": "bruno-ramos-gonzaga",
-      "ano": "2014",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "nunca enviado",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "451",
-      "titulo": "Tutoria de Estudos Orientados em Matemática Nº 01/2014",
-      "tipo": "Curso",
-      "coordenador": "Bruno Ramos Gonzaga",
-      "coordenador_slug": "bruno-ramos-gonzaga",
-      "ano": "2015",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "nunca enviado",
+      "ultimo": "06/10/2021",
       "pendente": false,
       "pub": 0,
       "eq": 0
@@ -507,34 +563,6 @@
       "eq": 0
     },
     {
-      "acao_id": "1847",
-      "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
-      "tipo": "Projeto",
-      "coordenador": "Carlos Lins Borges Azevedo",
-      "coordenador_slug": "carlos-lins-borges-azevedo",
-      "ano": "2018",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "31/12/2021",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "2599",
-      "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais",
-      "tipo": "Projeto",
-      "coordenador": "Carlos Lins Borges Azevedo",
-      "coordenador_slug": "carlos-lins-borges-azevedo",
-      "ano": "2019",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "01/09/2020",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
       "acao_id": "2892",
       "titulo": "\"(Con)versando sobre – Temas transversais\"",
       "tipo": "Projeto",
@@ -549,11 +577,25 @@
       "eq": 0
     },
     {
+      "acao_id": "454",
+      "titulo": "Seminário dos Grupos de Pesquisa do Campus Serra",
+      "tipo": "Evento",
+      "coordenador": "Cristina Klippel Dominicini",
+      "coordenador_slug": null,
+      "ano": "2015",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
       "acao_id": "2799",
       "titulo": "I Encontro Cultural do Núcleo de Estudos Afro-Brasileiros e Indígenas : Debates e reflexões no Dia da Consciência Negra",
       "tipo": "Evento",
       "coordenador": "Diego Ramiro Araoz Alves",
-      "coordenador_slug": null,
+      "coordenador_slug": "diego-ramiro-araoz-alves",
       "ano": "2019",
       "inicio": "",
       "termino": "",
@@ -567,7 +609,7 @@
       "titulo": "II Vivências de Queimado",
       "tipo": "Evento",
       "coordenador": "Diego Ramiro Araoz Alves",
-      "coordenador_slug": null,
+      "coordenador_slug": "diego-ramiro-araoz-alves",
       "ano": "2019",
       "inicio": "",
       "termino": "",
@@ -605,20 +647,6 @@
       "eq": 0
     },
     {
-      "acao_id": "4659",
-      "titulo": "Atividades físicas adaptadas e inclusão (AFAI)",
-      "tipo": "Projeto",
-      "coordenador": "Emilene Coco dos Santos",
-      "coordenador_slug": "emilene-coco-dos-santos",
-      "ano": "2023",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "26/02/2026",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
       "acao_id": "5138",
       "titulo": "Semana destinada à Educação Especial Inclusiva - Setembro Verde",
       "tipo": "Evento",
@@ -633,9 +661,9 @@
       "eq": 0
     },
     {
-      "acao_id": "190",
-      "titulo": "7ª Feira de Metalmecânica, Energia e Automação - MEC SHOW - 2014",
-      "tipo": "Evento",
+      "acao_id": "374",
+      "titulo": "Curso de Capacitação em Aulas Práticas em Instrumentação Industrial",
+      "tipo": "Curso",
       "coordenador": "Emmanuel Marques Silva",
       "coordenador_slug": "emmanuel-marques-silva",
       "ano": "2014",
@@ -643,48 +671,6 @@
       "termino": "",
       "ultimo": "nunca enviado",
       "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "234",
-      "titulo": "Innova Social 2014",
-      "tipo": "Evento",
-      "coordenador": "Emmanuel Marques Silva",
-      "coordenador_slug": "emmanuel-marques-silva",
-      "ano": "2014",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "nunca enviado",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "236",
-      "titulo": "Innova World 2014",
-      "tipo": "Evento",
-      "coordenador": "Emmanuel Marques Silva",
-      "coordenador_slug": "emmanuel-marques-silva",
-      "ano": "2014",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "nunca enviado",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "4629",
-      "titulo": "“Conversando sobre”",
-      "tipo": "Evento",
-      "coordenador": "Erica Giles Bragança",
-      "coordenador_slug": null,
-      "ano": "2023",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "nunca enviado",
-      "pendente": true,
       "pub": 0,
       "eq": 0
     },
@@ -703,15 +689,15 @@
       "eq": 0
     },
     {
-      "acao_id": "1838",
-      "titulo": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
-      "tipo": "Programa",
+      "acao_id": "1406",
+      "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+      "tipo": "Curso",
       "coordenador": "Felipe Frechiani de Oliveira",
       "coordenador_slug": "felipe-frechiani-de-oliveira",
-      "ano": "2018",
+      "ano": "2017",
       "inicio": "",
       "termino": "",
-      "ultimo": "28/12/2019",
+      "ultimo": "28/12/2018",
       "pendente": false,
       "pub": 0,
       "eq": 0
@@ -759,6 +745,34 @@
       "eq": 0
     },
     {
+      "acao_id": "341",
+      "titulo": "Curso de Introdução ao Arduino",
+      "tipo": "Curso",
+      "coordenador": "Flávio Lopes da Silva",
+      "coordenador_slug": "flavio-lopes-da-silva",
+      "ano": "2014",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "391",
+      "titulo": "Curso de Introdução ao Arduino - Módulo Básico",
+      "tipo": "Curso",
+      "coordenador": "Flávio Lopes da Silva",
+      "coordenador_slug": "flavio-lopes-da-silva",
+      "ano": "2015",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
       "acao_id": "847",
       "titulo": "Sistema de georreferenciamento e detecção de vibração e queda para implementação de uma caixa inteligente de transporte de órgãos.",
       "tipo": "Projeto",
@@ -768,6 +782,34 @@
       "inicio": "",
       "termino": "",
       "ultimo": "12/06/2017",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "1116",
+      "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+      "tipo": "Programa",
+      "coordenador": "Francisco José Casarim Rapchan",
+      "coordenador_slug": "francisco-jose-casarim-rapchan",
+      "ano": "2017",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "15/01/2021",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "3423",
+      "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+      "tipo": "Programa",
+      "coordenador": "Francisco José Casarim Rapchan",
+      "coordenador_slug": "francisco-jose-casarim-rapchan",
+      "ano": "2021",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "18/12/2024",
       "pendente": false,
       "pub": 0,
       "eq": 0
@@ -801,6 +843,20 @@
       "eq": 0
     },
     {
+      "acao_id": "5646",
+      "titulo": "Cultura Impressa: Esculturas 3D de artesãos locais com filamento de material reciclado",
+      "tipo": "Projeto",
+      "coordenador": "Gabriel Tozatto Zago",
+      "coordenador_slug": "gabriel-tozatto-zago",
+      "ano": "2025",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 0,
+      "eq": 0
+    },
+    {
       "acao_id": "2750",
       "titulo": "Ritornelo",
       "tipo": "Projeto",
@@ -829,12 +885,40 @@
       "eq": 0
     },
     {
+      "acao_id": "2082",
+      "titulo": "Mulheres na Ciência",
+      "tipo": "Curso",
+      "coordenador": "Giordana dos Santos Sperandio",
+      "coordenador_slug": "giordana-dos-santos-sperandio",
+      "ano": "2018",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "20/02/2019",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
       "acao_id": "2327",
       "titulo": "Diálogos que Transformam",
       "tipo": "Projeto",
       "coordenador": "Giordana dos Santos Sperandio",
       "coordenador_slug": "giordana-dos-santos-sperandio",
       "ano": "2019",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "5988",
+      "titulo": "English for Global Careers",
+      "tipo": "Curso",
+      "coordenador": "Giordana dos Santos Sperandio",
+      "coordenador_slug": "giordana-dos-santos-sperandio",
+      "ano": "2026",
       "inicio": "",
       "termino": "",
       "ultimo": "nunca enviado",
@@ -875,7 +959,7 @@
       "titulo": "Clube de Matemática",
       "tipo": "Programa",
       "coordenador": "Graziela Barboza Guaitolini",
-      "coordenador_slug": "graziela-barboza-guaitolini",
+      "coordenador_slug": null,
       "ano": "2026",
       "inicio": "",
       "termino": "",
@@ -909,20 +993,6 @@
       "termino": "",
       "ultimo": "nunca enviado",
       "pendente": true,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "339",
-      "titulo": "Curso de Introdução à Programação do Lego MindStorm usando LabView",
-      "tipo": "Curso",
-      "coordenador": "Marco Antônio de Souza Leite Cuadros",
-      "coordenador_slug": "marco-antonio-de-souza-leite-cuadros",
-      "ano": "2014",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "nunca enviado",
-      "pendente": false,
       "pub": 0,
       "eq": 0
     },
@@ -983,57 +1053,57 @@
       "eq": 0
     },
     {
-      "acao_id": "723",
-      "titulo": "Acorde Musical",
-      "tipo": "Projeto",
-      "coordenador": "Moisés Savedra Omena",
-      "coordenador_slug": "moises-savedra-omena",
-      "ano": "2016",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "30/12/2019",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "1795",
-      "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
-      "tipo": "Projeto",
-      "coordenador": "Moisés Savedra Omena",
-      "coordenador_slug": "moises-savedra-omena",
-      "ano": "2018",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "05/03/2020",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "4034",
-      "titulo": "SmartIdea - Validação de Problemas e Ideias",
-      "tipo": "Projeto",
-      "coordenador": "Moisés Savedra Omena",
-      "coordenador_slug": "moises-savedra-omena",
-      "ano": "2022",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "31/12/2024",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "2591",
-      "titulo": "O IFES é o meu lugar",
+      "acao_id": "542",
+      "titulo": "Programação Visual Criativa com Scratch",
       "tipo": "Curso",
-      "coordenador": "Paulo Cezar Camargo Guedes",
-      "coordenador_slug": "paulo-cezar-camargo-guedes",
+      "coordenador": "Moisés Savedra Omena",
+      "coordenador_slug": "moises-savedra-omena",
+      "ano": "2015",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "2366",
+      "titulo": "Fitoterápicos em Horta: Compostos Químicos em Ação",
+      "tipo": "Projeto",
+      "coordenador": "Nauvia Maria Cancelieri",
+      "coordenador_slug": "nauvia-maria-cancelieri",
       "ano": "2019",
       "inicio": "",
       "termino": "",
-      "ultimo": "14/11/2019",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "6059",
+      "titulo": "Oficinas e Tutorias de Apoio às Disciplinas Curriculares na Perspectiva Inclusiva – NAPNE",
+      "tipo": "Projeto",
+      "coordenador": "Nauvia Maria Cancelieri",
+      "coordenador_slug": "nauvia-maria-cancelieri",
+      "ano": "2026",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "3757",
+      "titulo": "Oficina de Tutoria em Matemática",
+      "tipo": "Curso",
+      "coordenador": "Paulo Cezar Camargo Guedes",
+      "coordenador_slug": "paulo-cezar-camargo-guedes",
+      "ano": "2022",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "06/07/2022",
       "pendente": false,
       "pub": 0,
       "eq": 0
@@ -1109,6 +1179,34 @@
       "eq": 0
     },
     {
+      "acao_id": "1106",
+      "titulo": "Coral Musicante",
+      "tipo": "Curso",
+      "coordenador": "Ricardo Ramos Costa",
+      "coordenador_slug": null,
+      "ano": "2017",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "03/03/2019",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "1602",
+      "titulo": "Coral Musicante",
+      "tipo": "Projeto",
+      "coordenador": "Ricardo Ramos Costa",
+      "coordenador_slug": null,
+      "ano": "2018",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "09/03/2018",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
       "acao_id": "2365",
       "titulo": "Coral Musicante",
       "tipo": "Projeto",
@@ -1119,6 +1217,34 @@
       "termino": "",
       "ultimo": "nunca enviado",
       "pendente": true,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "3567",
+      "titulo": "Laboratório IFMaker Serra: um ambiente colaborativo de aprendizagem e desenvolvimento de soluções",
+      "tipo": "Projeto",
+      "coordenador": "Richard Junior Manuel Godinez Tello",
+      "coordenador_slug": "richard-junior-manuel-godinez-tello",
+      "ano": "2021",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "16/12/2022",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "5677",
+      "titulo": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+      "tipo": "Projeto",
+      "coordenador": "Richard Junior Manuel Godinez Tello",
+      "coordenador_slug": "richard-junior-manuel-godinez-tello",
+      "ano": "2025",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "23/02/2026",
+      "pendente": false,
       "pub": 0,
       "eq": 0
     },
@@ -1137,44 +1263,16 @@
       "eq": 0
     },
     {
-      "acao_id": "3422",
-      "titulo": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
+      "acao_id": "3140",
+      "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
       "tipo": "Programa",
-      "coordenador": "Rodrigo Fernandes Calhau",
-      "coordenador_slug": "rodrigo-fernandes-calhau",
-      "ano": "2021",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "19/10/2026",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "2913",
-      "titulo": "Projeto \"Física e Química na Prática\"",
-      "tipo": "Projeto",
-      "coordenador": "Rosiane Ribeiro Rocha",
-      "coordenador_slug": "rosiane-ribeiro-rocha",
+      "coordenador": "Ronaldo Aparecida Marques",
+      "coordenador_slug": "ronaldo-aparecida-marques",
       "ano": "2020",
       "inicio": "",
       "termino": "",
       "ultimo": "nunca enviado",
       "pendente": true,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "3139",
-      "titulo": "IFES Contra a Covid-19",
-      "tipo": "Projeto",
-      "coordenador": "Rosiane Ribeiro Rocha",
-      "coordenador_slug": "rosiane-ribeiro-rocha",
-      "ano": "2020",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "04/10/2021",
-      "pendente": false,
       "pub": 0,
       "eq": 0
     },
@@ -1193,72 +1291,86 @@
       "eq": 0
     },
     {
-      "acao_id": "2932",
+      "acao_id": "2021",
       "titulo": "Física ao Alcance de Todos",
       "tipo": "Projeto",
       "coordenador": "Rosilene de Sá Ribeiro",
       "coordenador_slug": "rosilene-de-sa-ribeiro",
-      "ano": "2020",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "30/11/2020",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "916",
-      "titulo": "Inglês Instrumental para leitura",
-      "tipo": "Curso",
-      "coordenador": "Rosângela Guimarães Seba",
-      "coordenador_slug": null,
-      "ano": "2016",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "nunca enviado",
-      "pendente": false,
-      "pub": 0,
-      "eq": 0
-    },
-    {
-      "acao_id": "2107",
-      "titulo": "Ifes Portas Abertas",
-      "tipo": "Programa",
-      "coordenador": "Tatiane Policário Chagas",
-      "coordenador_slug": "tatiane-policario-chagas",
       "ano": "2018",
       "inicio": "",
       "termino": "",
-      "ultimo": "08/12/2019",
+      "ultimo": "28/12/2019",
       "pendente": false,
       "pub": 0,
       "eq": 0
     },
     {
-      "acao_id": "4820",
-      "titulo": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
+      "acao_id": "5907",
+      "titulo": "Mulheres Mil - Eletricista Instalador Predial em Baixa Tensão",
       "tipo": "Curso",
       "coordenador": "Tatiane Policário Chagas",
       "coordenador_slug": "tatiane-policario-chagas",
+      "ano": "2026",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "nunca enviado",
+      "pendente": true,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "5961",
+      "titulo": "ASAS - Operador de Computador",
+      "tipo": "Curso",
+      "coordenador": "Tatiane Policário Chagas",
+      "coordenador_slug": "tatiane-policario-chagas",
+      "ano": "2026",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "05/03/2026",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "4204",
+      "titulo": "Introdução aos Veículos Elétricos",
+      "tipo": "Curso",
+      "coordenador": "Vinícius Secchin de Melo",
+      "coordenador_slug": null,
+      "ano": "2022",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "10/08/2023",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "4589",
+      "titulo": "Materiais Rodantes Ferroviários",
+      "tipo": "Curso",
+      "coordenador": "Vinícius Secchin de Melo",
+      "coordenador_slug": null,
       "ano": "2023",
       "inicio": "",
       "termino": "",
-      "ultimo": "02/04/2026",
+      "ultimo": "26/02/2024",
       "pendente": false,
       "pub": 0,
       "eq": 0
     },
     {
-      "acao_id": "5357",
-      "titulo": "MULHERES MIL - Artesão em Bordado a mão",
+      "acao_id": "5974",
+      "titulo": "Escrita de Material Instrucional",
       "tipo": "Curso",
-      "coordenador": "Tatiane Policário Chagas",
-      "coordenador_slug": "tatiane-policario-chagas",
-      "ano": "2025",
+      "coordenador": "Vinícius Secchin de Melo",
+      "coordenador_slug": null,
+      "ano": "2026",
       "inicio": "",
       "termino": "",
-      "ultimo": "06/04/2026",
-      "pendente": false,
+      "ultimo": "nunca enviado",
+      "pendente": true,
       "pub": 0,
       "eq": 0
     },
@@ -1272,6 +1384,20 @@
       "inicio": "",
       "termino": "",
       "ultimo": "26/03/2018",
+      "pendente": false,
+      "pub": 0,
+      "eq": 0
+    },
+    {
+      "acao_id": "4564",
+      "titulo": "MONITORIA",
+      "tipo": "Projeto",
+      "coordenador": "Wagner Kirmse Caldas",
+      "coordenador_slug": "wagner-kirmse-caldas",
+      "ano": "2023",
+      "inicio": "",
+      "termino": "",
+      "ultimo": "10/12/2025",
       "pendente": false,
       "pub": 0,
       "eq": 0
@@ -1303,20 +1429,6 @@
       "pendente": false,
       "pub": 0,
       "eq": 0
-    },
-    {
-      "acao_id": "1945",
-      "titulo": "Intenção Profissional",
-      "tipo": "Projeto",
-      "coordenador": "Wallas Gusmão Thomas",
-      "coordenador_slug": "wallas-gusmao-thomas",
-      "ano": "2018",
-      "inicio": "",
-      "termino": "",
-      "ultimo": "nunca enviado",
-      "pendente": true,
-      "pub": 0,
-      "eq": 0
     }
   ],
   "leaderboard": [
@@ -1327,6 +1439,10 @@
     [
       "Diego Ramiro Araoz Alves",
       3
+    ],
+    [
+      "Adrianna Machado Meneguelli",
+      2
     ],
     [
       "Ana Paula Klauck",
@@ -1345,6 +1461,10 @@
       2
     ],
     [
+      "Giordana dos Santos Sperandio",
+      2
+    ],
+    [
       "Marta Talitha Carvalho Freire Mendes",
       2
     ],
@@ -1353,20 +1473,12 @@
       2
     ],
     [
+      "Nauvia Maria Cancelieri",
+      2
+    ],
+    [
       "Paulo Sérgio dos Santos Júnior",
       2
-    ],
-    [
-      "Rosiane Ribeiro Rocha",
-      2
-    ],
-    [
-      "Adonai José Lacruz",
-      1
-    ],
-    [
-      "Adrianna Machado Meneguelli",
-      1
     ]
   ]
 }

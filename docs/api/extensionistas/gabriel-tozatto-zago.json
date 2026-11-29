@@ -21,6 +21,14 @@
       "ano": "2023",
       "n": 0,
       "pub": 0
+    },
+    {
+      "acao_id": "5646",
+      "titulo": "Cultura Impressa: Esculturas 3D de artesãos locais com filamento de material reciclado",
+      "tipo": "Projeto",
+      "ano": "2025",
+      "n": 0,
+      "pub": 0
     }
   ],
   "participacoes_equipe": [
@@ -61,17 +69,17 @@
   "atividades": [
     {
       "ano": "2024",
-      "atividade_id": "22201",
-      "acao_id": "5086",
-      "atividade": "II Torneio e Mostra Tecnológica de Robótica do Ifes - Campus Serra (TMTR)",
-      "pub": 112
-    },
-    {
-      "ano": "2024",
       "atividade_id": "20161",
       "acao_id": "5086",
       "atividade": "I Torneio e Mostra Tecnológica de Robótica do Ifes - Campus Serra (TMTR)",
       "pub": 51
+    },
+    {
+      "ano": "2024",
+      "atividade_id": "22201",
+      "acao_id": "5086",
+      "atividade": "II Torneio e Mostra Tecnológica de Robótica do Ifes - Campus Serra (TMTR)",
+      "pub": 112
     },
     {
       "ano": "2025",

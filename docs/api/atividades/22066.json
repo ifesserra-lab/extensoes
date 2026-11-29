@@ -16,6 +16,11 @@
   },
   "equipe_execucao": [
     {
+      "nome": "Marcos Paulo Kohler Caldas",
+      "funcao": "COLABORADOR(A)",
+      "vinculo": "Servidor"
+    },
+    {
       "nome": "Emmanuel Marques Silva",
       "funcao": "PALESTRANTE",
       "vinculo": "Servidor"

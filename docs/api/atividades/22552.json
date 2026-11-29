@@ -7,10 +7,12 @@
   "processo": "23158.002622/2025-41",
   "coordenador_acao": "Emmanuel Marques Silva",
   "publico_alvo": {
-    "total": 0,
-    "aprovados": 0,
-    "certificados": 0,
-    "situacao": {}
+    "total": 1,
+    "aprovados": 1,
+    "certificados": 1,
+    "situacao": {
+      "APROVADO": 1
+    }
   },
   "equipe_execucao": [
     {

@@ -32,13 +32,6 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "13927",
-      "acao_id": "4033",
-      "atividade": "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
       "atividade_id": "19157",
       "acao_id": "4033",
       "atividade": "Captura de fotos de pimentas em diferentes estádios fenológicos de maturação - Etapa 3",
@@ -60,9 +53,9 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "19176",
+      "atividade_id": "13927",
       "acao_id": "4033",
-      "atividade": "Realização de análises cromatográficas de frutos",
+      "atividade": "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
       "pub": 0
     },
     {
@@ -70,6 +63,13 @@
       "atividade_id": "19173",
       "acao_id": "4033",
       "atividade": "Participação em mentorias do Sebrae",
+      "pub": 0
+    },
+    {
+      "ano": "2022",
+      "atividade_id": "19176",
+      "acao_id": "4033",
+      "atividade": "Realização de análises cromatográficas de frutos",
       "pub": 0
     }
   ],

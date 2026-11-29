@@ -15,8 +15,8 @@
       "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
       "tipo": "Projeto",
       "ano": "2026",
-      "n": 343,
-      "pub": 252,
+      "n": 398,
+      "pub": 265,
       "funcoes": [
         "EXPOSITOR(A)"
       ]
@@ -28,12 +28,12 @@
       "atividade_id": "22552",
       "acao_id": "5852",
       "atividade": "ESX 2026 – Espírito Santo Innovation Experience, evento de inovação, tecnologia e empreendedorismo, realizado em Vitória, Espírito Santo, e promovido pelo Sebrae/ES e pela Mobilização Capixaba pela Inovação (MCI)",
-      "pub": 0
+      "pub": 1
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 0,
-  "impacto": 0,
+  "imp_eq": 1,
+  "impacto": 1,
   "temas": [
     {
       "tema": "Mulheres e inclusão",
@@ -54,6 +54,11 @@
     {
       "nome": "Ronaldo Aparecida Marques",
       "slug": "ronaldo-aparecida-marques",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marcos Paulo Kohler Caldas",
+      "slug": "marcos-paulo-kohler-caldas",
       "acoes_comuns": 1
     },
     {
@@ -164,6 +169,11 @@
     {
       "nome": "Maycon Pequeno Silva",
       "slug": "maycon-pequeno-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leila de Fátima Silva de Abreu",
+      "slug": "leila-de-fatima-silva-de-abreu",
       "acoes_comuns": 1
     }
   ]

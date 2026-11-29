@@ -1,9 +1,30 @@
 [
   {
+    "acao_id": "1106",
+    "titulo": "Coral Musicante",
+    "tipo": "Curso",
+    "coordenador": "Ricardo Ramos Costa",
+    "ano": "2017"
+  },
+  {
+    "acao_id": "1116",
+    "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+    "tipo": "Programa",
+    "coordenador": "Francisco José Casarim Rapchan",
+    "ano": "2017"
+  },
+  {
     "acao_id": "1175",
     "titulo": "Let's Talk - oficina de conversação em inglês para o Técnico Integrado",
     "tipo": "Projeto",
     "coordenador": "Ana Paula Klauck",
+    "ano": "2017"
+  },
+  {
+    "acao_id": "1406",
+    "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+    "tipo": "Curso",
+    "coordenador": "Felipe Frechiani de Oliveira",
     "ano": "2017"
   },
   {
@@ -18,6 +39,20 @@
     "titulo": "Tutoria em Estudos Avançados",
     "tipo": "Projeto",
     "coordenador": "Fabio de Oliveira Lima",
+    "ano": "2018"
+  },
+  {
+    "acao_id": "1597",
+    "titulo": "Oficina de Crochê Tramando",
+    "tipo": "Curso",
+    "coordenador": "Alessandra Aguiar Vilarinho",
+    "ano": "2018"
+  },
+  {
+    "acao_id": "1602",
+    "titulo": "Coral Musicante",
+    "tipo": "Projeto",
+    "coordenador": "Ricardo Ramos Costa",
     "ano": "2018"
   },
   {
@@ -42,34 +77,6 @@
     "ano": "2018"
   },
   {
-    "acao_id": "1795",
-    "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
-    "tipo": "Projeto",
-    "coordenador": "Moisés Savedra Omena",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "1838",
-    "titulo": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
-    "tipo": "Programa",
-    "coordenador": "Felipe Frechiani de Oliveira",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "1847",
-    "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
-    "tipo": "Projeto",
-    "coordenador": "Carlos Lins Borges Azevedo",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "190",
-    "titulo": "7ª Feira de Metalmecânica, Energia e Automação - MEC SHOW - 2014",
-    "tipo": "Evento",
-    "coordenador": "Emmanuel Marques Silva",
-    "ano": "2014"
-  },
-  {
     "acao_id": "1939",
     "titulo": "Nova plataforma NVIDIA para HPC e Inteligência Artificial (IA)",
     "tipo": "Projeto",
@@ -77,17 +84,17 @@
     "ano": "2018"
   },
   {
-    "acao_id": "1945",
-    "titulo": "Intenção Profissional",
+    "acao_id": "2021",
+    "titulo": "Física ao Alcance de Todos",
     "tipo": "Projeto",
-    "coordenador": "Wallas Gusmão Thomas",
+    "coordenador": "Rosilene de Sá Ribeiro",
     "ano": "2018"
   },
   {
-    "acao_id": "2107",
-    "titulo": "Ifes Portas Abertas",
-    "tipo": "Programa",
-    "coordenador": "Tatiane Policário Chagas",
+    "acao_id": "2082",
+    "titulo": "Mulheres na Ciência",
+    "tipo": "Curso",
+    "coordenador": "Giordana dos Santos Sperandio",
     "ano": "2018"
   },
   {
@@ -119,20 +126,6 @@
     "ano": "2019"
   },
   {
-    "acao_id": "234",
-    "titulo": "Innova Social 2014",
-    "tipo": "Evento",
-    "coordenador": "Emmanuel Marques Silva",
-    "ano": "2014"
-  },
-  {
-    "acao_id": "236",
-    "titulo": "Innova World 2014",
-    "tipo": "Evento",
-    "coordenador": "Emmanuel Marques Silva",
-    "ano": "2014"
-  },
-  {
     "acao_id": "2365",
     "titulo": "Coral Musicante",
     "tipo": "Projeto",
@@ -140,24 +133,10 @@
     "ano": "2019"
   },
   {
-    "acao_id": "2505",
-    "titulo": "Circuito Audiovisual",
+    "acao_id": "2366",
+    "titulo": "Fitoterápicos em Horta: Compostos Químicos em Ação",
     "tipo": "Projeto",
-    "coordenador": "Amarildo Mendes Lemos",
-    "ano": "2019"
-  },
-  {
-    "acao_id": "2591",
-    "titulo": "O IFES é o meu lugar",
-    "tipo": "Curso",
-    "coordenador": "Paulo Cezar Camargo Guedes",
-    "ano": "2019"
-  },
-  {
-    "acao_id": "2599",
-    "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais",
-    "tipo": "Projeto",
-    "coordenador": "Carlos Lins Borges Azevedo",
+    "coordenador": "Nauvia Maria Cancelieri",
     "ano": "2019"
   },
   {
@@ -189,13 +168,6 @@
     "ano": "2020"
   },
   {
-    "acao_id": "2913",
-    "titulo": "Projeto \"Física e Química na Prática\"",
-    "tipo": "Projeto",
-    "coordenador": "Rosiane Ribeiro Rocha",
-    "ano": "2020"
-  },
-  {
     "acao_id": "2930",
     "titulo": "2º Seminário do Núcleo de Estudos Afro-Brasileiros e Indígenas do IFES Campus Serra – “Educação e Patrimônio: O Caso de São José do Queimado”",
     "tipo": "Projeto",
@@ -210,31 +182,31 @@
     "ano": "2020"
   },
   {
-    "acao_id": "2932",
-    "titulo": "Física ao Alcance de Todos",
-    "tipo": "Projeto",
-    "coordenador": "Rosilene de Sá Ribeiro",
+    "acao_id": "3140",
+    "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+    "tipo": "Programa",
+    "coordenador": "Ronaldo Aparecida Marques",
     "ano": "2020"
   },
   {
-    "acao_id": "3139",
-    "titulo": "IFES Contra a Covid-19",
-    "tipo": "Projeto",
-    "coordenador": "Rosiane Ribeiro Rocha",
-    "ano": "2020"
-  },
-  {
-    "acao_id": "339",
-    "titulo": "Curso de Introdução à Programação do Lego MindStorm usando LabView",
+    "acao_id": "341",
+    "titulo": "Curso de Introdução ao Arduino",
     "tipo": "Curso",
-    "coordenador": "Marco Antônio de Souza Leite Cuadros",
+    "coordenador": "Flávio Lopes da Silva",
     "ano": "2014"
   },
   {
-    "acao_id": "3422",
-    "titulo": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
+    "acao_id": "3423",
+    "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
     "tipo": "Programa",
-    "coordenador": "Rodrigo Fernandes Calhau",
+    "coordenador": "Francisco José Casarim Rapchan",
+    "ano": "2021"
+  },
+  {
+    "acao_id": "3431",
+    "titulo": "Lampex + empreendedor",
+    "tipo": "Projeto",
+    "coordenador": "Bruno Cardoso Coutinho",
     "ano": "2021"
   },
   {
@@ -245,10 +217,38 @@
     "ano": "2021"
   },
   {
+    "acao_id": "3567",
+    "titulo": "Laboratório IFMaker Serra: um ambiente colaborativo de aprendizagem e desenvolvimento de soluções",
+    "tipo": "Projeto",
+    "coordenador": "Richard Junior Manuel Godinez Tello",
+    "ano": "2021"
+  },
+  {
+    "acao_id": "3643",
+    "titulo": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
+    "tipo": "Projeto",
+    "coordenador": "Adelson Pereira do Nascimento",
+    "ano": "2022"
+  },
+  {
     "acao_id": "3647",
     "titulo": "O povo preto realmente é livre?",
     "tipo": "Evento",
     "coordenador": "Lívia de Azevedo Silveira Rangel",
+    "ano": "2022"
+  },
+  {
+    "acao_id": "374",
+    "titulo": "Curso de Capacitação em Aulas Práticas em Instrumentação Industrial",
+    "tipo": "Curso",
+    "coordenador": "Emmanuel Marques Silva",
+    "ano": "2014"
+  },
+  {
+    "acao_id": "3757",
+    "titulo": "Oficina de Tutoria em Matemática",
+    "tipo": "Curso",
+    "coordenador": "Paulo Cezar Camargo Guedes",
     "ano": "2022"
   },
   {
@@ -259,11 +259,11 @@
     "ano": "2022"
   },
   {
-    "acao_id": "388",
-    "titulo": "Curso de Aprofundamento de Estudos em Matemática Aplicada à Engenharia",
+    "acao_id": "391",
+    "titulo": "Curso de Introdução ao Arduino - Módulo Básico",
     "tipo": "Curso",
-    "coordenador": "Bruno Ramos Gonzaga",
-    "ano": "2014"
+    "coordenador": "Flávio Lopes da Silva",
+    "ano": "2015"
   },
   {
     "acao_id": "392",
@@ -294,17 +294,17 @@
     "ano": "2022"
   },
   {
-    "acao_id": "4034",
-    "titulo": "SmartIdea - Validação de Problemas e Ideias",
-    "tipo": "Projeto",
-    "coordenador": "Moisés Savedra Omena",
-    "ano": "2022"
-  },
-  {
     "acao_id": "4064",
     "titulo": "Laboratório de Escrita Criativa",
     "tipo": "Evento",
     "coordenador": "Ana Paula Klauck",
+    "ano": "2022"
+  },
+  {
+    "acao_id": "4204",
+    "titulo": "Introdução aos Veículos Elétricos",
+    "tipo": "Curso",
+    "coordenador": "Vinícius Secchin de Melo",
     "ano": "2022"
   },
   {
@@ -322,31 +322,24 @@
     "ano": "2023"
   },
   {
-    "acao_id": "451",
-    "titulo": "Tutoria de Estudos Orientados em Matemática Nº 01/2014",
-    "tipo": "Curso",
-    "coordenador": "Bruno Ramos Gonzaga",
+    "acao_id": "454",
+    "titulo": "Seminário dos Grupos de Pesquisa do Campus Serra",
+    "tipo": "Evento",
+    "coordenador": "Cristina Klippel Dominicini",
     "ano": "2015"
   },
   {
-    "acao_id": "4597",
-    "titulo": "O IFES é o meu lugar",
+    "acao_id": "4564",
+    "titulo": "MONITORIA",
     "tipo": "Projeto",
-    "coordenador": "Augusto Cesar Machado Ramos",
+    "coordenador": "Wagner Kirmse Caldas",
     "ano": "2023"
   },
   {
-    "acao_id": "4617",
-    "titulo": "Projeto Expedição IFES",
-    "tipo": "Evento",
-    "coordenador": "Bene Regis Figueiredo",
-    "ano": "2023"
-  },
-  {
-    "acao_id": "4629",
-    "titulo": "“Conversando sobre”",
-    "tipo": "Evento",
-    "coordenador": "Erica Giles Bragança",
+    "acao_id": "4589",
+    "titulo": "Materiais Rodantes Ferroviários",
+    "tipo": "Curso",
+    "coordenador": "Vinícius Secchin de Melo",
     "ano": "2023"
   },
   {
@@ -364,13 +357,6 @@
     "ano": "2023"
   },
   {
-    "acao_id": "4659",
-    "titulo": "Atividades físicas adaptadas e inclusão (AFAI)",
-    "tipo": "Projeto",
-    "coordenador": "Emilene Coco dos Santos",
-    "ano": "2023"
-  },
-  {
     "acao_id": "466",
     "titulo": "Projeto Conhecer",
     "tipo": "Evento",
@@ -385,17 +371,17 @@
     "ano": "2023"
   },
   {
-    "acao_id": "4820",
-    "titulo": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
-    "tipo": "Curso",
-    "coordenador": "Tatiane Policário Chagas",
-    "ano": "2023"
-  },
-  {
     "acao_id": "4846",
     "titulo": "PEAM – Programa de Estudos Avançados em Matemática",
     "tipo": "Evento",
     "coordenador": "Paulo Cezar Camargo Guedes",
+    "ano": "2023"
+  },
+  {
+    "acao_id": "4847",
+    "titulo": "Projeto Avançar – Nivelamento em Matemática",
+    "tipo": "Curso",
+    "coordenador": "Augusto Cesar Machado Ramos",
     "ano": "2023"
   },
   {
@@ -441,11 +427,11 @@
     "ano": "2024"
   },
   {
-    "acao_id": "5357",
-    "titulo": "MULHERES MIL - Artesão em Bordado a mão",
+    "acao_id": "542",
+    "titulo": "Programação Visual Criativa com Scratch",
     "tipo": "Curso",
-    "coordenador": "Tatiane Policário Chagas",
-    "ano": "2025"
+    "coordenador": "Moisés Savedra Omena",
+    "ano": "2015"
   },
   {
     "acao_id": "5421",
@@ -469,6 +455,62 @@
     "ano": "2025"
   },
   {
+    "acao_id": "5646",
+    "titulo": "Cultura Impressa: Esculturas 3D de artesãos locais com filamento de material reciclado",
+    "tipo": "Projeto",
+    "coordenador": "Gabriel Tozatto Zago",
+    "ano": "2025"
+  },
+  {
+    "acao_id": "5677",
+    "titulo": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+    "tipo": "Projeto",
+    "coordenador": "Richard Junior Manuel Godinez Tello",
+    "ano": "2025"
+  },
+  {
+    "acao_id": "5907",
+    "titulo": "Mulheres Mil - Eletricista Instalador Predial em Baixa Tensão",
+    "tipo": "Curso",
+    "coordenador": "Tatiane Policário Chagas",
+    "ano": "2026"
+  },
+  {
+    "acao_id": "5961",
+    "titulo": "ASAS - Operador de Computador",
+    "tipo": "Curso",
+    "coordenador": "Tatiane Policário Chagas",
+    "ano": "2026"
+  },
+  {
+    "acao_id": "5974",
+    "titulo": "Escrita de Material Instrucional",
+    "tipo": "Curso",
+    "coordenador": "Vinícius Secchin de Melo",
+    "ano": "2026"
+  },
+  {
+    "acao_id": "5988",
+    "titulo": "English for Global Careers",
+    "tipo": "Curso",
+    "coordenador": "Giordana dos Santos Sperandio",
+    "ano": "2026"
+  },
+  {
+    "acao_id": "6012",
+    "titulo": "Oficina de Crochê Tramando",
+    "tipo": "Projeto",
+    "coordenador": "Alessandra Aguiar Vilarinho",
+    "ano": "2026"
+  },
+  {
+    "acao_id": "6059",
+    "titulo": "Oficinas e Tutorias de Apoio às Disciplinas Curriculares na Perspectiva Inclusiva – NAPNE",
+    "tipo": "Projeto",
+    "coordenador": "Nauvia Maria Cancelieri",
+    "ano": "2026"
+  },
+  {
     "acao_id": "617",
     "titulo": "Sistema de Informação para Notificação, Captação, Distribuição de Órgão",
     "tipo": "Projeto",
@@ -488,6 +530,13 @@
     "tipo": "Projeto",
     "coordenador": "Rosiane Ribeiro Rocha",
     "ano": "2026"
+  },
+  {
+    "acao_id": "628",
+    "titulo": "Gametalk: vamos falar sobre games?",
+    "tipo": "Curso",
+    "coordenador": "Ana Paula Klauck",
+    "ano": "2016"
   },
   {
     "acao_id": "6284",
@@ -511,10 +560,10 @@
     "ano": "2016"
   },
   {
-    "acao_id": "723",
-    "titulo": "Acorde Musical",
-    "tipo": "Projeto",
-    "coordenador": "Moisés Savedra Omena",
+    "acao_id": "718",
+    "titulo": "Programa Regular de Promoção da Cultura e da Arte no Ifes Campus Serra",
+    "tipo": "Programa",
+    "coordenador": "Ana Paula Klauck",
     "ano": "2016"
   },
   {
@@ -522,13 +571,6 @@
     "titulo": "Sistema de georreferenciamento e detecção de vibração e queda para implementação de uma caixa inteligente de transporte de órgãos.",
     "tipo": "Projeto",
     "coordenador": "Flávio Lopes da Silva",
-    "ano": "2016"
-  },
-  {
-    "acao_id": "916",
-    "titulo": "Inglês Instrumental para leitura",
-    "tipo": "Curso",
-    "coordenador": "Rosângela Guimarães Seba",
     "ano": "2016"
   },
   {

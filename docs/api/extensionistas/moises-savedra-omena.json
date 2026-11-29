@@ -24,7 +24,7 @@
       "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
       "tipo": "Projeto",
       "ano": "2018",
-      "n": 0,
+      "n": 7,
       "pub": 0
     },
     {
@@ -56,8 +56,8 @@
       "titulo": "SmartIdea - Validação de Problemas e Ideias",
       "tipo": "Projeto",
       "ano": "2022",
-      "n": 0,
-      "pub": 0
+      "n": 31,
+      "pub": 3
     },
     {
       "acao_id": "4051",
@@ -72,8 +72,8 @@
       "titulo": "Programação Visual Criativa com Scratch",
       "tipo": "Curso",
       "ano": "2015",
-      "n": 25,
-      "pub": 20
+      "n": 0,
+      "pub": 0
     },
     {
       "acao_id": "719",
@@ -88,7 +88,7 @@
       "titulo": "Acorde Musical",
       "tipo": "Projeto",
       "ano": "2016",
-      "n": 0,
+      "n": 5,
       "pub": 0
     },
     {
@@ -110,6 +110,17 @@
       "pub": 36,
       "funcoes": [
         "COLABORADOR(A)"
+      ]
+    },
+    {
+      "acao_id": "1795",
+      "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
+      "tipo": "Projeto",
+      "ano": "2018",
+      "n": 7,
+      "pub": 0,
+      "funcoes": [
+        "COORDENADOR(A)"
       ]
     },
     {
@@ -135,6 +146,17 @@
       ]
     },
     {
+      "acao_id": "1847",
+      "titulo": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
+      "tipo": "Projeto",
+      "ano": "2018",
+      "n": 5,
+      "pub": 0,
+      "funcoes": [
+        "COORDENADOR(A) ADJUNTO(A)"
+      ]
+    },
+    {
       "acao_id": "2600",
       "titulo": "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
       "tipo": "Projeto",
@@ -157,23 +179,23 @@
       ]
     },
     {
+      "acao_id": "4034",
+      "titulo": "SmartIdea - Validação de Problemas e Ideias",
+      "tipo": "Projeto",
+      "ano": "2022",
+      "n": 31,
+      "pub": 3,
+      "funcoes": [
+        "COORDENADOR(A)"
+      ]
+    },
+    {
       "acao_id": "4051",
       "titulo": "SISTEMA PARA PREDIÇÃO DE TRANSTORNOS MENTAIS COMUNS NA ATENÇÃO PRIMÁRIA À SAÚDE III",
       "tipo": "Projeto",
       "ano": "2022",
       "n": 9,
       "pub": 7,
-      "funcoes": [
-        "COORDENADOR(A)"
-      ]
-    },
-    {
-      "acao_id": "542",
-      "titulo": "Programação Visual Criativa com Scratch",
-      "tipo": "Curso",
-      "ano": "2015",
-      "n": 25,
-      "pub": 20,
       "funcoes": [
         "COORDENADOR(A)"
       ]
@@ -201,23 +223,23 @@
       ]
     },
     {
-      "acao_id": "718",
-      "titulo": "Programa Regular de Promoção da Cultura e da Arte no Ifes Campus Serra",
-      "tipo": "Programa",
-      "ano": "2016",
-      "n": 21,
-      "pub": 1,
-      "funcoes": [
-        "ORGANIZADOR(A)"
-      ]
-    },
-    {
       "acao_id": "719",
       "titulo": "Programação Visual Criativa com Scratch + Arduino",
       "tipo": "Curso",
       "ano": "2016",
       "n": 21,
       "pub": 12,
+      "funcoes": [
+        "COORDENADOR(A)"
+      ]
+    },
+    {
+      "acao_id": "723",
+      "titulo": "Acorde Musical",
+      "tipo": "Projeto",
+      "ano": "2016",
+      "n": 5,
+      "pub": 0,
       "funcoes": [
         "COORDENADOR(A)"
       ]
@@ -255,6 +277,13 @@
     },
     {
       "ano": "2018",
+      "atividade_id": "5638",
+      "acao_id": "1795",
+      "atividade": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
+      "pub": 0
+    },
+    {
+      "ano": "2018",
       "atividade_id": "5720",
       "acao_id": "1816",
       "atividade": "Maratona de Programação",
@@ -265,6 +294,13 @@
       "atividade_id": "5763",
       "acao_id": "1834",
       "atividade": "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
+      "pub": 0
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "5788",
+      "acao_id": "1847",
+      "atividade": "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
       "pub": 0
     },
     {
@@ -283,17 +319,31 @@
     },
     {
       "ano": "2022",
+      "atividade_id": "17191",
+      "acao_id": "4034",
+      "atividade": "Oficina de Design Sprint",
+      "pub": 2
+    },
+    {
+      "ano": "2022",
+      "atividade_id": "17192",
+      "acao_id": "4034",
+      "atividade": "Oficina de Low-Code",
+      "pub": 2
+    },
+    {
+      "ano": "2022",
+      "atividade_id": "13928",
+      "acao_id": "4034",
+      "atividade": "SmartIdea - Validação de Problemas e Ideias",
+      "pub": 1
+    },
+    {
+      "ano": "2022",
       "atividade_id": "13982",
       "acao_id": "4051",
       "atividade": "SISTEMA PARA PREDIÇÃO DE TRANSTORNOS MENTAIS COMUNS NA ATENÇÃO PRIMÁRIA À SAÚDE III",
       "pub": 7
-    },
-    {
-      "ano": "2015",
-      "atividade_id": "923",
-      "acao_id": "542",
-      "atividade": "Programação Visual Criativa com Scratch",
-      "pub": 20
     },
     {
       "ano": "2015",
@@ -311,17 +361,17 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "1545",
-      "acao_id": "718",
-      "atividade": "Programa Regular de Promoção da Cultura e da Arte no Ifes Campus Serra",
-      "pub": 1
-    },
-    {
-      "ano": "2016",
       "atividade_id": "1560",
       "acao_id": "719",
       "atividade": "Programação Criativa com Scratch + Arduino",
       "pub": 12
+    },
+    {
+      "ano": "2016",
+      "atividade_id": "1577",
+      "acao_id": "723",
+      "atividade": "Acorde Musical",
+      "pub": 0
     },
     {
       "ano": "2016",
@@ -338,12 +388,16 @@
       "pub": 0
     }
   ],
-  "imp_coord": 39,
-  "imp_eq": 40,
-  "impacto": 79,
+  "imp_coord": 22,
+  "imp_eq": 39,
+  "impacto": 61,
   "temas": [
     {
       "tema": "Saúde e bem-estar",
+      "n": 7
+    },
+    {
+      "tema": "Cultura e arte",
       "n": 6
     },
     {
@@ -351,8 +405,8 @@
       "n": 5
     },
     {
-      "tema": "Cultura e arte",
-      "n": 5
+      "tema": "Ciência e divulgação",
+      "n": 2
     },
     {
       "tema": "Software, dados e sistemas",
@@ -367,21 +421,41 @@
     {
       "nome": "Rodrigo Fernandes Calhau",
       "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 4
-    },
-    {
-      "nome": "Ernani Leite Ribeiro Filho",
-      "slug": "ernani-leite-ribeiro-filho",
-      "acoes_comuns": 4
-    },
-    {
-      "nome": "Paulo Sérgio dos Santos Júnior",
-      "slug": "paulo-sergio-dos-santos-junior",
-      "acoes_comuns": 4
+      "acoes_comuns": 5
     },
     {
       "nome": "Felipe Frechiani de Oliveira",
       "slug": "felipe-frechiani-de-oliveira",
+      "acoes_comuns": 5
+    },
+    {
+      "nome": "Paulo Sérgio dos Santos Júnior",
+      "slug": "paulo-sergio-dos-santos-junior",
+      "acoes_comuns": 5
+    },
+    {
+      "nome": "Sergio Nery Simões",
+      "slug": "sergio-nery-simoes",
+      "acoes_comuns": 4
+    },
+    {
+      "nome": "Andreângelo da Paixão Patuzzo",
+      "slug": "andreangelo-da-paixao-patuzzo",
+      "acoes_comuns": 4
+    },
+    {
+      "nome": "Helen França Medeiros",
+      "slug": "helen-franca-medeiros",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Magno Macedo de Oliveira",
+      "slug": "magno-macedo-de-oliveira",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Lucas Gomes Flegler",
+      "slug": "lucas-gomes-flegler",
       "acoes_comuns": 3
     },
     {
@@ -395,18 +469,8 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Andreângelo da Paixão Patuzzo",
-      "slug": "andreangelo-da-paixao-patuzzo",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Alessandra Aguiar Vilarinho",
-      "slug": "alessandra-aguiar-vilarinho",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Sergio Nery Simões",
-      "slug": "sergio-nery-simoes",
+      "nome": "Carlos Lins Borges Azevedo",
+      "slug": "carlos-lins-borges-azevedo",
       "acoes_comuns": 3
     },
     {
@@ -440,8 +504,8 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Carlos Lins Borges Azevedo",
-      "slug": "carlos-lins-borges-azevedo",
+      "nome": "Rafael Afonso dos Anjos",
+      "slug": "rafael-afonso-dos-anjos",
       "acoes_comuns": 2
     },
     {
@@ -450,28 +514,13 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Lucas Gomes Flegler",
-      "slug": "lucas-gomes-flegler",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Icaro Duarte Gavazza Lima",
       "slug": "icaro-duarte-gavazza-lima",
       "acoes_comuns": 2
     },
     {
-      "nome": "Helen França Medeiros",
-      "slug": "helen-franca-medeiros",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Gary Moura da Silva",
       "slug": "gary-moura-da-silva",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Mirleni de Jesus",
-      "slug": "mirleni-de-jesus",
       "acoes_comuns": 2
     },
     {
@@ -485,8 +534,8 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Ana Paula Klauck",
-      "slug": "ana-paula-klauck",
+      "nome": "Aurélia Hubner Peixouto",
+      "slug": "aurelia-hubner-peixouto",
       "acoes_comuns": 2
     },
     {
@@ -495,8 +544,18 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Ernani Leite Ribeiro Filho",
+      "slug": "ernani-leite-ribeiro-filho",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Marlon Woelffel Candoti",
       "slug": "marlon-woelffel-candoti",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "André Spadetto Leão",
+      "slug": "andre-spadetto-leao",
       "acoes_comuns": 2
     },
     {
@@ -610,6 +669,11 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Adriana Padua Lovatte",
+      "slug": "adriana-padua-lovatte",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Flavio Severiano Lamas de Souza",
       "slug": "flavio-severiano-lamas-de-souza",
       "acoes_comuns": 1
@@ -660,8 +724,83 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Renato Eugênio da Mota",
-      "slug": "renato-eugenio-da-mota",
+      "nome": "João Pedro Spinassé Viana",
+      "slug": "joao-pedro-spinasse-viana",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Samuel Ferreira Alves",
+      "slug": "samuel-ferreira-alves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Maressa Karen Henrique da Silva",
+      "slug": "maressa-karen-henrique-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Harian Adami Chagas Radaelli",
+      "slug": "harian-adami-chagas-radaelli",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Mateus Lannes Cunha",
+      "slug": "mateus-lannes-cunha",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Kaua Mateus de Barros Terra",
+      "slug": "kaua-mateus-de-barros-terra",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Lucas Machado Santos",
+      "slug": "lucas-machado-santos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Lorenzzo Gabriel Ramos Doelinger Oliveira",
+      "slug": "lorenzzo-gabriel-ramos-doelinger-oliveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Edimar Antonio da Cruz",
+      "slug": "edimar-antonio-da-cruz",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Carlos Henrique Costa Matos",
+      "slug": "carlos-henrique-costa-matos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Arthur Delpupo Coelho",
+      "slug": "arthur-delpupo-coelho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rubens do Nascimento Corrêa Júnior",
+      "slug": "rubens-do-nascimento-correa-junior",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marcela Starling Ferreira Lage",
+      "slug": "marcela-starling-ferreira-lage",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Larissa Batista Rangel",
+      "slug": "larissa-batista-rangel",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Fernanda Jaimara do Nascimento",
+      "slug": "fernanda-jaimara-do-nascimento",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Eduardo Alves Figueiredo",
+      "slug": "eduardo-alves-figueiredo",
       "acoes_comuns": 1
     },
     {
@@ -790,13 +929,13 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Walber Antonio Ramos Beltrame",
-      "slug": "walber-antonio-ramos-beltrame",
+      "nome": "Ana Paula Klauck",
+      "slug": "ana-paula-klauck",
       "acoes_comuns": 1
     },
     {
-      "nome": "Aurélia Hubner Peixouto",
-      "slug": "aurelia-hubner-peixouto",
+      "nome": "Walber Antonio Ramos Beltrame",
+      "slug": "walber-antonio-ramos-beltrame",
       "acoes_comuns": 1
     },
     {
@@ -815,76 +954,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Breno Rios Rodrigues",
-      "slug": "breno-rios-rodrigues",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Mykael dos Santos Deolindo",
-      "slug": "mykael-dos-santos-deolindo",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Renan Souza do Nascimento",
-      "slug": "renan-souza-do-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Jean Michel Pereira de Queiroz",
-      "slug": "jean-michel-pereira-de-queiroz",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Isadora Lee Padilha Ferri",
-      "slug": "isadora-lee-padilha-ferri",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lara Rocha Andrade",
-      "slug": "lara-rocha-andrade",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Arlene Batista da Silva",
-      "slug": "arlene-batista-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Warleson dos Santos de Sales",
-      "slug": "warleson-dos-santos-de-sales",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Amanda de Oliveira Ottoni",
-      "slug": "amanda-de-oliveira-ottoni",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Juliana Rangel Roque",
-      "slug": "juliana-rangel-roque",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gilberto Neves Sudre Filho",
-      "slug": "gilberto-neves-sudre-filho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ivana Esteves Passos de Oliveira",
-      "slug": "ivana-esteves-passos-de-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Neiva Augusta Viegas Vasconcellos",
-      "slug": "neiva-augusta-viegas-vasconcellos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Carolinne Quintanilha Ornellas",
-      "slug": "carolinne-quintanilha-ornellas",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Cassiano Knsch das Neves",
       "slug": "cassiano-knsch-das-neves",
       "acoes_comuns": 1
@@ -895,8 +964,23 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Mirleni de Jesus",
+      "slug": "mirleni-de-jesus",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Wagner Kirmse Caldas",
       "slug": "wagner-kirmse-caldas",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Alessandra Aguiar Vilarinho",
+      "slug": "alessandra-aguiar-vilarinho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Juciéli Alves da Costa",
+      "slug": "jucieli-alves-da-costa",
       "acoes_comuns": 1
     },
     {
@@ -907,11 +991,6 @@
     {
       "nome": "Olavo Jose Ferreira Curatola",
       "slug": "olavo-jose-ferreira-curatola",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rafael Afonso dos Anjos",
-      "slug": "rafael-afonso-dos-anjos",
       "acoes_comuns": 1
     },
     {
@@ -1000,11 +1079,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "André Spadetto Leão",
-      "slug": "andre-spadetto-leao",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Flávio Giraldeli Bianca",
       "slug": "flavio-giraldeli-bianca",
       "acoes_comuns": 1
@@ -1012,11 +1086,6 @@
     {
       "nome": "Flávio Lopes da Silva",
       "slug": "flavio-lopes-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Magno Macedo de Oliveira",
-      "slug": "magno-macedo-de-oliveira",
       "acoes_comuns": 1
     },
     {

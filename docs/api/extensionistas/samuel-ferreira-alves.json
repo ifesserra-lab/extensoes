@@ -3,6 +3,7 @@
   "nome": "Samuel Ferreira Alves",
   "resumo_ia": null,
   "anos": [
+    "2022",
     "2024"
   ],
   "funcoes": [
@@ -10,6 +11,17 @@
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
+    {
+      "acao_id": "4034",
+      "titulo": "SmartIdea - Validação de Problemas e Ideias",
+      "tipo": "Projeto",
+      "ano": "2022",
+      "n": 31,
+      "pub": 3,
+      "funcoes": [
+        "ALUNO(A) VOLUNTARIO"
+      ]
+    },
     {
       "acao_id": "4867",
       "titulo": "Empresa Morpheus Jr",
@@ -24,6 +36,13 @@
   ],
   "atividades": [
     {
+      "ano": "2022",
+      "atividade_id": "13928",
+      "acao_id": "4034",
+      "atividade": "SmartIdea - Validação de Problemas e Ideias",
+      "pub": 1
+    },
+    {
       "ano": "2024",
       "atividade_id": "17650",
       "acao_id": "4867",
@@ -32,9 +51,13 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 0,
-  "impacto": 0,
+  "imp_eq": 1,
+  "impacto": 1,
   "temas": [
+    {
+      "tema": "Robótica e cultura maker",
+      "n": 1
+    },
     {
       "tema": "Empreendedorismo e incubação",
       "n": 1
@@ -42,18 +65,98 @@
   ],
   "colaboradores": [
     {
-      "nome": "Adelson Pereira do Nascimento",
-      "slug": "adelson-pereira-do-nascimento",
-      "acoes_comuns": 1
+      "nome": "Maressa Karen Henrique da Silva",
+      "slug": "maressa-karen-henrique-da-silva",
+      "acoes_comuns": 2
     },
     {
       "nome": "Larissa Batista Rangel",
       "slug": "larissa-batista-rangel",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Moisés Savedra Omena",
+      "slug": "moises-savedra-omena",
       "acoes_comuns": 1
     },
     {
-      "nome": "Maressa Karen Henrique da Silva",
-      "slug": "maressa-karen-henrique-da-silva",
+      "nome": "João Pedro Spinassé Viana",
+      "slug": "joao-pedro-spinasse-viana",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Harian Adami Chagas Radaelli",
+      "slug": "harian-adami-chagas-radaelli",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Mateus Lannes Cunha",
+      "slug": "mateus-lannes-cunha",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Kaua Mateus de Barros Terra",
+      "slug": "kaua-mateus-de-barros-terra",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rodrigo Fernandes Calhau",
+      "slug": "rodrigo-fernandes-calhau",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Felipe Frechiani de Oliveira",
+      "slug": "felipe-frechiani-de-oliveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Lucas Machado Santos",
+      "slug": "lucas-machado-santos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Lorenzzo Gabriel Ramos Doelinger Oliveira",
+      "slug": "lorenzzo-gabriel-ramos-doelinger-oliveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Edimar Antonio da Cruz",
+      "slug": "edimar-antonio-da-cruz",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Carlos Henrique Costa Matos",
+      "slug": "carlos-henrique-costa-matos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Arthur Delpupo Coelho",
+      "slug": "arthur-delpupo-coelho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rubens do Nascimento Corrêa Júnior",
+      "slug": "rubens-do-nascimento-correa-junior",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marcela Starling Ferreira Lage",
+      "slug": "marcela-starling-ferreira-lage",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Fernanda Jaimara do Nascimento",
+      "slug": "fernanda-jaimara-do-nascimento",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Eduardo Alves Figueiredo",
+      "slug": "eduardo-alves-figueiredo",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Adelson Pereira do Nascimento",
+      "slug": "adelson-pereira-do-nascimento",
       "acoes_comuns": 1
     },
     {

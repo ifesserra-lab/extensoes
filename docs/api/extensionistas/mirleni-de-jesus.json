@@ -3,26 +3,13 @@
   "nome": "Mirleni de Jesus",
   "resumo_ia": null,
   "anos": [
-    "2015",
     "2016"
   ],
   "funcoes": [
-    "INSTRUTOR(A)",
     "MINISTRANTE"
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
-    {
-      "acao_id": "542",
-      "titulo": "Programação Visual Criativa com Scratch",
-      "tipo": "Curso",
-      "ano": "2015",
-      "n": 25,
-      "pub": 20,
-      "funcoes": [
-        "INSTRUTOR(A)"
-      ]
-    },
     {
       "acao_id": "719",
       "titulo": "Programação Visual Criativa com Scratch + Arduino",
@@ -37,13 +24,6 @@
   ],
   "atividades": [
     {
-      "ano": "2015",
-      "atividade_id": "923",
-      "acao_id": "542",
-      "atividade": "Programação Visual Criativa com Scratch",
-      "pub": 20
-    },
-    {
       "ano": "2016",
       "atividade_id": "1560",
       "acao_id": "719",
@@ -52,33 +32,18 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 32,
-  "impacto": 32,
+  "imp_eq": 12,
+  "impacto": 12,
   "temas": [
     {
       "tema": "Robótica e cultura maker",
-      "n": 2
+      "n": 1
     }
   ],
   "colaboradores": [
     {
       "nome": "Moisés Savedra Omena",
       "slug": "moises-savedra-omena",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Ernani Leite Ribeiro Filho",
-      "slug": "ernani-leite-ribeiro-filho",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Alessandra Aguiar Vilarinho",
-      "slug": "alessandra-aguiar-vilarinho",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Renato Eugênio da Mota",
-      "slug": "renato-eugenio-da-mota",
       "acoes_comuns": 1
     },
     {
@@ -104,6 +69,16 @@
     {
       "nome": "Wagner Kirmse Caldas",
       "slug": "wagner-kirmse-caldas",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ernani Leite Ribeiro Filho",
+      "slug": "ernani-leite-ribeiro-filho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Alessandra Aguiar Vilarinho",
+      "slug": "alessandra-aguiar-vilarinho",
       "acoes_comuns": 1
     }
   ]

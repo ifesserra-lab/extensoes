@@ -7,6 +7,7 @@
     "2019"
   ],
   "funcoes": [
+    "COORDENADOR(A)",
     "PROFESSOR(A)"
   ],
   "acoes_coordenadas": [
@@ -15,8 +16,8 @@
       "titulo": "Circuito Audiovisual",
       "tipo": "Projeto",
       "ano": "2019",
-      "n": 0,
-      "pub": 0
+      "n": 231,
+      "pub": 86
     }
   ],
   "participacoes_equipe": [
@@ -30,6 +31,17 @@
       "funcoes": [
         "PROFESSOR(A)"
       ]
+    },
+    {
+      "acao_id": "2505",
+      "titulo": "Circuito Audiovisual",
+      "tipo": "Projeto",
+      "ano": "2019",
+      "n": 231,
+      "pub": 86,
+      "funcoes": [
+        "COORDENADOR(A)"
+      ]
     }
   ],
   "atividades": [
@@ -39,12 +51,51 @@
       "acao_id": "1117",
       "atividade": "PRÉ- IFES Campus Serra",
       "pub": 33
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "8630",
+      "acao_id": "2505",
+      "atividade": "Circuito Audiovisual",
+      "pub": 0
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "10573",
+      "acao_id": "2505",
+      "atividade": "Ação Cineclubista \"Lançamento do Projeto\"",
+      "pub": 11
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "10574",
+      "acao_id": "2505",
+      "atividade": "Ação Cineclubista \"Mestre Pastinha, Rei da Capoeira\"",
+      "pub": 36
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "10575",
+      "acao_id": "2505",
+      "atividade": "Ação Cineclubista \"O Silêncio dos Homens\"",
+      "pub": 3
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "10576",
+      "acao_id": "2505",
+      "atividade": "Ação Cineclubista \"produção Polo 3\"",
+      "pub": 13
     }
   ],
-  "imp_coord": 0,
+  "imp_coord": 86,
   "imp_eq": 33,
-  "impacto": 33,
+  "impacto": 119,
   "temas": [
+    {
+      "tema": "Cultura e arte",
+      "n": 2
+    },
     {
       "tema": "Mulheres e inclusão",
       "n": 1
@@ -114,6 +165,66 @@
     {
       "nome": "Mizael Fernandes de Oliveira",
       "slug": "mizael-fernandes-de-oliveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "André Malverdes",
+      "slug": "andre-malverdes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Wagner Scopel Falcão",
+      "slug": "wagner-scopel-falcao",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marcos Valério Guimarães",
+      "slug": "marcos-valerio-guimaraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Diego do Nascimento Rodrigues Flores",
+      "slug": "diego-do-nascimento-rodrigues-flores",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Diego Ramiro Araoz Alves",
+      "slug": "diego-ramiro-araoz-alves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Denise Carla Goldner Coelho",
+      "slug": "denise-carla-goldner-coelho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Brígida Penna Rocha Moreira",
+      "slug": "brigida-penna-rocha-moreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Edson Ferreira da Silva Júnior",
+      "slug": "edson-ferreira-da-silva-junior",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Hugo Leonardo Castilhos dos Reis",
+      "slug": "hugo-leonardo-castilhos-dos-reis",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Francisco Xavier Pereira Neto",
+      "slug": "francisco-xavier-pereira-neto",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Gustavo Senna Martins de Almeida",
+      "slug": "gustavo-senna-martins-de-almeida",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ursula Dart Bottrel do Nascimento",
+      "slug": "ursula-dart-bottrel-do-nascimento",
       "acoes_comuns": 1
     }
   ]
