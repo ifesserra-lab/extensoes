@@ -69,24 +69,10 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "7247",
+      "atividade_id": "14467",
       "acao_id": "2107",
-      "atividade": "Ifes Portas Abertas",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "14470",
-      "acao_id": "2107",
-      "atividade": "Visita EEEFM Nova Carapina",
-      "pub": 91
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "14469",
-      "acao_id": "2107",
-      "atividade": "Visita CEEFMTI Joaquim Beato",
-      "pub": 36
+      "atividade": "Visita EMEF Jonas Farias 1",
+      "pub": 9
     },
     {
       "ano": "2018",
@@ -97,17 +83,31 @@
     },
     {
       "ano": "2018",
+      "atividade_id": "14469",
+      "acao_id": "2107",
+      "atividade": "Visita CEEFMTI Joaquim Beato",
+      "pub": 36
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "14470",
+      "acao_id": "2107",
+      "atividade": "Visita EEEFM Nova Carapina",
+      "pub": 91
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "7247",
+      "acao_id": "2107",
+      "atividade": "Ifes Portas Abertas",
+      "pub": 0
+    },
+    {
+      "ano": "2018",
       "atividade_id": "14468",
       "acao_id": "2107",
       "atividade": "Visita EMEF Jonas Farias 2",
       "pub": 8
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "14467",
-      "acao_id": "2107",
-      "atividade": "Visita EMEF Jonas Farias 1",
-      "pub": 9
     },
     {
       "ano": "2019",

@@ -14,8 +14,124 @@
   "Data de cadastro": "03/09/2025",
   "Resumo": "O projeto visa capacitar 60 jovens em situação de vulnerabilidade social através de oficinas práticas de modelagem 3D, manufatura aditiva, manufatura subtrativa e robótica. Promove o desenvolvimento de competências técnicas e socio emocionais, favorecendo a inclusão social e a empregabilidade, com envolvimento de docentes e alunos do IFES – Campus Serra e do Instituto Xavier.",
   "Campus": "Serra",
-  "total_participacoes": 0,
-  "publico_alvo_total": 0,
-  "atividades": [],
-  "equipe_execucao": []
+  "total_participacoes": 78,
+  "publico_alvo_total": 51,
+  "atividades": [
+    {
+      "atividade_id": "20756",
+      "numero": "001",
+      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+      "publico": 0,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 10
+    },
+    {
+      "atividade_id": "21872",
+      "numero": "002",
+      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+      "publico": 28,
+      "aprovados": 28,
+      "certificados": 28,
+      "equipe": 10
+    },
+    {
+      "atividade_id": "22764",
+      "numero": "003",
+      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+      "publico": 23,
+      "aprovados": 23,
+      "certificados": 23,
+      "equipe": 7
+    }
+  ],
+  "equipe_execucao": [
+    {
+      "nome": "Adelson Pereira do Nascimento",
+      "funcoes": [
+        "COLABORADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Enzo Mandelli Pinheiro Rodrigues",
+      "funcoes": [
+        "ALUNO(A) VOLUNTARIO"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Enzo Medeiros Agnez",
+      "funcoes": [
+        "ALUNO(A) VOLUNTARIO"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Flávio Garcia Pereira",
+      "funcoes": [
+        "COLABORADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Julia Almeida Nascimento Lopes",
+      "funcoes": [
+        "ALUNO(A) BOLSISTA",
+        "ALUNO(A) VOLUNTARIO"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Leticia Comissario da Silva",
+      "funcoes": [
+        "ALUNO(A) BOLSISTA"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Marco Aurélio Tiago Filho",
+      "funcoes": [
+        "ALUNO(A) VOLUNTARIO"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Pedro Henrique Nascimento Vieira",
+      "funcoes": [
+        "ALUNO(A) BOLSISTA"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "funcoes": [
+        "COLABORADOR(A)",
+        "COORDENADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Rosiane Ribeiro Rocha",
+      "funcoes": [
+        "COORDENADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Wallas Gusmão Thomas",
+      "funcoes": [
+        "COLABORADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Ícaro Lessa Secchin",
+      "funcoes": [
+        "ALUNO(A) BOLSISTA",
+        "ALUNO(A) VOLUNTARIO"
+      ],
+      "vinculo": "Aluno"
+    }
+  ]
 }

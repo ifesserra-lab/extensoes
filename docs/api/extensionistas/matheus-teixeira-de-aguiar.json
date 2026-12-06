@@ -3,7 +3,7 @@
   "nome": "Matheus Teixeira de Aguiar",
   "resumo_ia": null,
   "anos": [
-    "2022"
+    "2021"
   ],
   "funcoes": [
     "ALUNO(A) BOLSISTA"
@@ -11,12 +11,12 @@
   "acoes_coordenadas": [],
   "participacoes_equipe": [
     {
-      "acao_id": "4033",
-      "titulo": "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
+      "acao_id": "3431",
+      "titulo": "Lampex + empreendedor",
       "tipo": "Projeto",
-      "ano": "2022",
-      "n": 165,
-      "pub": 0,
+      "ano": "2021",
+      "n": 14,
+      "pub": 2,
       "funcoes": [
         "ALUNO(A) BOLSISTA"
       ]
@@ -24,58 +24,16 @@
   ],
   "atividades": [
     {
-      "ano": "2022",
-      "atividade_id": "19167",
-      "acao_id": "4033",
-      "atividade": "Implementações do back-end do sistema Pink Pepper Qualifier - Etapa 2",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
-      "atividade_id": "19174",
-      "acao_id": "4033",
-      "atividade": "Implementação de algoritmos de redes neurais profundas voltadas para segmentação de imagens de pimenta rosa",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
-      "atividade_id": "19181",
-      "acao_id": "4033",
-      "atividade": "Montagem de uma segunda base de dados de fotos de pimenta rosa",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
-      "atividade_id": "19179",
-      "acao_id": "4033",
-      "atividade": "Modelagem e implementação do banco de dados da solução Pink Pepper Qualifier - Etapa 2",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
-      "atividade_id": "19170",
-      "acao_id": "4033",
-      "atividade": "Implementações do front-end do sistema Pink Pepper Qualifier - Etapa 2",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
-      "atividade_id": "13927",
-      "acao_id": "4033",
-      "atividade": "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
-      "pub": 0
-    },
-    {
-      "ano": "2022",
-      "atividade_id": "19173",
-      "acao_id": "4033",
-      "atividade": "Participação em mentorias do Sebrae",
-      "pub": 0
+      "ano": "2021",
+      "atividade_id": "11978",
+      "acao_id": "3431",
+      "atividade": "Lampex + empreendedor",
+      "pub": 2
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 0,
-  "impacto": 0,
+  "imp_eq": 2,
+  "impacto": 2,
   "temas": [
     {
       "tema": "Robótica e cultura maker",
@@ -84,8 +42,28 @@
   ],
   "colaboradores": [
     {
-      "nome": "Fidelis Zanetti de Castro",
-      "slug": "fidelis-zanetti-de-castro",
+      "nome": "Bruno Cardoso Coutinho",
+      "slug": "bruno-cardoso-coutinho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Adelson Pereira do Nascimento",
+      "slug": "adelson-pereira-do-nascimento",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Guilherme Firme Fiorot",
+      "slug": "guilherme-firme-fiorot",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Juliana Ricato Musso Silva",
+      "slug": "juliana-ricato-musso-silva",
       "acoes_comuns": 1
     },
     {
@@ -94,68 +72,28 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Douglas de Oliveira Alkimim",
-      "slug": "douglas-de-oliveira-alkimim",
+      "nome": "Pedro Aguiar Alves",
+      "slug": "pedro-aguiar-alves",
       "acoes_comuns": 1
     },
     {
-      "nome": "Thiago Augusto de Carvalho",
-      "slug": "thiago-augusto-de-carvalho",
+      "nome": "Elen Lara",
+      "slug": "elen-lara",
       "acoes_comuns": 1
     },
     {
-      "nome": "Arthur Delpupo Coelho",
-      "slug": "arthur-delpupo-coelho",
+      "nome": "Alan Afif Helal",
+      "slug": "alan-afif-helal",
       "acoes_comuns": 1
     },
     {
-      "nome": "Thaís de Souza",
-      "slug": "thais-de-souza",
+      "nome": "Flavio Severiano Lamas de Souza",
+      "slug": "flavio-severiano-lamas-de-souza",
       "acoes_comuns": 1
     },
     {
-      "nome": "Lucas Gabriel Araújo Codeco",
-      "slug": "lucas-gabriel-araujo-codeco",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Sofia de Alcantara Silva",
-      "slug": "sofia-de-alcantara-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Davi Mulullo Alcântara",
-      "slug": "davi-mulullo-alcantara",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Inaê Santos Gonçalves",
-      "slug": "inae-santos-goncalves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Eduarda Rodrigues Simões",
-      "slug": "eduarda-rodrigues-simoes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Mayke Willans Christo Pereira",
-      "slug": "mayke-willans-christo-pereira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Manoel Rodrigues Loureiro",
-      "slug": "manoel-rodrigues-loureiro",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Raynan Araujo da Silva",
-      "slug": "raynan-araujo-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Filipe Anunciação Batista de Moura",
-      "slug": "filipe-anunciacao-batista-de-moura",
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 1
     }
   ]

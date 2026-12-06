@@ -68,15 +68,22 @@
     },
     {
       "ano": "2018",
+      "atividade_id": "6836",
+      "acao_id": "2081",
+      "atividade": "O IFES é o meu lugar",
+      "pub": 40
+    },
+    {
+      "ano": "2018",
       "atividade_id": "6835",
       "acao_id": "2081",
       "atividade": "O IFES é o meu lugar",
       "pub": 34
     },
     {
-      "ano": "2018",
-      "atividade_id": "6836",
-      "acao_id": "2081",
+      "ano": "2019",
+      "atividade_id": "8973",
+      "acao_id": "2591",
       "atividade": "O IFES é o meu lugar",
       "pub": 40
     },
@@ -89,10 +96,10 @@
     },
     {
       "ano": "2019",
-      "atividade_id": "8973",
-      "acao_id": "2591",
-      "atividade": "O IFES é o meu lugar",
-      "pub": 40
+      "atividade_id": "9117",
+      "acao_id": "2650",
+      "atividade": "Matemática na Rede",
+      "pub": 34
     },
     {
       "ano": "2019",
@@ -100,13 +107,6 @@
       "acao_id": "2650",
       "atividade": "Matemática na Rede",
       "pub": 0
-    },
-    {
-      "ano": "2019",
-      "atividade_id": "9117",
-      "acao_id": "2650",
-      "atividade": "Matemática na Rede",
-      "pub": 34
     }
   ],
   "imp_coord": 0,

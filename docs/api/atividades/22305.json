@@ -16,6 +16,31 @@
   },
   "equipe_execucao": [
     {
+      "nome": "Arthur das Neves Coutinho",
+      "funcao": "TUTOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Hannah Santos Lucas",
+      "funcao": "TUTOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Graziela Barboza Guaitolini",
+      "funcao": "ORIENTADOR(A)",
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Arthur da Silva Gois",
+      "funcao": "TUTOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Victória da Silva Maciel",
+      "funcao": "TUTOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
       "nome": "Raquel de Castilhos Rodriges Neves",
       "funcao": "ORGANIZADOR(A)",
       "vinculo": "Convidado"

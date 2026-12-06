@@ -77,6 +77,17 @@
       ]
     },
     {
+      "acao_id": "2285",
+      "titulo": "ES Na Palma da Mão: Uma Plataforma baseado em serviços para Cidades Humanas, Inteligentes e Sustentáveis",
+      "tipo": "Projeto",
+      "ano": "2019",
+      "n": 12,
+      "pub": 0,
+      "funcoes": [
+        "COORDENADOR(A)"
+      ]
+    },
+    {
       "acao_id": "569",
       "titulo": "Desafio Ifes de Negócios Socais",
       "tipo": "Evento",
@@ -152,17 +163,6 @@
       "funcoes": [
         "COORDENADOR(A)"
       ]
-    },
-    {
-      "acao_id": "947",
-      "titulo": "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
-      "tipo": "Programa em Rede",
-      "ano": "2016",
-      "n": 4,
-      "pub": 0,
-      "funcoes": [
-        "COORDENADOR(A)"
-      ]
     }
   ],
   "atividades": [
@@ -185,6 +185,13 @@
       "atividade_id": "7600",
       "acao_id": "2193",
       "atividade": "LifeBox: transporte e monitoramento de córnea de forma inteligente",
+      "pub": 0
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "7822",
+      "acao_id": "2285",
+      "atividade": "ES Na Palma da Mão: Uma Plataforma baseado em serviços para Cidades Humanas, Inteligentes e Sustentáveis",
       "pub": 0
     },
     {
@@ -235,13 +242,6 @@
       "acao_id": "930",
       "atividade": "Despertar da Força - Processos e Ferramentas para o Gerenciamento Ágil de Projetos: Uma Abordagem Prática",
       "pub": 53
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "2286",
-      "acao_id": "947",
-      "atividade": "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
-      "pub": 0
     }
   ],
   "imp_coord": 139,
@@ -250,11 +250,11 @@
   "temas": [
     {
       "tema": "Cultura e arte",
-      "n": 6
+      "n": 5
     },
     {
       "tema": "Software, dados e sistemas",
-      "n": 2
+      "n": 3
     },
     {
       "tema": "Saúde e bem-estar",
@@ -275,14 +275,14 @@
   ],
   "colaboradores": [
     {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 5
-    },
-    {
       "nome": "Moisés Savedra Omena",
       "slug": "moises-savedra-omena",
       "acoes_comuns": 5
+    },
+    {
+      "nome": "Rodrigo Fernandes Calhau",
+      "slug": "rodrigo-fernandes-calhau",
+      "acoes_comuns": 4
     },
     {
       "nome": "Sergio Nery Simões",
@@ -295,13 +295,18 @@
       "acoes_comuns": 4
     },
     {
+      "nome": "Felipe Frechiani de Oliveira",
+      "slug": "felipe-frechiani-de-oliveira",
+      "acoes_comuns": 4
+    },
+    {
       "nome": "Flávio Lopes da Silva",
       "slug": "flavio-lopes-da-silva",
       "acoes_comuns": 4
     },
     {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
+      "nome": "Lucas Gomes Flegler",
+      "slug": "lucas-gomes-flegler",
       "acoes_comuns": 3
     },
     {
@@ -330,11 +335,6 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Lucas Gomes Flegler",
-      "slug": "lucas-gomes-flegler",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Marlon Woelffel Candoti",
       "slug": "marlon-woelffel-candoti",
       "acoes_comuns": 2
@@ -350,6 +350,41 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Icaro Duarte Gavazza Lima",
+      "slug": "icaro-duarte-gavazza-lima",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Gary Moura da Silva",
+      "slug": "gary-moura-da-silva",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Tarcisio Bruni Rangel",
+      "slug": "tarcisio-bruni-rangel",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Marcos Antonio Carneiro de Paula",
+      "slug": "marcos-antonio-carneiro-de-paula",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "David Pantaleão Vilaça",
+      "slug": "david-pantaleao-vilaca",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Paulo Ricardo Viana Ferreira",
+      "slug": "paulo-ricardo-viana-ferreira",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Matheus Kleber Rodrigues Barbosa",
+      "slug": "matheus-kleber-rodrigues-barbosa",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Jennifer Camille Gomes Duarte",
       "slug": "jennifer-camille-gomes-duarte",
       "acoes_comuns": 2
@@ -357,11 +392,6 @@
     {
       "nome": "Ivana Amorim Julião",
       "slug": "ivana-amorim-juliao",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Walber Antonio Ramos Beltrame",
-      "slug": "walber-antonio-ramos-beltrame",
       "acoes_comuns": 2
     },
     {
@@ -397,6 +427,11 @@
     {
       "nome": "Cassiano Knsch das Neves",
       "slug": "cassiano-knsch-das-neves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "David de Moura Marques",
+      "slug": "david-de-moura-marques",
       "acoes_comuns": 1
     },
     {
@@ -585,6 +620,11 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Walber Antonio Ramos Beltrame",
+      "slug": "walber-antonio-ramos-beltrame",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Aurélia Hubner Peixouto",
       "slug": "aurelia-hubner-peixouto",
       "acoes_comuns": 1
@@ -705,11 +745,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Paulo Ricardo Viana Ferreira",
-      "slug": "paulo-ricardo-viana-ferreira",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Andreângelo da Paixão Patuzzo",
       "slug": "andreangelo-da-paixao-patuzzo",
       "acoes_comuns": 1
@@ -735,11 +770,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "David Pantaleão Vilaça",
-      "slug": "david-pantaleao-vilaca",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Icaro Gandine Fialho Weiler",
       "slug": "icaro-gandine-fialho-weiler",
       "acoes_comuns": 1
@@ -750,23 +780,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Matheus Kleber Rodrigues Barbosa",
-      "slug": "matheus-kleber-rodrigues-barbosa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Tarcisio Bruni Rangel",
-      "slug": "tarcisio-bruni-rangel",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Gustavo Matozinho Lima",
       "slug": "gustavo-matozinho-lima",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gary Moura da Silva",
-      "slug": "gary-moura-da-silva",
       "acoes_comuns": 1
     },
     {
@@ -812,16 +827,6 @@
     {
       "nome": "Flávio Giraldeli Bianca",
       "slug": "flavio-giraldeli-bianca",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcos Antonio Carneiro de Paula",
-      "slug": "marcos-antonio-carneiro-de-paula",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Icaro Duarte Gavazza Lima",
-      "slug": "icaro-duarte-gavazza-lima",
       "acoes_comuns": 1
     },
     {
@@ -892,11 +897,6 @@
     {
       "nome": "Andréia Sias Rodrigues",
       "slug": "andreia-sias-rodrigues",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Victorio Albani de Carvalho",
-      "slug": "victorio-albani-de-carvalho",
       "acoes_comuns": 1
     }
   ]

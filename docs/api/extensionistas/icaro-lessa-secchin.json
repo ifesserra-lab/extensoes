@@ -3,15 +3,31 @@
   "nome": "Ícaro Lessa Secchin",
   "resumo_ia": null,
   "anos": [
+    "2023",
     "2024",
     "2025"
   ],
   "funcoes": [
     "ALUNO(A) BOLSISTA",
-    "COLABORADOR(A)"
+    "ALUNO(A) VOLUNTARIO",
+    "COLABORADOR(A)",
+    "MINISTRANTE"
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
+    {
+      "acao_id": "4655",
+      "titulo": "LabMaker Serra: Espaço Maker Multiusuário de Apoio ao Ensino, Pesquisa e Extensão",
+      "tipo": "Programa",
+      "ano": "2023",
+      "n": 558,
+      "pub": 258,
+      "funcoes": [
+        "ALUNO(A) BOLSISTA",
+        "ALUNO(A) VOLUNTARIO",
+        "MINISTRANTE"
+      ]
+    },
     {
       "acao_id": "5086",
       "titulo": "Conectando Talentos: Robótica e Programação no IFES-Serra",
@@ -24,18 +40,40 @@
       ]
     },
     {
-      "acao_id": "5641",
-      "titulo": "LabMaker 4.0: capacitando professores para a cultura maker e tecnologias da Indústria 4.0",
+      "acao_id": "5677",
+      "titulo": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
       "tipo": "Projeto",
       "ano": "2025",
-      "n": 73,
-      "pub": 17,
+      "n": 78,
+      "pub": 42,
       "funcoes": [
-        "ALUNO(A) BOLSISTA"
+        "ALUNO(A) BOLSISTA",
+        "ALUNO(A) VOLUNTARIO"
       ]
     }
   ],
   "atividades": [
+    {
+      "ano": "2023",
+      "atividade_id": "17046",
+      "acao_id": "4655",
+      "atividade": "Semana Nacional de Ciência e Tecnologia do IFES campus Serra",
+      "pub": 0
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "19699",
+      "acao_id": "4655",
+      "atividade": "Minicurso \"Modelagem 3D\" do Projeto SerraMaker: fomentando a cultura Maker no município da Serra",
+      "pub": 18
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "19697",
+      "acao_id": "4655",
+      "atividade": "SerraMaker: fomentando a cultura Maker no município da Serra",
+      "pub": 0
+    },
     {
       "ano": "2024",
       "atividade_id": "22201",
@@ -45,26 +83,42 @@
     },
     {
       "ano": "2025",
-      "atividade_id": "20613",
-      "acao_id": "5641",
-      "atividade": "LabMaker 4.0: capacitando professores para a cultura maker e tecnologias da Indústria 4.0",
+      "atividade_id": "21872",
+      "acao_id": "5677",
+      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+      "pub": 28
+    },
+    {
+      "ano": "2025",
+      "atividade_id": "20756",
+      "acao_id": "5677",
+      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
       "pub": 0
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 112,
-  "impacto": 112,
+  "imp_eq": 158,
+  "impacto": 158,
   "temas": [
     {
       "tema": "Robótica e cultura maker",
       "n": 2
+    },
+    {
+      "tema": "Mulheres e inclusão",
+      "n": 1
     }
   ],
   "colaboradores": [
     {
+      "nome": "Rosiane Ribeiro Rocha",
+      "slug": "rosiane-ribeiro-rocha",
+      "acoes_comuns": 3
+    },
+    {
       "nome": "Richard Junior Manuel Godinez Tello",
       "slug": "richard-junior-manuel-godinez-tello",
-      "acoes_comuns": 2
+      "acoes_comuns": 3
     },
     {
       "nome": "Gabriel Tozatto Zago",
@@ -72,9 +126,154 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Rosiane Ribeiro Rocha",
-      "slug": "rosiane-ribeiro-rocha",
+      "nome": "Marco Aurélio Tiago Filho",
+      "slug": "marco-aurelio-tiago-filho",
       "acoes_comuns": 2
+    },
+    {
+      "nome": "Enzo Mandelli Pinheiro Rodrigues",
+      "slug": "enzo-mandelli-pinheiro-rodrigues",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Enzo Medeiros Agnez",
+      "slug": "enzo-medeiros-agnez",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Flávio Garcia Pereira",
+      "slug": "flavio-garcia-pereira",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Karin Satie Komati",
+      "slug": "karin-satie-komati",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Leticia Comissario da Silva",
+      "slug": "leticia-comissario-da-silva",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Julia Almeida Nascimento Lopes",
+      "slug": "julia-almeida-nascimento-lopes",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Matheus Tiago Amorim Pereira",
+      "slug": "matheus-tiago-amorim-pereira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marianna Stark Gardioli Rangel",
+      "slug": "marianna-stark-gardioli-rangel",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Nauvia Maria Cancelieri",
+      "slug": "nauvia-maria-cancelieri",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ary Francisco Tomé",
+      "slug": "ary-francisco-tome",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Renata Carneiro Sousa",
+      "slug": "renata-carneiro-sousa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leonardo Gonçalves Batista",
+      "slug": "leonardo-goncalves-batista",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Laisa Bernabe do Carmo",
+      "slug": "laisa-bernabe-do-carmo",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Cristiane de Oliveira Veronesi",
+      "slug": "cristiane-de-oliveira-veronesi",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rodiney Pereira da Silva",
+      "slug": "rodiney-pereira-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Giovani de Oliveira Silva Jr",
+      "slug": "giovani-de-oliveira-silva-jr",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Herlane de Souza dos Santos",
+      "slug": "herlane-de-souza-dos-santos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Anna Julia Ferreira Tamanini",
+      "slug": "anna-julia-ferreira-tamanini",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Francisco José Casarim Rapchan",
+      "slug": "francisco-jose-casarim-rapchan",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Eduardo Pinheiro Monteiro",
+      "slug": "eduardo-pinheiro-monteiro",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Mariana Marchiore Birro",
+      "slug": "mariana-marchiore-birro",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Vitor do Nascimento Ramos",
+      "slug": "vitor-do-nascimento-ramos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Jonas Emanuel dos Santos Egert",
+      "slug": "jonas-emanuel-dos-santos-egert",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Elisama Lima Sousa",
+      "slug": "elisama-lima-sousa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Nicolas Nasário Ferreira",
+      "slug": "nicolas-nasario-ferreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Matheus Santiago Ribeiro",
+      "slug": "matheus-santiago-ribeiro",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Christofer de Oliveira Viana",
+      "slug": "christofer-de-oliveira-viana",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marcos Simão Guimarães",
+      "slug": "marcos-simao-guimaraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Debora Galavote Moura",
+      "slug": "debora-galavote-moura",
+      "acoes_comuns": 1
     },
     {
       "nome": "Ludmila Dias",
@@ -124,11 +323,6 @@
     {
       "nome": "Luis Henrique Rosado Torres",
       "slug": "luis-henrique-rosado-torres",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Karin Satie Komati",
-      "slug": "karin-satie-komati",
       "acoes_comuns": 1
     },
     {
@@ -242,38 +436,18 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Vitor Lopes Barbosa",
-      "slug": "vitor-lopes-barbosa",
+      "nome": "Wallas Gusmão Thomas",
+      "slug": "wallas-gusmao-thomas",
       "acoes_comuns": 1
     },
     {
-      "nome": "Yasmin Soares Cavatti",
-      "slug": "yasmin-soares-cavatti",
+      "nome": "Adelson Pereira do Nascimento",
+      "slug": "adelson-pereira-do-nascimento",
       "acoes_comuns": 1
     },
     {
-      "nome": "João Vitor Oliveira Scheidegger",
-      "slug": "joao-vitor-oliveira-scheidegger",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Leticia Comissario da Silva",
-      "slug": "leticia-comissario-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Julia Almeida Nascimento Lopes",
-      "slug": "julia-almeida-nascimento-lopes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Flávio Garcia Pereira",
-      "slug": "flavio-garcia-pereira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcos Simão Guimarães",
-      "slug": "marcos-simao-guimaraes",
+      "nome": "Pedro Henrique Nascimento Vieira",
+      "slug": "pedro-henrique-nascimento-vieira",
       "acoes_comuns": 1
     }
   ]

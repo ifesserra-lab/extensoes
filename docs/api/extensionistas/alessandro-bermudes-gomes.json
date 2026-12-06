@@ -5,14 +5,11 @@
   "anos": [
     "2017",
     "2018",
-    "2019",
-    "2026"
+    "2019"
   ],
   "funcoes": [
-    "COLABORADOR(A)",
     "COORDENADOR(A)",
-    "COORDENADOR(A) ADJUNTO(A)",
-    "ORGANIZADOR(A)"
+    "COORDENADOR(A) ADJUNTO(A)"
   ],
   "acoes_coordenadas": [
     {
@@ -42,17 +39,6 @@
       "pub": 33,
       "funcoes": [
         "COORDENADOR(A)"
-      ]
-    },
-    {
-      "acao_id": "1261",
-      "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-      "tipo": "Curso",
-      "ano": "2017",
-      "n": 84,
-      "pub": 36,
-      "funcoes": [
-        "COLABORADOR(A)"
       ]
     },
     {
@@ -98,17 +84,6 @@
       "funcoes": [
         "COORDENADOR(A) ADJUNTO(A)"
       ]
-    },
-    {
-      "acao_id": "5852",
-      "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
-      "tipo": "Projeto",
-      "ano": "2026",
-      "n": 398,
-      "pub": 265,
-      "funcoes": [
-        "ORGANIZADOR(A)"
-      ]
     }
   ],
   "atividades": [
@@ -120,25 +95,11 @@
       "pub": 33
     },
     {
-      "ano": "2017",
-      "atividade_id": "4502",
-      "acao_id": "1261",
-      "atividade": "Seminário de Apresentação dos Empreendimentos",
-      "pub": 1
-    },
-    {
       "ano": "2018",
       "atividade_id": "4854",
       "acao_id": "1546",
       "atividade": "Ifes para todos",
       "pub": 17
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "6835",
-      "acao_id": "2081",
-      "atividade": "O IFES é o meu lugar",
-      "pub": 34
     },
     {
       "ano": "2018",
@@ -149,17 +110,17 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "14470",
-      "acao_id": "2107",
-      "atividade": "Visita EEEFM Nova Carapina",
-      "pub": 91
+      "atividade_id": "6835",
+      "acao_id": "2081",
+      "atividade": "O IFES é o meu lugar",
+      "pub": 34
     },
     {
       "ano": "2018",
-      "atividade_id": "14469",
+      "atividade_id": "14467",
       "acao_id": "2107",
-      "atividade": "Visita CEEFMTI Joaquim Beato",
-      "pub": 36
+      "atividade": "Visita EMEF Jonas Farias 1",
+      "pub": 9
     },
     {
       "ano": "2018",
@@ -170,24 +131,24 @@
     },
     {
       "ano": "2018",
+      "atividade_id": "14469",
+      "acao_id": "2107",
+      "atividade": "Visita CEEFMTI Joaquim Beato",
+      "pub": 36
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "14470",
+      "acao_id": "2107",
+      "atividade": "Visita EEEFM Nova Carapina",
+      "pub": 91
+    },
+    {
+      "ano": "2018",
       "atividade_id": "14468",
       "acao_id": "2107",
       "atividade": "Visita EMEF Jonas Farias 2",
       "pub": 8
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "14467",
-      "acao_id": "2107",
-      "atividade": "Visita EMEF Jonas Farias 1",
-      "pub": 9
-    },
-    {
-      "ano": "2019",
-      "atividade_id": "8972",
-      "acao_id": "2591",
-      "atividade": "O IFES é o meu lugar",
-      "pub": 40
     },
     {
       "ano": "2019",
@@ -197,32 +158,28 @@
       "pub": 40
     },
     {
-      "ano": "2026",
-      "atividade_id": "22067",
-      "acao_id": "5852",
-      "atividade": "Palestra promovida pelo LIEFIS: \"Finanças Pessoais: Eu, Meu Dinheiro e Minhas Decisões.",
-      "pub": 79
+      "ano": "2019",
+      "atividade_id": "8972",
+      "acao_id": "2591",
+      "atividade": "O IFES é o meu lugar",
+      "pub": 40
     }
   ],
   "imp_coord": 50,
-  "imp_eq": 443,
-  "impacto": 493,
+  "imp_eq": 363,
+  "impacto": 413,
   "temas": [
-    {
-      "tema": "Mulheres e inclusão",
-      "n": 3
-    },
     {
       "tema": "Captação e ingresso",
       "n": 3
     },
     {
-      "tema": "Cultura e arte",
+      "tema": "Mulheres e inclusão",
       "n": 2
     },
     {
-      "tema": "Empreendedorismo e incubação",
-      "n": 1
+      "tema": "Cultura e arte",
+      "n": 2
     }
   ],
   "colaboradores": [
@@ -250,26 +207,6 @@
       "nome": "Murilo Andrade Carvalho",
       "slug": "murilo-andrade-carvalho",
       "acoes_comuns": 3
-    },
-    {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Ronaldo Aparecida Marques",
-      "slug": "ronaldo-aparecida-marques",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Jefferson Ribeiro de Lima",
-      "slug": "jefferson-ribeiro-de-lima",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Edilson Luiz do Nascimento",
-      "slug": "edilson-luiz-do-nascimento",
-      "acoes_comuns": 2
     },
     {
       "nome": "Paulo Cezar Camargo Guedes",
@@ -329,116 +266,6 @@
     {
       "nome": "Mizael Fernandes de Oliveira",
       "slug": "mizael-fernandes-de-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcos Simão Guimarães",
-      "slug": "marcos-simao-guimaraes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Camila Braga Guimarães",
-      "slug": "camila-braga-guimaraes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gilmar Luiz Vassoler",
-      "slug": "gilmar-luiz-vassoler",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Luis Henrique Rosado Torres",
-      "slug": "luis-henrique-rosado-torres",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Emerson Atílio Birchler",
-      "slug": "emerson-atilio-birchler",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Flávio Barcelos Braz da Silva",
-      "slug": "flavio-barcelos-braz-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Karin Satie Komati",
-      "slug": "karin-satie-komati",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rodolpho da Cruz Rangel",
-      "slug": "rodolpho-da-cruz-rangel",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Sandro de Freitas Nascimento",
-      "slug": "sandro-de-freitas-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Humberto Henrique Ramos Brotto",
-      "slug": "humberto-henrique-ramos-brotto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Christian Mariani Lucas dos Santos",
-      "slug": "christian-mariani-lucas-dos-santos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Elizangela Campos da Rosa Broetto",
-      "slug": "elizangela-campos-da-rosa-broetto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Leonardo Azevedo Scardua",
-      "slug": "leonardo-azevedo-scardua",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Giovani Zanetti Neto",
-      "slug": "giovani-zanetti-neto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Moisés Savedra Omena",
-      "slug": "moises-savedra-omena",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Dirceu Soares Júnior",
-      "slug": "dirceu-soares-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Erley Crevelin Valentim",
-      "slug": "erley-crevelin-valentim",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Valéria Gabriel Estanislau",
-      "slug": "valeria-gabriel-estanislau",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Francisco José Casarim Rapchan",
-      "slug": "francisco-jose-casarim-rapchan",
       "acoes_comuns": 1
     },
     {
@@ -519,121 +346,6 @@
     {
       "nome": "Nathielly Bertollo Marques",
       "slug": "nathielly-bertollo-marques",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Elinario Santos Costa",
-      "slug": "elinario-santos-costa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcos Paulo Kohler Caldas",
-      "slug": "marcos-paulo-kohler-caldas",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Eglalciane de Lyrio Tongo",
-      "slug": "eglalciane-de-lyrio-tongo",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Juliano Antônio da Silveira",
-      "slug": "juliano-antonio-da-silveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Irlane Schmidt da Silva Alves",
-      "slug": "irlane-schmidt-da-silva-alves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Irene Schmidt da Silva Alves",
-      "slug": "irene-schmidt-da-silva-alves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Mafe Mattos",
-      "slug": "mafe-mattos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Luma Tavares Lopes de Souza",
-      "slug": "luma-tavares-lopes-de-souza",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Thalison Vinícius Euzebio Ribeiro",
-      "slug": "thalison-vinicius-euzebio-ribeiro",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Alex Rossoni Junior",
-      "slug": "alex-rossoni-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Thiago Almeida Deps Caldeira",
-      "slug": "thiago-almeida-deps-caldeira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Luiz Guilherme de Souza Zottich",
-      "slug": "luiz-guilherme-de-souza-zottich",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "João Pedro Pagotto da Costa",
-      "slug": "joao-pedro-pagotto-da-costa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gustavo Laube Schwartz",
-      "slug": "gustavo-laube-schwartz",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Nicole Ribeiro Schayder da Silva",
-      "slug": "nicole-ribeiro-schayder-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lorenzzo Gabriel Ramos Doelinger Oliveira",
-      "slug": "lorenzzo-gabriel-ramos-doelinger-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Renata Baptista",
-      "slug": "renata-baptista",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Patricia Maria Bortolon",
-      "slug": "patricia-maria-bortolon",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Pedro Carvalho Goularte",
-      "slug": "pedro-carvalho-goularte",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Felipe Becalli Trindade",
-      "slug": "felipe-becalli-trindade",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Maycon Pequeno Silva",
-      "slug": "maycon-pequeno-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Guilherme Borges Cabral",
-      "slug": "guilherme-borges-cabral",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Leila de Fátima Silva de Abreu",
-      "slug": "leila-de-fatima-silva-de-abreu",
       "acoes_comuns": 1
     }
   ]

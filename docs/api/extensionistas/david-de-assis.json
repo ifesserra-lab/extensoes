@@ -3,7 +3,6 @@
   "nome": "David de Assis",
   "resumo_ia": null,
   "anos": [
-    "2022",
     "2023"
   ],
   "funcoes": [
@@ -11,17 +10,6 @@
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
-    {
-      "acao_id": "4210",
-      "titulo": "Operador de Computador",
-      "tipo": "Curso",
-      "ano": "2022",
-      "n": 23,
-      "pub": 17,
-      "funcoes": [
-        "MONITOR(A)"
-      ]
-    },
     {
       "acao_id": "4820",
       "titulo": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
@@ -36,13 +24,6 @@
   ],
   "atividades": [
     {
-      "ano": "2022",
-      "atividade_id": "14476",
-      "acao_id": "4210",
-      "atividade": "Operador de Computador",
-      "pub": 17
-    },
-    {
       "ano": "2023",
       "atividade_id": "17244",
       "acao_id": "4820",
@@ -51,29 +32,15 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 59,
-  "impacto": 59,
+  "imp_eq": 42,
+  "impacto": 42,
   "temas": [
-    {
-      "tema": "Cultura e arte",
-      "n": 1
-    },
     {
       "tema": "Mulheres e inclusão",
       "n": 1
     }
   ],
   "colaboradores": [
-    {
-      "nome": "Victorio Albani de Carvalho",
-      "slug": "victorio-albani-de-carvalho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Éllen Oliveira Silva Neves",
-      "slug": "ellen-oliveira-silva-neves",
-      "acoes_comuns": 1
-    },
     {
       "nome": "Tatiane Policário Chagas",
       "slug": "tatiane-policario-chagas",

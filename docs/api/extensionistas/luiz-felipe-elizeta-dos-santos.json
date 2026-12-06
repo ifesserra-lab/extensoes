@@ -6,22 +6,10 @@
     "2025"
   ],
   "funcoes": [
-    "ALUNO(A) BOLSISTA",
-    "MONITOR(A)"
+    "ALUNO(A) BOLSISTA"
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
-    {
-      "acao_id": "5357",
-      "titulo": "MULHERES MIL - Artesão em Bordado a mão",
-      "tipo": "Curso",
-      "ano": "2025",
-      "n": 35,
-      "pub": 24,
-      "funcoes": [
-        "MONITOR(A)"
-      ]
-    },
     {
       "acao_id": "5539",
       "titulo": "Conexão Ciência: Transformação Digital das Atividades do Centro de Ciência Educação e Cultura - Praça da Ciência",
@@ -37,13 +25,6 @@
   "atividades": [
     {
       "ano": "2025",
-      "atividade_id": "19716",
-      "acao_id": "5357",
-      "atividade": "MULHERES MIL - Artesão em Bordado a mão",
-      "pub": 24
-    },
-    {
-      "ano": "2025",
       "atividade_id": "20290",
       "acao_id": "5539",
       "atividade": "Conexão Ciência: Transformação Digital das Atividades do Centro de Ciência Educação e Cultura - Praça da Ciência",
@@ -51,64 +32,15 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 24,
-  "impacto": 24,
+  "imp_eq": 0,
+  "impacto": 0,
   "temas": [
-    {
-      "tema": "Mulheres e inclusão",
-      "n": 1
-    },
     {
       "tema": "Saúde e bem-estar",
       "n": 1
     }
   ],
   "colaboradores": [
-    {
-      "nome": "Tatiane Policário Chagas",
-      "slug": "tatiane-policario-chagas",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Davi Campos Sutil",
-      "slug": "davi-campos-sutil",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Remerson Victor Silva da Assurreição",
-      "slug": "remerson-victor-silva-da-assurreicao",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Elisa Andrade de Jesus",
-      "slug": "elisa-andrade-de-jesus",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Elika Capucho Delazare",
-      "slug": "elika-capucho-delazare",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Alessandra Aguiar Vilarinho",
-      "slug": "alessandra-aguiar-vilarinho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Bruno Ramos Gonzaga",
-      "slug": "bruno-ramos-gonzaga",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Cynthia Kruger Quinino",
-      "slug": "cynthia-kruger-quinino",
-      "acoes_comuns": 1
-    },
     {
       "nome": "Vitor Faiçal Campana",
       "slug": "vitor-faical-campana",

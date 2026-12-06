@@ -1,12 +1,5 @@
 [
   {
-    "acao_id": "1106",
-    "titulo": "Coral Musicante",
-    "tipo": "Curso",
-    "coordenador": "Ricardo Ramos Costa",
-    "ano": "2017"
-  },
-  {
     "acao_id": "1116",
     "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
     "tipo": "Programa",
@@ -21,10 +14,17 @@
     "ano": "2017"
   },
   {
-    "acao_id": "1406",
-    "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+    "acao_id": "1261",
+    "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
     "tipo": "Curso",
-    "coordenador": "Felipe Frechiani de Oliveira",
+    "coordenador": "Emmanuel Marques Silva",
+    "ano": "2017"
+  },
+  {
+    "acao_id": "1426",
+    "titulo": "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+    "tipo": "Evento",
+    "coordenador": "Gilmar Luiz Vassoler",
     "ano": "2017"
   },
   {
@@ -39,20 +39,6 @@
     "titulo": "Tutoria em Estudos Avançados",
     "tipo": "Projeto",
     "coordenador": "Fabio de Oliveira Lima",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "1597",
-    "titulo": "Oficina de Crochê Tramando",
-    "tipo": "Curso",
-    "coordenador": "Alessandra Aguiar Vilarinho",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "1602",
-    "titulo": "Coral Musicante",
-    "tipo": "Projeto",
-    "coordenador": "Ricardo Ramos Costa",
     "ano": "2018"
   },
   {
@@ -77,6 +63,27 @@
     "ano": "2018"
   },
   {
+    "acao_id": "1816",
+    "titulo": "Maratona de Programação",
+    "tipo": "Evento",
+    "coordenador": "Flavio Severiano Lamas de Souza",
+    "ano": "2018"
+  },
+  {
+    "acao_id": "1818",
+    "titulo": "Academia Cisco nas Escolas Municipais da Serra - ES",
+    "tipo": "Projeto",
+    "coordenador": "Gilberto Neves Sudre Filho",
+    "ano": "2018"
+  },
+  {
+    "acao_id": "1831",
+    "titulo": "ALGolfSwing: Análise de Desempenho Esportivo para Golf",
+    "tipo": "Projeto",
+    "coordenador": "Daniel Ribeiro Trindade",
+    "ano": "2018"
+  },
+  {
     "acao_id": "1939",
     "titulo": "Nova plataforma NVIDIA para HPC e Inteligência Artificial (IA)",
     "tipo": "Projeto",
@@ -84,31 +91,10 @@
     "ano": "2018"
   },
   {
-    "acao_id": "2021",
-    "titulo": "Física ao Alcance de Todos",
-    "tipo": "Projeto",
-    "coordenador": "Rosilene de Sá Ribeiro",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "2082",
-    "titulo": "Mulheres na Ciência",
-    "tipo": "Curso",
-    "coordenador": "Giordana dos Santos Sperandio",
-    "ano": "2018"
-  },
-  {
     "acao_id": "2268",
     "titulo": "Jornalismo",
     "tipo": "Projeto",
     "coordenador": "Ana Paula Klauck",
-    "ano": "2019"
-  },
-  {
-    "acao_id": "2285",
-    "titulo": "ES Na Palma da Mão: Uma Plataforma baseado em serviços para Cidades Humanas, Inteligentes e Sustentáveis",
-    "tipo": "Projeto",
-    "coordenador": "Felipe Frechiani de Oliveira",
     "ano": "2019"
   },
   {
@@ -133,10 +119,17 @@
     "ano": "2019"
   },
   {
-    "acao_id": "2366",
-    "titulo": "Fitoterápicos em Horta: Compostos Químicos em Ação",
+    "acao_id": "2522",
+    "titulo": "I Seminário do Núcleo de Estudos Afro-Brasileiros e Indígenas do Ifes Campus Serra – Levantamento das referências culturais de São José do Queimado, Serra/ES",
+    "tipo": "Evento",
+    "coordenador": "Diego Ramiro Araoz Alves",
+    "ano": "2019"
+  },
+  {
+    "acao_id": "2600",
+    "titulo": "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
     "tipo": "Projeto",
-    "coordenador": "Nauvia Maria Cancelieri",
+    "coordenador": "Moisés Savedra Omena",
     "ano": "2019"
   },
   {
@@ -144,6 +137,13 @@
     "titulo": "Ritornelo",
     "tipo": "Projeto",
     "coordenador": "Geruza Ferreira Martins",
+    "ano": "2019"
+  },
+  {
+    "acao_id": "2786",
+    "titulo": "My Pay: Um ERP em nuvem para foodtrucks",
+    "tipo": "Projeto",
+    "coordenador": "Felipe Frechiani de Oliveira",
     "ano": "2019"
   },
   {
@@ -189,13 +189,6 @@
     "ano": "2020"
   },
   {
-    "acao_id": "341",
-    "titulo": "Curso de Introdução ao Arduino",
-    "tipo": "Curso",
-    "coordenador": "Flávio Lopes da Silva",
-    "ano": "2014"
-  },
-  {
     "acao_id": "3423",
     "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
     "tipo": "Programa",
@@ -203,10 +196,10 @@
     "ano": "2021"
   },
   {
-    "acao_id": "3431",
-    "titulo": "Lampex + empreendedor",
-    "tipo": "Projeto",
-    "coordenador": "Bruno Cardoso Coutinho",
+    "acao_id": "3526",
+    "titulo": "A mitologia grega vista a partir da arte e da literatura",
+    "tipo": "Curso",
+    "coordenador": "Maikon Chaider Silva Scaldaferro",
     "ano": "2021"
   },
   {
@@ -217,38 +210,10 @@
     "ano": "2021"
   },
   {
-    "acao_id": "3567",
-    "titulo": "Laboratório IFMaker Serra: um ambiente colaborativo de aprendizagem e desenvolvimento de soluções",
-    "tipo": "Projeto",
-    "coordenador": "Richard Junior Manuel Godinez Tello",
-    "ano": "2021"
-  },
-  {
-    "acao_id": "3643",
-    "titulo": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
-    "tipo": "Projeto",
-    "coordenador": "Adelson Pereira do Nascimento",
-    "ano": "2022"
-  },
-  {
     "acao_id": "3647",
     "titulo": "O povo preto realmente é livre?",
     "tipo": "Evento",
     "coordenador": "Lívia de Azevedo Silveira Rangel",
-    "ano": "2022"
-  },
-  {
-    "acao_id": "374",
-    "titulo": "Curso de Capacitação em Aulas Práticas em Instrumentação Industrial",
-    "tipo": "Curso",
-    "coordenador": "Emmanuel Marques Silva",
-    "ano": "2014"
-  },
-  {
-    "acao_id": "3757",
-    "titulo": "Oficina de Tutoria em Matemática",
-    "tipo": "Curso",
-    "coordenador": "Paulo Cezar Camargo Guedes",
     "ano": "2022"
   },
   {
@@ -294,6 +259,20 @@
     "ano": "2022"
   },
   {
+    "acao_id": "4033",
+    "titulo": "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
+    "tipo": "Projeto",
+    "coordenador": "Fidelis Zanetti de Castro",
+    "ano": "2022"
+  },
+  {
+    "acao_id": "4051",
+    "titulo": "SISTEMA PARA PREDIÇÃO DE TRANSTORNOS MENTAIS COMUNS NA ATENÇÃO PRIMÁRIA À SAÚDE III",
+    "tipo": "Projeto",
+    "coordenador": "Moisés Savedra Omena",
+    "ano": "2022"
+  },
+  {
     "acao_id": "4064",
     "titulo": "Laboratório de Escrita Criativa",
     "tipo": "Evento",
@@ -301,10 +280,24 @@
     "ano": "2022"
   },
   {
-    "acao_id": "4204",
-    "titulo": "Introdução aos Veículos Elétricos",
+    "acao_id": "4163",
+    "titulo": "Expedição Ifes",
+    "tipo": "Projeto",
+    "coordenador": "Alessandro Bermudes Gomes",
+    "ano": "2022"
+  },
+  {
+    "acao_id": "4210",
+    "titulo": "Operador de Computador",
     "tipo": "Curso",
-    "coordenador": "Vinícius Secchin de Melo",
+    "coordenador": "Victorio Albani de Carvalho",
+    "ano": "2022"
+  },
+  {
+    "acao_id": "4215",
+    "titulo": "SprintLab - Laboratório de Prototipação Acelerada",
+    "tipo": "Programa",
+    "coordenador": "Felipe Frechiani de Oliveira",
     "ano": "2022"
   },
   {
@@ -329,17 +322,17 @@
     "ano": "2015"
   },
   {
-    "acao_id": "4564",
-    "titulo": "MONITORIA",
-    "tipo": "Projeto",
-    "coordenador": "Wagner Kirmse Caldas",
+    "acao_id": "4617",
+    "titulo": "Projeto Expedição IFES",
+    "tipo": "Evento",
+    "coordenador": "Bene Regis Figueiredo",
     "ano": "2023"
   },
   {
-    "acao_id": "4589",
-    "titulo": "Materiais Rodantes Ferroviários",
-    "tipo": "Curso",
-    "coordenador": "Vinícius Secchin de Melo",
+    "acao_id": "4626",
+    "titulo": "Oficina de Libras na prática",
+    "tipo": "Evento",
+    "coordenador": "Emilene Coco dos Santos",
     "ano": "2023"
   },
   {
@@ -348,13 +341,6 @@
     "tipo": "Evento",
     "coordenador": "Fernanda de Souza Hott",
     "ano": "2015"
-  },
-  {
-    "acao_id": "4655",
-    "titulo": "LabMaker Serra: Espaço Maker Multiusuário de Apoio ao Ensino, Pesquisa e Extensão",
-    "tipo": "Programa",
-    "coordenador": "Gabriel Tozatto Zago",
-    "ano": "2023"
   },
   {
     "acao_id": "466",
@@ -378,11 +364,11 @@
     "ano": "2023"
   },
   {
-    "acao_id": "4847",
-    "titulo": "Projeto Avançar – Nivelamento em Matemática",
-    "tipo": "Curso",
-    "coordenador": "Augusto Cesar Machado Ramos",
-    "ano": "2023"
+    "acao_id": "4867",
+    "titulo": "Empresa Morpheus Jr",
+    "tipo": "Programa",
+    "coordenador": "Adelson Pereira do Nascimento",
+    "ano": "2024"
   },
   {
     "acao_id": "4962",
@@ -406,13 +392,6 @@
     "ano": "2024"
   },
   {
-    "acao_id": "5138",
-    "titulo": "Semana destinada à Educação Especial Inclusiva - Setembro Verde",
-    "tipo": "Evento",
-    "coordenador": "Emilene Coco dos Santos",
-    "ano": "2024"
-  },
-  {
     "acao_id": "5199",
     "titulo": "JOVEM APRENDIZ IFES CAMPUS SERRA",
     "tipo": "Programa",
@@ -427,11 +406,11 @@
     "ano": "2024"
   },
   {
-    "acao_id": "542",
-    "titulo": "Programação Visual Criativa com Scratch",
+    "acao_id": "5357",
+    "titulo": "MULHERES MIL - Artesão em Bordado a mão",
     "tipo": "Curso",
-    "coordenador": "Moisés Savedra Omena",
-    "ano": "2015"
+    "coordenador": "Tatiane Policário Chagas",
+    "ano": "2025"
   },
   {
     "acao_id": "5421",
@@ -455,6 +434,13 @@
     "ano": "2025"
   },
   {
+    "acao_id": "5641",
+    "titulo": "LabMaker 4.0: capacitando professores para a cultura maker e tecnologias da Indústria 4.0",
+    "tipo": "Projeto",
+    "coordenador": "Rosiane Ribeiro Rocha",
+    "ano": "2025"
+  },
+  {
     "acao_id": "5646",
     "titulo": "Cultura Impressa: Esculturas 3D de artesãos locais com filamento de material reciclado",
     "tipo": "Projeto",
@@ -462,11 +448,11 @@
     "ano": "2025"
   },
   {
-    "acao_id": "5677",
-    "titulo": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+    "acao_id": "5852",
+    "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
     "tipo": "Projeto",
-    "coordenador": "Richard Junior Manuel Godinez Tello",
-    "ano": "2025"
+    "coordenador": "Emmanuel Marques Silva",
+    "ano": "2026"
   },
   {
     "acao_id": "5907",
@@ -504,13 +490,6 @@
     "ano": "2026"
   },
   {
-    "acao_id": "6059",
-    "titulo": "Oficinas e Tutorias de Apoio às Disciplinas Curriculares na Perspectiva Inclusiva – NAPNE",
-    "tipo": "Projeto",
-    "coordenador": "Nauvia Maria Cancelieri",
-    "ano": "2026"
-  },
-  {
     "acao_id": "617",
     "titulo": "Sistema de Informação para Notificação, Captação, Distribuição de Órgão",
     "tipo": "Projeto",
@@ -532,13 +511,6 @@
     "ano": "2026"
   },
   {
-    "acao_id": "628",
-    "titulo": "Gametalk: vamos falar sobre games?",
-    "tipo": "Curso",
-    "coordenador": "Ana Paula Klauck",
-    "ano": "2016"
-  },
-  {
     "acao_id": "6284",
     "titulo": "Restaura Rio Doce Capixaba – Rede Ifes/Incaper de Restauração Ecológica e Produtiva da Região 4",
     "tipo": "Programa",
@@ -553,16 +525,16 @@
     "ano": "2026"
   },
   {
-    "acao_id": "709",
-    "titulo": "Let's Talk: Conversação em língua inglesa",
-    "tipo": "Projeto",
-    "coordenador": "Ana Paula Klauck",
+    "acao_id": "640",
+    "titulo": "Introdução à Programação Competitiva",
+    "tipo": "Curso",
+    "coordenador": "Jefferson Oliveira Andrade",
     "ano": "2016"
   },
   {
-    "acao_id": "718",
-    "titulo": "Programa Regular de Promoção da Cultura e da Arte no Ifes Campus Serra",
-    "tipo": "Programa",
+    "acao_id": "709",
+    "titulo": "Let's Talk: Conversação em língua inglesa",
+    "tipo": "Projeto",
     "coordenador": "Ana Paula Klauck",
     "ano": "2016"
   },
@@ -574,10 +546,17 @@
     "ano": "2016"
   },
   {
-    "acao_id": "986",
-    "titulo": "Energia Solar Fotovoltaica",
+    "acao_id": "912",
+    "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
     "tipo": "Curso",
-    "coordenador": "Giovani Zanetti Neto",
-    "ano": "2017"
+    "coordenador": "Emmanuel Marques Silva",
+    "ano": "2016"
+  },
+  {
+    "acao_id": "947",
+    "titulo": "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
+    "tipo": "Programa em Rede",
+    "coordenador": "Victorio Albani de Carvalho",
+    "ano": "2016"
   }
 ]

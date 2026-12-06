@@ -9,7 +9,7 @@
     "2017",
     "2018",
     "2019",
-    "2025",
+    "2021",
     "2026"
   ],
   "funcoes": [
@@ -17,11 +17,8 @@
     "COLABORADOR(A)",
     "COORDENADOR(A)",
     "COORDENADOR(A) ADJUNTO(A)",
-    "EXPOSITOR(A)",
     "INSTRUTOR(A)",
-    "ORIENTADOR(A)",
-    "PALESTRANTE",
-    "PROFESSOR(A)"
+    "PALESTRANTE"
   ],
   "acoes_coordenadas": [
     {
@@ -29,8 +26,8 @@
       "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
       "tipo": "Curso",
       "ano": "2017",
-      "n": 84,
-      "pub": 36
+      "n": 0,
+      "pub": 0
     },
     {
       "acao_id": "320",
@@ -45,8 +42,8 @@
       "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
       "tipo": "Projeto",
       "ano": "2026",
-      "n": 398,
-      "pub": 265
+      "n": 0,
+      "pub": 0
     },
     {
       "acao_id": "708",
@@ -69,21 +66,20 @@
       "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
       "tipo": "Curso",
       "ano": "2016",
-      "n": 21,
-      "pub": 3
+      "n": 0,
+      "pub": 0
     }
   ],
   "participacoes_equipe": [
     {
-      "acao_id": "1261",
-      "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
+      "acao_id": "1406",
+      "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
       "tipo": "Curso",
       "ano": "2017",
-      "n": 84,
-      "pub": 36,
+      "n": 12,
+      "pub": 8,
       "funcoes": [
-        "COORDENADOR(A)",
-        "INSTRUTOR(A)"
+        "COORDENADOR(A) ADJUNTO(A)"
       ]
     },
     {
@@ -98,6 +94,17 @@
       ]
     },
     {
+      "acao_id": "2082",
+      "titulo": "Mulheres na Ciência",
+      "tipo": "Curso",
+      "ano": "2018",
+      "n": 53,
+      "pub": 25,
+      "funcoes": [
+        "PALESTRANTE"
+      ]
+    },
+    {
       "acao_id": "2773",
       "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
       "tipo": "Curso",
@@ -109,14 +116,14 @@
       ]
     },
     {
-      "acao_id": "5357",
-      "titulo": "MULHERES MIL - Artesão em Bordado a mão",
-      "tipo": "Curso",
-      "ano": "2025",
-      "n": 35,
-      "pub": 24,
+      "acao_id": "3431",
+      "titulo": "Lampex + empreendedor",
+      "tipo": "Projeto",
+      "ano": "2021",
+      "n": 14,
+      "pub": 2,
       "funcoes": [
-        "PROFESSOR(A)"
+        "COORDENADOR(A) ADJUNTO(A)"
       ]
     },
     {
@@ -128,21 +135,6 @@
       "pub": 0,
       "funcoes": [
         "AVALIADOR(A)"
-      ]
-    },
-    {
-      "acao_id": "5852",
-      "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
-      "tipo": "Projeto",
-      "ano": "2026",
-      "n": 398,
-      "pub": 265,
-      "funcoes": [
-        "COORDENADOR(A)",
-        "EXPOSITOR(A)",
-        "INSTRUTOR(A)",
-        "ORIENTADOR(A)",
-        "PALESTRANTE"
       ]
     },
     {
@@ -190,41 +182,15 @@
       "funcoes": [
         "PALESTRANTE"
       ]
-    },
-    {
-      "acao_id": "912",
-      "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-      "tipo": "Curso",
-      "ano": "2016",
-      "n": 21,
-      "pub": 3,
-      "funcoes": [
-        "AVALIADOR(A)",
-        "COORDENADOR(A)"
-      ]
     }
   ],
   "atividades": [
     {
       "ano": "2017",
-      "atividade_id": "4818",
-      "acao_id": "1261",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-      "pub": 12
-    },
-    {
-      "ano": "2017",
-      "atividade_id": "4819",
-      "acao_id": "1261",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-      "pub": 9
-    },
-    {
-      "ano": "2017",
-      "atividade_id": "3353",
-      "acao_id": "1261",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-      "pub": 15
+      "atividade_id": "4172",
+      "acao_id": "1406",
+      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+      "pub": 8
     },
     {
       "ano": "2018",
@@ -234,6 +200,13 @@
       "pub": 0
     },
     {
+      "ano": "2018",
+      "atividade_id": "6874",
+      "acao_id": "2082",
+      "atividade": "Mulheres na Ciência",
+      "pub": 17
+    },
+    {
       "ano": "2019",
       "atividade_id": "9562",
       "acao_id": "2773",
@@ -241,11 +214,11 @@
       "pub": 6
     },
     {
-      "ano": "2025",
-      "atividade_id": "19716",
-      "acao_id": "5357",
-      "atividade": "MULHERES MIL - Artesão em Bordado a mão",
-      "pub": 24
+      "ano": "2021",
+      "atividade_id": "11978",
+      "acao_id": "3431",
+      "atividade": "Lampex + empreendedor",
+      "pub": 2
     },
     {
       "ano": "2015",
@@ -253,111 +226,6 @@
       "acao_id": "569",
       "atividade": "Desafio Ifes de Negócios Socais",
       "pub": 0
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22071",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 12
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22073",
-      "acao_id": "5852",
-      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
-      "pub": 40
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22075",
-      "acao_id": "5852",
-      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
-      "pub": 25
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22250",
-      "acao_id": "5852",
-      "atividade": "Palestra promovida pelo LIEFIS: \"Demandas emocionais e comportamentais no processo de endividamento\".",
-      "pub": 18
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "23051",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 16
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22070",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 13
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22251",
-      "acao_id": "5852",
-      "atividade": "Palestra promovida pelo LIEFIS: \"Compreendendo a Lei do Superendividamento\".",
-      "pub": 29
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22069",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 9
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "23050",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 15
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22552",
-      "acao_id": "5852",
-      "atividade": "ESX 2026 – Espírito Santo Innovation Experience, evento de inovação, tecnologia e empreendedorismo, realizado em Vitória, Espírito Santo, e promovido pelo Sebrae/ES e pela Mobilização Capixaba pela Inovação (MCI)",
-      "pub": 1
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "21690",
-      "acao_id": "5852",
-      "atividade": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
-      "pub": 0
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22067",
-      "acao_id": "5852",
-      "atividade": "Palestra promovida pelo LIEFIS: \"Finanças Pessoais: Eu, Meu Dinheiro e Minhas Decisões.",
-      "pub": 79
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22074",
-      "acao_id": "5852",
-      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
-      "pub": 31
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22072",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 10
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22066",
-      "acao_id": "5852",
-      "atividade": "Palestra promovida pelo LIEFIS: \"Finanças Pessoais: Eu, Meu Dinheiro e Minhas Decisões.",
-      "pub": 27
     },
     {
       "ano": "2026",
@@ -393,51 +261,23 @@
       "acao_id": "899",
       "atividade": "SEMANA DE CONTROLE E AUTOMAÇÃO",
       "pub": 69
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "2128",
-      "acao_id": "912",
-      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-      "pub": 0
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "3213",
-      "acao_id": "912",
-      "atividade": "Banca de Apresentação do Trabalho Final de Curso do aluno Renahn Pazini Marim",
-      "pub": 0
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "3212",
-      "acao_id": "912",
-      "atividade": "Banca de Apresentação do Trabalho Final de Curso do aluno Carlos de Melo Batista",
-      "pub": 0
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "2127",
-      "acao_id": "912",
-      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-      "pub": 3
     }
   ],
-  "imp_coord": 344,
-  "imp_eq": 99,
-  "impacto": 443,
+  "imp_coord": 40,
+  "imp_eq": 102,
+  "impacto": 142,
   "temas": [
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 10
-    },
-    {
-      "tema": "Mulheres e inclusão",
-      "n": 3
+      "n": 7
     },
     {
       "tema": "Robótica e cultura maker",
-      "n": 2
+      "n": 3
+    },
+    {
+      "tema": "Mulheres e inclusão",
+      "n": 1
     },
     {
       "tema": "Escola e formação de professores",
@@ -450,118 +290,23 @@
   ],
   "colaboradores": [
     {
-      "nome": "Edilson Luiz do Nascimento",
-      "slug": "edilson-luiz-do-nascimento",
-      "acoes_comuns": 4
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "slug": "richard-junior-manuel-godinez-tello",
+      "acoes_comuns": 5
     },
     {
       "nome": "Felipe Frechiani de Oliveira",
       "slug": "felipe-frechiani-de-oliveira",
-      "acoes_comuns": 4
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
-      "acoes_comuns": 4
-    },
-    {
-      "nome": "Gilmar Luiz Vassoler",
-      "slug": "gilmar-luiz-vassoler",
       "acoes_comuns": 3
-    },
-    {
-      "nome": "Luis Henrique Rosado Torres",
-      "slug": "luis-henrique-rosado-torres",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Flávio Barcelos Braz da Silva",
-      "slug": "flavio-barcelos-braz-da-silva",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Karin Satie Komati",
-      "slug": "karin-satie-komati",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Ronaldo Aparecida Marques",
-      "slug": "ronaldo-aparecida-marques",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Christian Mariani Lucas dos Santos",
-      "slug": "christian-mariani-lucas-dos-santos",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Jefferson Ribeiro de Lima",
-      "slug": "jefferson-ribeiro-de-lima",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Leonardo Azevedo Scardua",
-      "slug": "leonardo-azevedo-scardua",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Marcos Simão Guimarães",
-      "slug": "marcos-simao-guimaraes",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Emerson Atílio Birchler",
-      "slug": "emerson-atilio-birchler",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Sandro de Freitas Nascimento",
-      "slug": "sandro-de-freitas-nascimento",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Humberto Henrique Ramos Brotto",
-      "slug": "humberto-henrique-ramos-brotto",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Elizangela Campos da Rosa Broetto",
-      "slug": "elizangela-campos-da-rosa-broetto",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Giovani Zanetti Neto",
-      "slug": "giovani-zanetti-neto",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Alessandro Bermudes Gomes",
-      "slug": "alessandro-bermudes-gomes",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Moisés Savedra Omena",
-      "slug": "moises-savedra-omena",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Dirceu Soares Júnior",
-      "slug": "dirceu-soares-junior",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Francisco José Casarim Rapchan",
-      "slug": "francisco-jose-casarim-rapchan",
-      "acoes_comuns": 2
     },
     {
       "nome": "José Geraldo das Neves Orlandi",
       "slug": "jose-geraldo-das-neves-orlandi",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Gilmar Luiz Vassoler",
+      "slug": "gilmar-luiz-vassoler",
       "acoes_comuns": 2
     },
     {
@@ -575,8 +320,28 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Ana Paula Klauck",
+      "slug": "ana-paula-klauck",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Tatiane Policário Chagas",
       "slug": "tatiane-policario-chagas",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Ernani Leite Ribeiro Filho",
+      "slug": "ernani-leite-ribeiro-filho",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Alan Afif Helal",
+      "slug": "alan-afif-helal",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Rodrigo Fernandes Calhau",
+      "slug": "rodrigo-fernandes-calhau",
       "acoes_comuns": 2
     },
     {
@@ -595,33 +360,93 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Wagner Teixeira da Costa",
-      "slug": "wagner-teixeira-da-costa",
+      "nome": "Edilson Luiz do Nascimento",
+      "slug": "edilson-luiz-do-nascimento",
       "acoes_comuns": 2
     },
     {
-      "nome": "Camila Braga Guimarães",
-      "slug": "camila-braga-guimaraes",
+      "nome": "Christian Mariani Lucas dos Santos",
+      "slug": "christian-mariani-lucas-dos-santos",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Lucas Velten Henker",
+      "slug": "lucas-velten-henker",
       "acoes_comuns": 1
     },
     {
-      "nome": "Rodolpho da Cruz Rangel",
-      "slug": "rodolpho-da-cruz-rangel",
+      "nome": "Estácio Righette Pereira",
+      "slug": "estacio-righette-pereira",
       "acoes_comuns": 1
     },
     {
-      "nome": "Erley Crevelin Valentim",
-      "slug": "erley-crevelin-valentim",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Valéria Gabriel Estanislau",
-      "slug": "valeria-gabriel-estanislau",
+      "nome": "Francisco José Casarim Rapchan",
+      "slug": "francisco-jose-casarim-rapchan",
       "acoes_comuns": 1
     },
     {
       "nome": "Suely Ferreira Augusto",
       "slug": "suely-ferreira-augusto",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Giordana dos Santos Sperandio",
+      "slug": "giordana-dos-santos-sperandio",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Éllen Oliveira Silva Neves",
+      "slug": "ellen-oliveira-silva-neves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ana Rúbia Ramos Vicente",
+      "slug": "ana-rubia-ramos-vicente",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Alessandra Aguiar Vilarinho",
+      "slug": "alessandra-aguiar-vilarinho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Nauvia Maria Cancelieri",
+      "slug": "nauvia-maria-cancelieri",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Fidelis Zanetti de Castro",
+      "slug": "fidelis-zanetti-de-castro",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Josué Rego da Silva",
+      "slug": "josue-rego-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Wagner Scopel Falcão",
+      "slug": "wagner-scopel-falcao",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Maria Gabriela Siqueira Tavares",
+      "slug": "maria-gabriela-siqueira-tavares",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Sarah Silva Ferreira",
+      "slug": "sarah-silva-ferreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Graziela Barboza Guaitolini",
+      "slug": "graziela-barboza-guaitolini",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Adriana Padua Lovatte",
+      "slug": "adriana-padua-lovatte",
       "acoes_comuns": 1
     },
     {
@@ -640,38 +465,48 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Davi Campos Sutil",
-      "slug": "davi-campos-sutil",
+      "nome": "Bruno Cardoso Coutinho",
+      "slug": "bruno-cardoso-coutinho",
       "acoes_comuns": 1
     },
     {
-      "nome": "Luiz Felipe Elizeta dos Santos",
-      "slug": "luiz-felipe-elizeta-dos-santos",
+      "nome": "Matheus Teixeira de Aguiar",
+      "slug": "matheus-teixeira-de-aguiar",
       "acoes_comuns": 1
     },
     {
-      "nome": "Remerson Victor Silva da Assurreição",
-      "slug": "remerson-victor-silva-da-assurreicao",
+      "nome": "Adelson Pereira do Nascimento",
+      "slug": "adelson-pereira-do-nascimento",
       "acoes_comuns": 1
     },
     {
-      "nome": "Elisa Andrade de Jesus",
-      "slug": "elisa-andrade-de-jesus",
+      "nome": "Guilherme Firme Fiorot",
+      "slug": "guilherme-firme-fiorot",
       "acoes_comuns": 1
     },
     {
-      "nome": "Elika Capucho Delazare",
-      "slug": "elika-capucho-delazare",
+      "nome": "Juliana Ricato Musso Silva",
+      "slug": "juliana-ricato-musso-silva",
       "acoes_comuns": 1
     },
     {
-      "nome": "Alessandra Aguiar Vilarinho",
-      "slug": "alessandra-aguiar-vilarinho",
+      "nome": "Breno Ricardo Ferreira Antunes",
+      "slug": "breno-ricardo-ferreira-antunes",
       "acoes_comuns": 1
     },
     {
-      "nome": "Cynthia Kruger Quinino",
-      "slug": "cynthia-kruger-quinino",
+      "nome": "Pedro Aguiar Alves",
+      "slug": "pedro-aguiar-alves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Elen Lara",
+      "slug": "elen-lara",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Flavio Severiano Lamas de Souza",
+      "slug": "flavio-severiano-lamas-de-souza",
       "acoes_comuns": 1
     },
     {
@@ -800,8 +635,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Ana Paula Klauck",
-      "slug": "ana-paula-klauck",
+      "nome": "Sandro de Freitas Nascimento",
+      "slug": "sandro-de-freitas-nascimento",
       "acoes_comuns": 1
     },
     {
@@ -820,8 +655,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Ernani Leite Ribeiro Filho",
-      "slug": "ernani-leite-ribeiro-filho",
+      "nome": "Moisés Savedra Omena",
+      "slug": "moises-savedra-omena",
       "acoes_comuns": 1
     },
     {
@@ -835,123 +670,38 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Elinario Santos Costa",
-      "slug": "elinario-santos-costa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcos Paulo Kohler Caldas",
-      "slug": "marcos-paulo-kohler-caldas",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Eglalciane de Lyrio Tongo",
-      "slug": "eglalciane-de-lyrio-tongo",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Juliano Antônio da Silveira",
-      "slug": "juliano-antonio-da-silveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Irlane Schmidt da Silva Alves",
-      "slug": "irlane-schmidt-da-silva-alves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Irene Schmidt da Silva Alves",
-      "slug": "irene-schmidt-da-silva-alves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Mafe Mattos",
-      "slug": "mafe-mattos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Luma Tavares Lopes de Souza",
-      "slug": "luma-tavares-lopes-de-souza",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Thalison Vinícius Euzebio Ribeiro",
-      "slug": "thalison-vinicius-euzebio-ribeiro",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Alex Rossoni Junior",
-      "slug": "alex-rossoni-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Thiago Almeida Deps Caldeira",
-      "slug": "thiago-almeida-deps-caldeira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Luiz Guilherme de Souza Zottich",
-      "slug": "luiz-guilherme-de-souza-zottich",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "João Pedro Pagotto da Costa",
-      "slug": "joao-pedro-pagotto-da-costa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gustavo Laube Schwartz",
-      "slug": "gustavo-laube-schwartz",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Nicole Ribeiro Schayder da Silva",
-      "slug": "nicole-ribeiro-schayder-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lorenzzo Gabriel Ramos Doelinger Oliveira",
-      "slug": "lorenzzo-gabriel-ramos-doelinger-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Renata Baptista",
-      "slug": "renata-baptista",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Patricia Maria Bortolon",
-      "slug": "patricia-maria-bortolon",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Pedro Carvalho Goularte",
-      "slug": "pedro-carvalho-goularte",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Felipe Becalli Trindade",
-      "slug": "felipe-becalli-trindade",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Maycon Pequeno Silva",
-      "slug": "maycon-pequeno-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Guilherme Borges Cabral",
-      "slug": "guilherme-borges-cabral",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Leila de Fátima Silva de Abreu",
-      "slug": "leila-de-fatima-silva-de-abreu",
+      "nome": "Jefferson Ribeiro de Lima",
+      "slug": "jefferson-ribeiro-de-lima",
       "acoes_comuns": 1
     },
     {
       "nome": "Carlos Lins Borges Azevedo",
       "slug": "carlos-lins-borges-azevedo",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Elizangela Campos da Rosa Broetto",
+      "slug": "elizangela-campos-da-rosa-broetto",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Karin Satie Komati",
+      "slug": "karin-satie-komati",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Luis Henrique Rosado Torres",
+      "slug": "luis-henrique-rosado-torres",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ronaldo Aparecida Marques",
+      "slug": "ronaldo-aparecida-marques",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Giovani Zanetti Neto",
+      "slug": "giovani-zanetti-neto",
       "acoes_comuns": 1
     },
     {
@@ -970,6 +720,26 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Leonardo Azevedo Scardua",
+      "slug": "leonardo-azevedo-scardua",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Wagner Teixeira da Costa",
+      "slug": "wagner-teixeira-da-costa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Flávio Barcelos Braz da Silva",
+      "slug": "flavio-barcelos-braz-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Humberto Henrique Ramos Brotto",
+      "slug": "humberto-henrique-ramos-brotto",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Filipe Arthur Firmino Monhol",
       "slug": "filipe-arthur-firmino-monhol",
       "acoes_comuns": 1
@@ -977,6 +747,11 @@
     {
       "nome": "Maxwell Eduardo Monteiro",
       "slug": "maxwell-eduardo-monteiro",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Dirceu Soares Júnior",
+      "slug": "dirceu-soares-junior",
       "acoes_comuns": 1
     },
     {
@@ -1002,11 +777,6 @@
     {
       "nome": "João Pedro Quirino Filho",
       "slug": "joao-pedro-quirino-filho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Alan Afif Helal",
-      "slug": "alan-afif-helal",
       "acoes_comuns": 1
     },
     {
