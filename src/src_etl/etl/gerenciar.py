@@ -16,9 +16,10 @@ from __future__ import annotations
 
 import asyncio
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import parse_qs, quote, urlsplit
 
 from playwright.async_api import Page, async_playwright
+from playwright.async_api import TimeoutError as PlaywrightTimeout
 
 from ..credentials import CredentialsError, resolve_credentials
 from .models import AcaoParticipacoes, AtividadeParticipacoes
@@ -28,6 +29,19 @@ GER_ACAO = "https://src.ifes.edu.br/src/pages/gerenciar/gerenciar-acao.xhtml"
 PUBLICO = "https://src.ifes.edu.br/src/pages/gerenciar/gerenciar-publico-alvo.xhtml?atividade="
 EQUIPE = "https://src.ifes.edu.br/src/pages/gerenciar/gerenciar-equipe-execucao.xhtml?atividade="
 _TBL = "frmMain:dtblParticipacoes"
+ESPERA_PAGINA_MS = 30_000
+
+
+class FalhaDeColeta(RuntimeError):
+    """O SRC não devolveu os dados (diferente de devolver uma lista vazia)."""
+
+
+class ColetaIncompleta(RuntimeError):
+    """Processos que falharam mesmo após as novas tentativas."""
+
+    def __init__(self, faltantes: list[str]) -> None:
+        self.faltantes = faltantes
+        super().__init__(f"{len(faltantes)} processo(s) sem coleta: {', '.join(faltantes)}")
 
 
 # ------------------------------------------------------------------ credenciais
@@ -73,39 +87,21 @@ async def _login(page: Page, user: str, senha: str) -> None:
     raise RuntimeError("falha no login (verifique USER/PASSWORD)")
 
 
-async def _ir_busca(page: Page) -> bool:
-    """Vai ao form de busca de ação (espera o campo aparecer; retry tolerante)."""
-    for _ in range(5):
-        await page.goto(GER_ACAO, wait_until="networkidle")
-        try:
-            await page.wait_for_selector("input.ui-inputmask", timeout=6000)
-            return True
-        except Exception:
-            await page.wait_for_timeout(1000)  # estado transitório de sessão
-    return False
+async def _abrir_processo(page: Page, processo: str) -> None:
+    """Abre a busca já filtrada pelo processo (a tabela vem pronta do servidor).
 
-
-async def _pesquisar(page: Page, processo: str) -> None:
-    """Preenche o campo mascarado (dígitos) e clica Pesquisar, com verificação."""
-    digitos = "".join(c for c in processo if c.isdigit())
-    campo = page.locator("input.ui-inputmask")
-    for _ in range(4):
-        await campo.click()
-        await page.wait_for_timeout(250)
-        await campo.press("Control+A")
-        await campo.press("Delete")
-        await page.wait_for_timeout(150)
-        await campo.type(digitos, delay=80)
-        if "".join(c for c in await campo.input_value() if c.isdigit()) == digitos:
-            break
-    await page.click("button[title='Pesquisar']")
-    # espera a tabela de atividades assentar: surge o 1º botão Público-Alvo
-    # (ações sem atividades não têm botão -> fallback curto e limitado)
-    try:
-        await page.wait_for_selector(
-            "[id$='dtblAtividades'] tbody tr button[title='Público-Alvo']", timeout=9000)
-    except Exception:
-        await page.wait_for_timeout(800)
+    Não usa o formulário: antes de a busca responder, a tabela dele já mostra
+    "Nenhum registro encontrado", o que fazia uma resposta lenta ser lida como
+    "ação sem atividades".
+    """
+    resp = await page.goto(f"{GER_ACAO}?num_processo={quote(processo, safe='')}",
+                           wait_until="networkidle")
+    if resp is None or not resp.ok:
+        raise FalhaDeColeta(f"o SRC respondeu {resp.status if resp else 'nada'} à busca")
+    if parse_qs(urlsplit(page.url).query).get("num_processo") != [processo]:
+        raise FalhaDeColeta(f"a busca caiu em {urlsplit(page.url).path.split(';')[0]} (sessão?)")
+    if await page.locator("[id$='dtblAtividades']").count() == 0:
+        raise FalhaDeColeta("a página da busca veio sem a tabela de atividades")
 
 
 async def _coletar_metas(page: Page) -> list[dict[str, str]]:
@@ -144,10 +140,10 @@ async def _coletar_metas(page: Page) -> list[dict[str, str]]:
                     const e = document.querySelector("[id$='dtblAtividades'] .ui-paginator-current");
                     return e && e.textContent.trim() !== prev;
                 }""",
-                arg=(atual or "").strip(), timeout=8000,
+                arg=(atual or "").strip(), timeout=ESPERA_PAGINA_MS,
             )
-        except Exception:
-            await page.wait_for_timeout(800)
+        except PlaywrightTimeout as e:
+            raise FalhaDeColeta("a lista de atividades não avançou de página") from e
     return metas
 
 
@@ -186,18 +182,16 @@ async def _scrape_participacoes(page: Page) -> list[dict[str, str]]:
                     return e && e.textContent.trim() !== prev;
                 }""",
                 arg=[f"[id='{_TBL}']", (atual or "").strip()],
-                timeout=8000,
+                timeout=ESPERA_PAGINA_MS,
             )
-        except Exception:
-            await page.wait_for_timeout(700)  # fallback
+        except PlaywrightTimeout as e:
+            raise FalhaDeColeta("a lista de participações não avançou de página") from e
     return linhas
 
 
 async def _coletar_processo(page: Page, processo: str, log) -> AcaoParticipacoes:
     """Coleta público-alvo + equipe de todas as atividades de um processo."""
-    if not await _ir_busca(page):
-        raise RuntimeError("não chegou ao form de busca (sessão)")
-    await _pesquisar(page, processo)
+    await _abrir_processo(page, processo)
     metas = await _coletar_metas(page)  # todas as páginas do dtblAtividades
     log(f"[{processo}] {len(metas)} atividades")
 
@@ -227,7 +221,7 @@ async def _coletar_processo(page: Page, processo: str, log) -> AcaoParticipacoes
 
 
 async def _processar_lista(page: Page, processos: list[str],
-                           log, on_processo, retry: int = 2) -> dict[str, AcaoParticipacoes]:
+                           log, on_processo, retry: int = 3) -> dict[str, AcaoParticipacoes]:
     """Processa uma fatia de processos numa aba (com retry por processo)."""
     res: dict[str, AcaoParticipacoes] = {}
     for proc in processos:
@@ -242,8 +236,30 @@ async def _processar_lista(page: Page, processos: list[str],
                 if tent + 1 >= retry:
                     log(f"[{proc}] ERRO (após {retry} tentativas): {str(e)[:70]}")
                 else:
-                    await page.wait_for_timeout(1500)
+                    await page.wait_for_timeout(1500 * (tent + 1))
     return res
+
+
+async def _processar_todos(paginas: list[Page], processos: list[str],
+                           log, on_processo) -> dict[str, AcaoParticipacoes]:
+    """Divide os processos entre as abas; o que falhar ganha outra rodada, numa aba só.
+
+    Levanta ColetaIncompleta se ainda assim faltar algum: quem chama não pode
+    confundir "não consegui ler" com "não tem participações".
+    """
+    k = len(paginas)
+    partes = await asyncio.gather(*[
+        _processar_lista(pagina, processos[i::k], log, on_processo)  # round-robin
+        for i, pagina in enumerate(paginas)
+    ])
+    resultado = {proc: ap for parte in partes for proc, ap in parte.items()}
+
+    if faltantes := [p for p in processos if p not in resultado]:
+        log(f"nova rodada para {len(faltantes)} processo(s) que falharam")
+        resultado.update(await _processar_lista(paginas[0], faltantes, log, on_processo))
+    if faltantes := [p for p in processos if p not in resultado]:
+        raise ColetaIncompleta(faltantes)
+    return resultado
 
 
 async def coletar_participacoes(
@@ -264,12 +280,13 @@ async def coletar_participacoes(
 
     on_processo(AcaoParticipacoes): callback ao concluir cada processo (save
     incremental — seguro entre abas, pois o event loop é cooperativo).
+
+    Levanta ColetaIncompleta se algum processo falhar em todas as tentativas.
     """
     log = on_progress or (lambda _m: None)
     if not user or not senha:
         user, senha = carregar_credenciais()
 
-    resultado: dict[str, AcaoParticipacoes] = {}
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=headless)
         ctx = await browser.new_context(viewport={"width": 1440, "height": 900})
@@ -280,18 +297,8 @@ async def coletar_participacoes(
         log(f"login OK ({len(processos)} processos, {max(1, workers)} aba(s))")
 
         k = max(1, min(workers, len(processos) or 1))
-        if k <= 1:
-            resultado = await _processar_lista(login_page, processos, log, on_processo)
-        else:
-            # round-robin -> fatias balanceadas
-            fatias = [processos[i::k] for i in range(k)]
-            paginas = [login_page] + [await ctx.new_page() for _ in range(k - 1)]
-            partes = await asyncio.gather(*[
-                _processar_lista(paginas[i], fatias[i], log, on_processo)
-                for i in range(k)
-            ])
-            for parte in partes:
-                resultado.update(parte)
+        paginas = [login_page] + [await ctx.new_page() for _ in range(k - 1)]
+        resultado = await _processar_todos(paginas, processos, log, on_processo)
 
         try:  # logout best-effort
             await login_page.hover("text=Paulo")

@@ -73,9 +73,18 @@ def test_csv_do_horizon_baixado_antes_do_export_e_nao_bloqueante(texto: str):
 
 def test_infisical_so_no_passo_de_login(texto: str):
     p = _passo(texto, "Raspar participações (login)")
-    for nome in ("HOST", "CLIENT_ID", "CLIENT_SECRET", "PROJECT_ID", "ENV", "SECRET_PATH"):
+    for nome in ("HOST", "CLIENT_ID", "CLIENT_SECRET", "PROJECT_ID", "ENV"):
         linha = f"INFISICAL_{nome}: ${{{{ secrets.INFISICAL_{nome} }}}}"
         assert linha in p and texto.count(linha) == 1
+    # "/" como secret faria o GitHub trocar toda barra do log por ***
+    assert "INFISICAL_SECRET_PATH: ${{ vars.INFISICAL_SECRET_PATH }}" in p
+    assert "secrets.INFISICAL_SECRET_PATH" not in texto
+
+
+def test_falha_na_coleta_de_participacoes_para_o_workflow(texto: str):
+    """Nada depois do login roda (nem o commit) se a coleta sair com código != 0."""
+    assert "continue-on-error" not in texto
+    assert "||" not in _passo(texto, "Raspar participações (login)")
 
 
 def test_concorrencia_mantida(texto: str):
