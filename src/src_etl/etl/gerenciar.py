@@ -19,21 +19,17 @@ from pathlib import Path
 from urllib.parse import parse_qs, quote, urlsplit
 
 from playwright.async_api import Page, async_playwright
-from playwright.async_api import TimeoutError as PlaywrightTimeout
 
 from ..credentials import CredentialsError, resolve_credentials
+from .erros import FalhaDeColeta
 from .models import AcaoParticipacoes, AtividadeParticipacoes
+from .paginacao import proxima_pagina
 
 LOGIN_URL = "https://src.ifes.edu.br/src"
 GER_ACAO = "https://src.ifes.edu.br/src/pages/gerenciar/gerenciar-acao.xhtml"
 PUBLICO = "https://src.ifes.edu.br/src/pages/gerenciar/gerenciar-publico-alvo.xhtml?atividade="
 EQUIPE = "https://src.ifes.edu.br/src/pages/gerenciar/gerenciar-equipe-execucao.xhtml?atividade="
 _TBL = "frmMain:dtblParticipacoes"
-ESPERA_PAGINA_MS = 30_000
-
-
-class FalhaDeColeta(RuntimeError):
-    """O SRC não devolveu os dados (diferente de devolver uma lista vazia)."""
 
 
 class ColetaIncompleta(RuntimeError):
@@ -126,24 +122,8 @@ async def _coletar_metas(page: Page) -> list[dict[str, str]]:
                 seen.add(r["atividade_id"])
                 metas.append(r)
 
-        nxt = page.locator("[id$='dtblAtividades'] .ui-paginator-next").first
-        if await nxt.count() == 0:
+        if not await proxima_pagina(page, "[id$='dtblAtividades']"):
             break
-        cls = await nxt.get_attribute("class") or ""
-        if "ui-state-disabled" in cls:
-            break
-        atual = await page.locator("[id$='dtblAtividades'] .ui-paginator-current").first.text_content()
-        await nxt.click()
-        try:
-            await page.wait_for_function(
-                """(prev) => {
-                    const e = document.querySelector("[id$='dtblAtividades'] .ui-paginator-current");
-                    return e && e.textContent.trim() !== prev;
-                }""",
-                arg=(atual or "").strip(), timeout=ESPERA_PAGINA_MS,
-            )
-        except PlaywrightTimeout as e:
-            raise FalhaDeColeta("a lista de atividades não avançou de página") from e
     return metas
 
 
@@ -166,26 +146,8 @@ async def _scrape_participacoes(page: Page) -> list[dict[str, str]]:
                 continue
             linhas.append({headers[i]: (r[i] if i < len(r) else "") for i in manter})
 
-        nxt = page.locator(f"[id='{_TBL}'] .ui-paginator-next").first
-        if await nxt.count() == 0:
+        if not await proxima_pagina(page, f"[id='{_TBL}']"):
             break
-        cls = await nxt.get_attribute("class") or ""
-        if "ui-state-disabled" in cls:
-            break
-        # clica próxima e espera o indicador de página mudar (em vez de sleep fixo)
-        atual = await page.locator(f"[id='{_TBL}'] .ui-paginator-current").first.text_content()
-        await nxt.click()
-        try:
-            await page.wait_for_function(
-                """([sel, prev]) => {
-                    const e = document.querySelector(sel + ' .ui-paginator-current');
-                    return e && e.textContent.trim() !== prev;
-                }""",
-                arg=[f"[id='{_TBL}']", (atual or "").strip()],
-                timeout=ESPERA_PAGINA_MS,
-            )
-        except PlaywrightTimeout as e:
-            raise FalhaDeColeta("a lista de participações não avançou de página") from e
     return linhas
 
 
