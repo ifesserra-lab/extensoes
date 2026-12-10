@@ -28,7 +28,9 @@ beforeAll(async () => {
   container = await AstroContainer.create();
 });
 
-const render = (C: any, props: Record<string, unknown>) => container.renderToString(C, { props });
+// O modo dev do Astro anota o caminho do arquivo-fonte, que muda de máquina para máquina.
+const render = async (C: any, props: Record<string, unknown>) =>
+  (await container.renderToString(C, { props })).replace(/ data-astro-source-(file|loc)="[^"]*"/g, '');
 
 describe('componentes de chart — snapshot SVG/HTML', () => {
   test('Tile', async () => {

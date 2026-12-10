@@ -161,8 +161,8 @@ def payload_treemap_tema(cons: dict) -> dict:
         drillmap[t].sort(key=lambda r: -r["v"])
     return {
         "dim": "tipo", "medida": "atendimentos", "crumb_all": "Todos os temas",
-        "colors": {tp: _cor_tipo(tp) for tp in tipos},
-        "labels": {tp: tp for tp in tipos},
+        "colors": {tp: _cor_tipo(tp) for tp in sorted(tipos)},
+        "labels": {tp: tp for tp in sorted(tipos)},
         "groups": groups, "drill": dict(drillmap), "zero": dict(zero),
     }
 

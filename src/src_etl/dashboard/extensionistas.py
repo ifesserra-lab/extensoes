@@ -90,7 +90,7 @@ def coletar_extensionistas(consolidado: dict) -> list[dict]:
             p["participa"].append({**ref, "funcoes": sorted(funcoes)})
             p["funcoes"] |= funcoes
             p["anos"].add(ref["ano"])
-            for aid in ativ_nesta_acao[nome]:
+            for aid in sorted(ativ_nesta_acao[nome]):  # set: sem ordenar, o JSON muda a cada execução
                 p["atividades"].append({"ano": ref["ano"], "atividade_id": aid,
                                         "acao_id": ref["acao_id"],
                                         "atividade": ativ_nome.get(aid, ""),

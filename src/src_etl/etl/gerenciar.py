@@ -18,6 +18,7 @@ import asyncio
 from pathlib import Path
 from urllib.parse import parse_qs, quote, urlsplit
 
+from playwright.async_api import Error as PlaywrightError
 from playwright.async_api import Page, async_playwright
 
 from ..credentials import CredentialsError, resolve_credentials
@@ -70,17 +71,20 @@ async def _logado(page: Page) -> bool:
 
 async def _login(page: Page, user: str, senha: str) -> None:
     for _ in range(3):
-        await page.goto(LOGIN_URL, wait_until="networkidle")
-        if await _logado(page):  # sessão ainda válida
-            return
-        await page.fill("input[placeholder='Usuário']", user)
-        await page.fill("input[placeholder='Senha']", senha)
-        await page.click("button:has-text('Entrar')")
-        await page.wait_for_load_state("networkidle")
-        await page.wait_for_timeout(1500)
-        if await _logado(page):
-            return
-    raise RuntimeError("falha no login (verifique USER/PASSWORD)")
+        try:
+            await page.goto(LOGIN_URL, wait_until="networkidle")
+            if await _logado(page):  # sessão ainda válida
+                return
+            await page.fill("input[placeholder='Usuário']", user)
+            await page.fill("input[placeholder='Senha']", senha)
+            await page.click("button:has-text('Entrar')")
+            await page.wait_for_load_state("networkidle")
+            await page.wait_for_timeout(1500)
+            if await _logado(page):
+                return
+        except PlaywrightError:  # SRC lento; não loga o erro, que pode citar o texto digitado
+            continue
+    raise RuntimeError("falha no login (SRC fora do ar ou USER/PASSWORD errados)")
 
 
 async def _abrir_processo(page: Page, processo: str) -> None:

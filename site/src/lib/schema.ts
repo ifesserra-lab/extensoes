@@ -123,7 +123,7 @@ export const Forproex = z
     form_alc: z.number(), n_form: z.number(), npub: z.number(), atend: z.number(),
     preuni: z.number(), n_idade: z.number(),
     prog_list: z.array(ProgItem),
-    prod: z.object({ coord: z.number(), com_ext: z.number(), fwci: z.number() }).passthrough(),
+    prod: z.object({ coord: z.number(), com_ext: z.number(), fwci: z.number() }).passthrough().nullable(),
   })
   .passthrough();
 export type Forproex = z.infer<typeof Forproex>;
