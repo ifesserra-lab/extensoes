@@ -7,8 +7,11 @@ name: Atualização semanal (ETL → dados)
 # Secrets necessários (Settings → Secrets and variables → Actions):
 #   INFISICAL_CLIENT_ID, INFISICAL_CLIENT_SECRET, INFISICAL_PROJECT_ID
 #                — de onde o login e a senha do SRC são lidos em runtime
-#   INFISICAL_HOST, INFISICAL_ENV, INFISICAL_SECRET_PATH — opcionais (há padrões)
+#   INFISICAL_HOST, INFISICAL_ENV — opcionais (há padrões)
 #   SRC_USER, SRC_PASS — opcionais; se os dois existirem, o Infisical não é consultado
+#
+# Variável opcional (aba Variables): INFISICAL_SECRET_PATH, padrão "/". Não é secret
+# porque o GitHub troca por *** todo valor secreto no log, e o valor aqui é "/".
 #
 # O CI NÃO faz inferência de categorias (nem API externa, nem modelo no runner):
 # ele só REAPLICA as categorias já persistidas em estado/categorias_inferidas.json
@@ -69,7 +72,7 @@ jobs:
           INFISICAL_CLIENT_SECRET: ${{ secrets.INFISICAL_CLIENT_SECRET }}
           INFISICAL_PROJECT_ID: ${{ secrets.INFISICAL_PROJECT_ID }}
           INFISICAL_ENV: ${{ secrets.INFISICAL_ENV }}
-          INFISICAL_SECRET_PATH: ${{ secrets.INFISICAL_SECRET_PATH }}
+          INFISICAL_SECRET_PATH: ${{ vars.INFISICAL_SECRET_PATH }}
         run: src-etl-part --from-index data/serra/_index.json --out data/participacoes --workers 3
 
       - name: Consolidar

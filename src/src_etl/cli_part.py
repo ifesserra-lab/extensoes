@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import sys
 
+from .etl.gerenciar import ColetaIncompleta
 from .etl.pipeline import processos_de_index, run_participacoes
 
 
@@ -41,13 +42,18 @@ def main(argv: list[str] | None = None) -> int:
         print("Nenhum processo para coletar.", file=sys.stderr)
         return 1
 
-    dados = run_participacoes(
-        processos,
-        out_dir=args.out,
-        headless=not args.no_headless,
-        workers=args.workers,
-        on_progress=lambda m: print(f"[src-etl-part] {m}", file=sys.stderr),
-    )
+    try:
+        dados = run_participacoes(
+            processos,
+            out_dir=args.out,
+            headless=not args.no_headless,
+            workers=args.workers,
+            on_progress=lambda m: print(f"[src-etl-part] {m}", file=sys.stderr),
+        )
+    except ColetaIncompleta as e:
+        # Código != 0: sem isto, o que falhou seria publicado como zero participantes.
+        print(f"ERRO: coleta incompleta — {e}", file=sys.stderr)
+        return 2
     tot_pa = sum(a.total_publico_alvo for a in dados.values())
     tot_eq = sum(a.total_equipe for a in dados.values())
     print(f"{len(dados)} processos | público-alvo={tot_pa} equipe={tot_eq} -> {args.out}")
