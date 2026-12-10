@@ -62,13 +62,13 @@ const inicTop = c.top_inic_nao.slice(0, 12);
     <Section
       title="Linha do tempo média"
       desc="Percurso típico do formado: do ingresso à formatura, com a 1ª extensão no meio."
-      explica="Linha do tempo em escala pelas medianas: o ingresso (matrícula) na esquerda, a formatura na direita (curso ~4 anos) e o ponto médio em que os formados registram a primeira participação em extensão. O trecho colorido é o tempo típico até o primeiro contato com a extensão."
+      explica="Linha do tempo em escala pelas medianas: o ingresso (matrícula) na esquerda, a formatura na direita (último semestre matriculado) e o ponto médio em que os formados registram a primeira participação em extensão. O trecho colorido é o tempo típico até o primeiro contato com a extensão."
     >
       <Timeline data={linhaTempo} unit=" anos" />
       <ul class="milestones">
         <li><b>Ingresso</b><span>matrícula</span></li>
         <li><b>1ª extensão</b><span>+{j.med_ing_ext.toFixed(1).replace('.', ',')} anos</span></li>
-        <li><b>Formatura</b><span>curso ~{Math.round(j.med_dur)} anos</span></li>
+        <li><b>Formatura</b><span>curso ~{j.med_dur.toFixed(1).replace('.', ',')} anos</span></li>
       </ul>
     </Section>
 

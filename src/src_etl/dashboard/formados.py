@@ -26,7 +26,7 @@ def _carregar_formados(formandos_dir: str | Path) -> dict[str, tuple[str, str]]:
     """{matricula: (nome, curso)} deduplicado entre as planilhas."""
     import openpyxl
     formados: dict[str, tuple[str, str]] = {}
-    for f in glob.glob(str(Path(formandos_dir) / "*.xlsx")):
+    for f in sorted(glob.glob(str(Path(formandos_dir) / "*.xlsx"))):
         ws = openpyxl.load_workbook(f, read_only=True).active
         it = ws.iter_rows(values_only=True)
         next(it, None)  # cabeçalho

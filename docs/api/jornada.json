@@ -1,55 +1,47 @@
 {
-  "n_formados": 306,
-  "com_ext": 190,
-  "pct_ext": 62.091503267973856,
-  "med_ing_ext": 2.0,
-  "med_ext_form": 0.5,
-  "med_dur": 4.0,
-  "apos_formar": 64,
+  "n_formados": 356,
+  "com_ext": 271,
+  "pct_ext": 76.12359550561798,
+  "med_ing_ext": 1.5,
+  "med_ext_form": 4.5,
+  "med_dur": 6.5,
+  "apos_formar": 9,
   "dist_ing_ext": [
     [
       "0 ano(s)",
-      47
+      81
     ],
     [
       "1 ano(s)",
-      15
+      30
     ],
     [
       "2 ano(s)",
-      48
+      71
     ],
     [
       "3 ano(s)",
-      14
+      11
     ],
     [
       "4 ano(s)",
-      38
+      41
     ],
     [
       "5 ano(s)",
-      4
-    ],
-    [
-      "6 ano(s)",
-      9
-    ],
-    [
-      "7 ano(s)",
       2
     ],
     [
-      "8 ano(s)",
+      "6 ano(s)",
+      12
+    ],
+    [
+      "7 ano(s)",
       3
     ],
     [
-      "9 ano(s)",
-      1
-    ],
-    [
-      "10 ano(s)",
-      1
+      "8 ano(s)",
+      4
     ],
     [
       "12 ano(s)",
@@ -60,442 +52,408 @@
     {
       "ano": "0 ano(s)",
       "k": 0,
-      "total": 47,
+      "total": 81,
       "itens": [
         [
+          "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+          21,
+          26
+        ],
+        [
           "Física ao Alcance de Todos",
-          13,
-          28
+          15,
+          19
+        ],
+        [
+          "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+          15,
+          19
         ],
         [
           "Tutoria de Estudos Orientados em Matemática Nº 01/2014",
           9,
-          19
+          11
         ],
         [
           "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
           6,
-          13
-        ],
-        [
-          "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-          6,
-          13
+          7
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
           4,
-          9
+          5
         ],
         [
           "Desafio Ifes de Negócios Socais",
           2,
-          4
-        ],
-        [
-          "Maratona de Programação",
-          1,
-          2
-        ],
-        [
-          "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
-          1,
-          2
-        ],
-        [
-          "ISA SHOW ES 2014 - XIII Seminário e Exposição de Instrumentação, Sistemas, Elétrica e Automação",
-          1,
-          2
-        ],
-        [
-          "Lampex + empreendedor",
-          1,
-          2
-        ],
-        [
-          "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
-          1,
-          2
-        ],
-        [
-          "Programa Local Núcleo Incubador Campus Serra – NIS",
-          1,
           2
         ],
         [
           "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
-          1,
+          2,
           2
+        ],
+        [
+          "Maratona de Programação",
+          1,
+          1
+        ],
+        [
+          "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
+          1,
+          1
+        ],
+        [
+          "ISA SHOW ES 2014 - XIII Seminário e Exposição de Instrumentação, Sistemas, Elétrica e Automação",
+          1,
+          1
+        ],
+        [
+          "Lampex + empreendedor",
+          1,
+          1
+        ],
+        [
+          "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
+          1,
+          1
+        ],
+        [
+          "Programa Local Núcleo Incubador Campus Serra – NIS",
+          1,
+          1
+        ],
+        [
+          "SprintLab - Laboratório de Prototipação Acelerada",
+          1,
+          1
         ]
       ]
     },
     {
       "ano": "1 ano(s)",
       "k": 1,
-      "total": 15,
+      "total": 30,
       "itens": [
         [
-          "Física ao Alcance de Todos",
-          4,
-          27
+          "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+          13,
+          43
         ],
         [
           "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-          3,
-          20
+          5,
+          17
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
-          2,
-          13
+          3,
+          10
+        ],
+        [
+          "Física ao Alcance de Todos",
+          3,
+          10
         ],
         [
           "PRÉ – IFES Campus Serra",
           1,
-          7
+          3
         ],
         [
           "Tutoria de Estudos Orientados em Matemática Nº 01/2014",
           1,
-          7
+          3
         ],
         [
           "Tutoria de Estudos Orientados: Compartilhando Saberes",
           1,
-          7
+          3
         ],
         [
           "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
           1,
-          7
+          3
         ],
         [
           "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
           1,
-          7
+          3
         ],
         [
           "Programa Local Núcleo Incubador Campus Serra – NIS",
           1,
-          7
+          3
         ]
       ]
     },
     {
       "ano": "2 ano(s)",
       "k": 2,
-      "total": 48,
+      "total": 71,
       "itens": [
         [
-          "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-          16,
-          33
+          "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+          30,
+          42
         ],
         [
-          "Física ao Alcance de Todos",
-          7,
-          15
+          "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+          22,
+          31
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
           5,
-          10
-        ],
-        [
-          "Maratona de Programação",
-          5,
-          10
-        ],
-        [
-          "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
-          2,
-          4
+          7
         ],
         [
           "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
-          2,
+          3,
           4
         ],
         [
-          "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-          1,
-          2
+          "Física ao Alcance de Todos",
+          2,
+          3
         ],
         [
           "LifeBox: transporte e monitoramento de córnea de forma inteligente",
           1,
-          2
-        ],
-        [
-          "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-          1,
-          2
+          1
         ],
         [
           "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
           1,
-          2
+          1
         ],
         [
           "Tutoria de Estudos Orientados em Matemática Nº 01/2014",
           1,
-          2
-        ],
-        [
-          "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
-          1,
-          2
+          1
         ],
         [
           "Matemática na Rede",
           1,
-          2
+          1
+        ],
+        [
+          "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
+          1,
+          1
         ],
         [
           "Desafio Ifes de Negócios Socais",
           1,
-          2
+          1
         ],
         [
           "Sistema de apoio para rastreio e geolocalização de transtornos mentais",
           1,
-          2
+          1
         ],
         [
           "Programa Local Núcleo Incubador Campus Serra – NIS",
           1,
-          2
+          1
         ],
         [
           "SmartIdea - Validação de Problemas e Ideias",
           1,
-          2
+          1
         ]
       ]
     },
     {
       "ano": "3 ano(s)",
       "k": 3,
-      "total": 14,
+      "total": 11,
       "itens": [
         [
           "LAMPEX – Laboratório Modelo de Práticas de Extensão",
           5,
-          36
+          45
         ],
         [
-          "Física ao Alcance de Todos",
+          "ConectaFapes: Uma plataforma de apoio à Pesquisa, Desenvolvimento e Inovação",
           2,
-          14
-        ],
-        [
-          "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-          2,
-          14
+          18
         ],
         [
           "Desafio Ifes de Negócios Socais",
           1,
-          7
+          9
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
           1,
-          7
+          9
         ],
         [
-          "ES Na Palma da Mão: Uma Plataforma baseado em serviços para Cidades Humanas, Inteligentes e Sustentáveis",
+          "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
           1,
-          7
+          9
         ],
         [
           "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
           1,
-          7
-        ],
-        [
-          "ConectaFapes: Uma plataforma de apoio à Pesquisa, Desenvolvimento e Inovação",
-          1,
-          7
+          9
         ]
       ]
     },
     {
       "ano": "4 ano(s)",
       "k": 4,
-      "total": 38,
+      "total": 41,
       "itens": [
         [
           "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-          14,
-          37
+          17,
+          41
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
           9,
-          24
+          22
         ],
         [
-          "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-          4,
-          11
-        ],
-        [
-          "Física ao Alcance de Todos",
-          4,
-          11
+          "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+          6,
+          15
         ],
         [
           "Programa Local Núcleo Incubador Campus Serra – NIS",
-          2,
-          5
+          3,
+          7
         ],
         [
-          "ES Na Palma da Mão: Uma Plataforma baseado em serviços para Cidades Humanas, Inteligentes e Sustentáveis",
+          "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
           1,
-          3
+          2
         ],
         [
           "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
           1,
-          3
-        ],
-        [
-          "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-          1,
-          3
+          2
         ],
         [
           "LabMaker Serra: Espaço Maker Multiusuário de Apoio ao Ensino, Pesquisa e Extensão",
           1,
-          3
+          2
         ],
         [
-          "Maratona de Programação",
+          "Física ao Alcance de Todos",
           1,
-          3
+          2
+        ],
+        [
+          "My Pay: Um ERP em nuvem para foodtrucks",
+          1,
+          2
+        ],
+        [
+          "Conectando Talentos: Robótica e Programação no IFES-Serra",
+          1,
+          2
         ]
       ]
     },
     {
       "ano": "5 ano(s)",
       "k": 5,
-      "total": 4,
+      "total": 2,
       "itens": [
         [
           "Tutoria de Estudos Orientados: Compartilhando Saberes",
           1,
-          25
-        ],
-        [
-          "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-          1,
-          25
-        ],
-        [
-          "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-          1,
-          25
+          50
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
           1,
-          25
+          50
         ]
       ]
     },
     {
       "ano": "6 ano(s)",
       "k": 6,
-      "total": 9,
+      "total": 12,
       "itens": [
+        [
+          "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+          4,
+          33
+        ],
         [
           "LAMPEX – Laboratório Modelo de Práticas de Extensão",
           3,
-          33
+          25
         ],
         [
           "ISA SHOW ES 2014 - XIII Seminário e Exposição de Instrumentação, Sistemas, Elétrica e Automação",
           2,
-          22
+          17
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
           2,
-          22
+          17
         ],
         [
           "ConectaFapes: Uma plataforma de apoio à Pesquisa, Desenvolvimento e Inovação",
           1,
-          11
-        ],
-        [
-          "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-          1,
-          11
+          8
         ]
       ]
     },
     {
       "ano": "7 ano(s)",
       "k": 7,
-      "total": 2,
+      "total": 3,
       "itens": [
         [
           "LAMPEX – Laboratório Modelo de Práticas de Extensão",
           1,
-          50
+          33
+        ],
+        [
+          "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+          1,
+          33
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
           1,
-          50
+          33
         ]
       ]
     },
     {
       "ano": "8 ano(s)",
       "k": 8,
-      "total": 3,
+      "total": 4,
       "itens": [
         [
           "Sistema de apoio para monitorar temperatura para preparaçãode caixas para transporte de órgão.",
           1,
-          33
+          25
         ],
         [
           "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
           1,
-          33
+          25
+        ],
+        [
+          "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+          1,
+          25
         ],
         [
           "SEMANA DE CONTROLE E AUTOMAÇÃO",
           1,
-          33
-        ]
-      ]
-    },
-    {
-      "ano": "9 ano(s)",
-      "k": 9,
-      "total": 1,
-      "itens": [
-        [
-          "Física ao Alcance de Todos",
-          1,
-          100
-        ]
-      ]
-    },
-    {
-      "ano": "10 ano(s)",
-      "k": 10,
-      "total": 1,
-      "itens": [
-        [
-          "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-          1,
-          100
+          25
         ]
       ]
     },
@@ -516,257 +474,218 @@
     {
       "ano": "0 ano(s)",
       "k": 0,
-      "total": 47,
+      "total": 81,
       "itens": [
         [
           "Robótica e cultura maker",
-          27,
-          57
+          40,
+          49
+        ],
+        [
+          "Empreendedorismo e incubação",
+          29,
+          36
         ],
         [
           "Mulheres e inclusão",
           9,
-          19
-        ],
-        [
-          "Empreendedorismo e incubação",
-          8,
-          17
+          11
         ],
         [
           "Cultura e arte",
           1,
-          2
+          1
         ],
         [
           "Saúde e bem-estar",
           1,
-          2
+          1
         ],
         [
           "Software, dados e sistemas",
           1,
-          2
+          1
         ]
       ]
     },
     {
       "ano": "1 ano(s)",
       "k": 1,
-      "total": 15,
+      "total": 30,
       "itens": [
         [
+          "Empreendedorismo e incubação",
+          16,
+          53
+        ],
+        [
           "Robótica e cultura maker",
-          9,
-          60
+          11,
+          37
         ],
         [
           "Mulheres e inclusão",
           3,
-          20
-        ],
-        [
-          "Empreendedorismo e incubação",
-          3,
-          20
+          10
         ]
       ]
     },
     {
       "ano": "2 ano(s)",
       "k": 2,
-      "total": 48,
+      "total": 71,
       "itens": [
         [
           "Robótica e cultura maker",
-          32,
-          67
-        ],
-        [
-          "Cultura e arte",
-          6,
-          12
-        ],
-        [
-          "Saúde e bem-estar",
-          4,
-          8
+          34,
+          48
         ],
         [
           "Empreendedorismo e incubação",
-          3,
-          6
+          31,
+          44
+        ],
+        [
+          "Saúde e bem-estar",
+          2,
+          3
+        ],
+        [
+          "Cultura e arte",
+          1,
+          1
         ],
         [
           "Escola e formação de professores",
           1,
-          2
+          1
         ],
         [
           "Mulheres e inclusão",
           1,
-          2
+          1
         ],
         [
           "Captação e ingresso",
           1,
-          2
+          1
         ]
       ]
     },
     {
       "ano": "3 ano(s)",
       "k": 3,
-      "total": 14,
+      "total": 11,
       "itens": [
         [
           "Robótica e cultura maker",
-          10,
-          71
-        ],
-        [
-          "Empreendedorismo e incubação",
-          2,
-          14
-        ],
-        [
-          "Software, dados e sistemas",
-          1,
-          7
+          8,
+          73
         ],
         [
           "Saúde e bem-estar",
+          2,
+          18
+        ],
+        [
+          "Empreendedorismo e incubação",
           1,
-          7
+          9
         ]
       ]
     },
     {
       "ano": "4 ano(s)",
       "k": 4,
-      "total": 38,
+      "total": 41,
       "itens": [
         [
           "Robótica e cultura maker",
-          28,
-          74
+          29,
+          71
         ],
         [
           "Empreendedorismo e incubação",
-          8,
-          21
-        ],
-        [
-          "Software, dados e sistemas",
-          1,
-          3
-        ],
-        [
-          "Cultura e arte",
-          1,
-          3
+          12,
+          29
         ]
       ]
     },
     {
       "ano": "5 ano(s)",
       "k": 5,
-      "total": 4,
+      "total": 2,
       "itens": [
-        [
-          "Robótica e cultura maker",
-          2,
-          50
-        ],
         [
           "Mulheres e inclusão",
           1,
-          25
+          50
         ],
         [
-          "Empreendedorismo e incubação",
+          "Robótica e cultura maker",
           1,
-          25
+          50
         ]
       ]
     },
     {
       "ano": "6 ano(s)",
       "k": 6,
-      "total": 9,
+      "total": 12,
       "itens": [
+        [
+          "Empreendedorismo e incubação",
+          6,
+          50
+        ],
         [
           "Robótica e cultura maker",
           5,
-          56
-        ],
-        [
-          "Empreendedorismo e incubação",
-          3,
-          33
+          42
         ],
         [
           "Saúde e bem-estar",
           1,
-          11
+          8
         ]
       ]
     },
     {
       "ano": "7 ano(s)",
       "k": 7,
-      "total": 2,
+      "total": 3,
       "itens": [
         [
           "Robótica e cultura maker",
           2,
-          100
+          67
+        ],
+        [
+          "Empreendedorismo e incubação",
+          1,
+          33
         ]
       ]
     },
     {
       "ano": "8 ano(s)",
       "k": 8,
-      "total": 3,
+      "total": 4,
       "itens": [
+        [
+          "Empreendedorismo e incubação",
+          2,
+          50
+        ],
         [
           "Saúde e bem-estar",
           1,
-          33
-        ],
-        [
-          "Empreendedorismo e incubação",
-          1,
-          33
+          25
         ],
         [
           "Robótica e cultura maker",
           1,
-          33
-        ]
-      ]
-    },
-    {
-      "ano": "9 ano(s)",
-      "k": 9,
-      "total": 1,
-      "itens": [
-        [
-          "Robótica e cultura maker",
-          1,
-          100
-        ]
-      ]
-    },
-    {
-      "ano": "10 ano(s)",
-      "k": 10,
-      "total": 1,
-      "itens": [
-        [
-          "Robótica e cultura maker",
-          1,
-          100
+          25
         ]
       ]
     },
@@ -787,140 +706,106 @@
     {
       "ano": "0 ano(s)",
       "k": 0,
-      "total": 47,
+      "total": 81,
       "itens": [
         [
           "Tecnologia e Produção",
-          23,
-          49
+          48,
+          59
         ],
         [
           "Educação",
-          22,
-          47
+          31,
+          38
         ],
         [
           "Trabalho",
           2,
-          4
+          2
         ]
       ]
     },
     {
       "ano": "1 ano(s)",
       "k": 1,
-      "total": 15,
+      "total": 30,
       "itens": [
         [
           "Tecnologia e Produção",
-          8,
-          53
+          21,
+          70
         ],
         [
           "Educação",
-          7,
-          47
+          9,
+          30
         ]
       ]
     },
     {
       "ano": "2 ano(s)",
       "k": 2,
-      "total": 48,
+      "total": 71,
       "itens": [
         [
           "Tecnologia e Produção",
-          27,
-          56
+          45,
+          63
         ],
         [
           "Educação",
-          20,
-          42
+          25,
+          35
         ],
         [
           "Trabalho",
           1,
-          2
+          1
         ]
       ]
     },
     {
       "ano": "3 ano(s)",
       "k": 3,
-      "total": 14,
+      "total": 11,
       "itens": [
-        [
-          "Educação",
-          8,
-          57
-        ],
         [
           "Tecnologia e Produção",
           5,
-          36
+          45
+        ],
+        [
+          "Educação",
+          5,
+          45
         ],
         [
           "Trabalho",
           1,
-          7
+          9
         ]
       ]
     },
     {
       "ano": "4 ano(s)",
       "k": 4,
-      "total": 38,
+      "total": 41,
       "itens": [
+        [
+          "Tecnologia e Produção",
+          22,
+          54
+        ],
         [
           "Educação",
           19,
-          50
-        ],
-        [
-          "Tecnologia e Produção",
-          19,
-          50
+          46
         ]
       ]
     },
     {
       "ano": "5 ano(s)",
       "k": 5,
-      "total": 4,
-      "itens": [
-        [
-          "Educação",
-          2,
-          50
-        ],
-        [
-          "Tecnologia e Produção",
-          2,
-          50
-        ]
-      ]
-    },
-    {
-      "ano": "6 ano(s)",
-      "k": 6,
-      "total": 9,
-      "itens": [
-        [
-          "Tecnologia e Produção",
-          5,
-          56
-        ],
-        [
-          "Educação",
-          4,
-          44
-        ]
-      ]
-    },
-    {
-      "ano": "7 ano(s)",
-      "k": 7,
       "total": 2,
       "itens": [
         [
@@ -936,48 +821,58 @@
       ]
     },
     {
-      "ano": "8 ano(s)",
-      "k": 8,
+      "ano": "6 ano(s)",
+      "k": 6,
+      "total": 12,
+      "itens": [
+        [
+          "Tecnologia e Produção",
+          9,
+          75
+        ],
+        [
+          "Educação",
+          3,
+          25
+        ]
+      ]
+    },
+    {
+      "ano": "7 ano(s)",
+      "k": 7,
       "total": 3,
       "itens": [
         [
-          "Saúde",
+          "Tecnologia e Produção",
+          2,
+          67
+        ],
+        [
+          "Educação",
           1,
           33
+        ]
+      ]
+    },
+    {
+      "ano": "8 ano(s)",
+      "k": 8,
+      "total": 4,
+      "itens": [
+        [
+          "Tecnologia e Produção",
+          2,
+          50
+        ],
+        [
+          "Saúde",
+          1,
+          25
         ],
         [
           "Trabalho",
           1,
-          33
-        ],
-        [
-          "Tecnologia e Produção",
-          1,
-          33
-        ]
-      ]
-    },
-    {
-      "ano": "9 ano(s)",
-      "k": 9,
-      "total": 1,
-      "itens": [
-        [
-          "Tecnologia e Produção",
-          1,
-          100
-        ]
-      ]
-    },
-    {
-      "ano": "10 ano(s)",
-      "k": 10,
-      "total": 1,
-      "itens": [
-        [
-          "Educação",
-          1,
-          100
+          25
         ]
       ]
     },
@@ -997,57 +892,57 @@
   "fase": [
     [
       "No início (0–33%)",
-      44
+      157
     ],
     [
       "No meio (33–66%)",
-      38
+      82
     ],
     [
       "No fim (66–100%)",
-      37
+      31
     ],
     [
       "Após formar",
-      30
+      1
     ]
   ],
   "decis": [
+    57,
+    45,
+    30,
+    35,
     23,
-    4,
-    10,
-    4,
-    8,
-    26,
-    12,
-    11,
-    12,
-    5
+    19,
+    20,
+    16,
+    5,
+    2
   ],
   "por_curso": [
     [
-      "Sistemas de Informação (134/196)",
-      68
+      "Sistemas de Informação (199/238)",
+      84
     ],
     [
-      "Engenharia de Controle e A (56/110)",
-      51
+      "Engenharia de Controle e A (72/118)",
+      61
     ]
   ],
   "publico": {
-    "n_pessoas": 4420,
-    "n_alunos": 190,
-    "n_nao": 4230,
-    "pct_nao": 96,
+    "n_pessoas": 4703,
+    "n_alunos": 271,
+    "n_nao": 4432,
+    "pct_nao": 94,
     "papel_nao": [
       [
         "Só beneficiário (público-alvo)",
-        3584,
-        85
+        3790,
+        86
       ],
       [
         "Só executor (equipe)",
-        385,
+        381,
         9
       ],
       [
@@ -1059,45 +954,55 @@
     "papel_alunos": [
       [
         "Só beneficiário (público-alvo)",
-        82,
-        43
+        129,
+        48
       ],
       [
         "Só executor (equipe)",
-        22,
-        12
+        16,
+        6
       ],
       [
         "Executor e beneficiário",
-        86,
-        45
+        126,
+        46
       ]
     ],
     "top_inic_nao": [
       [
         "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-        908,
-        21
+        905,
+        20
       ],
       [
         "Ifes Portas Abertas",
-        889,
-        21
+        886,
+        20
       ],
       [
         "Programa Local Núcleo Incubador Campus Serra – NIS",
-        309,
+        298,
         7
       ],
       [
         "Atividades físicas adaptadas e inclusão (AFAI)",
-        286,
-        7
+        284,
+        6
       ],
       [
         "LabMaker Serra: Espaço Maker Multiusuário de Apoio ao Ensino, Pesquisa e Extensão",
-        279,
-        7
+        276,
+        6
+      ],
+      [
+        "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
+        272,
+        6
+      ],
+      [
+        "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
+        259,
+        6
       ],
       [
         "O IFES é o meu lugar",
@@ -1105,19 +1010,14 @@
         6
       ],
       [
-        "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
-        243,
-        6
-      ],
-      [
         "Física ao Alcance de Todos",
-        236,
-        6
+        232,
+        5
       ],
       [
         "Conectando Talentos: Robótica e Programação no IFES-Serra",
-        196,
-        5
+        192,
+        4
       ],
       [
         "QUÍMICA VERDE APLICADA: oficinas e workshops",
@@ -1126,17 +1026,12 @@
       ],
       [
         "SEMANA DE CONTROLE E AUTOMAÇÃO",
-        106,
-        3
+        105,
+        2
       ],
       [
         "Circuito Audiovisual",
         96,
-        2
-      ],
-      [
-        "ConectaFapes: Uma plataforma de apoio à Pesquisa, Desenvolvimento e Inovação",
-        80,
         2
       ],
       [
@@ -1156,12 +1051,22 @@
       ],
       [
         "SprintLab - Laboratório de Prototipação Acelerada",
-        61,
+        58,
         1
       ],
       [
         "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
         55,
+        1
+      ],
+      [
+        "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+        54,
+        1
+      ],
+      [
+        "ConectaFapes: Uma plataforma de apoio à Pesquisa, Desenvolvimento e Inovação",
+        54,
         1
       ],
       [
@@ -1185,13 +1090,13 @@
         1
       ],
       [
-        "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
-        40,
+        "Curso de Eletricista Instalador Predial de Baixa Tensão",
+        38,
         1
       ],
       [
-        "Curso de Eletricista Instalador Predial de Baixa Tensão",
-        38,
+        "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
+        37,
         1
       ],
       [
@@ -1217,11 +1122,6 @@
       [
         "MULHERES MIL - Artesão em Bordado a mão",
         34,
-        1
-      ],
-      [
-        "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-        33,
         1
       ],
       [
@@ -1265,6 +1165,11 @@
         0
       ],
       [
+        "Programação Visual Criativa com Scratch + Arduino",
+        20,
+        0
+      ],
+      [
         "Operador de Computador",
         19,
         0
@@ -1290,11 +1195,6 @@
         0
       ],
       [
-        "SmartIdea - Validação de Problemas e Ideias",
-        13,
-        0
-      ],
-      [
         "Lampex + empreendedor",
         12,
         0
@@ -1310,17 +1210,22 @@
         0
       ],
       [
+        "SmartIdea - Validação de Problemas e Ideias",
+        9,
+        0
+      ],
+      [
         "Câmara de Assessoramento em Gestão e Tecnologia do Núcleo Incubador do campus Serra do Ifes",
         8,
         0
       ],
       [
-        "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
-        8,
+        "LifeBox: transporte e monitoramento de córnea de forma inteligente",
+        7,
         0
       ],
       [
-        "LifeBox: transporte e monitoramento de córnea de forma inteligente",
+        "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
         7,
         0
       ],
@@ -1331,6 +1236,11 @@
       ],
       [
         "IFES Contra a Covid-19",
+        6,
+        0
+      ],
+      [
+        "Empresa Morpheus Jr",
         6,
         0
       ],
@@ -1360,12 +1270,17 @@
         0
       ],
       [
-        "Mutual Life: Um aplicativo para seguros colaborativos",
+        "Acorde Musical",
         4,
         0
       ],
       [
         "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
+        4,
+        0
+      ],
+      [
+        "Mutual Life: Um aplicativo para seguros colaborativos",
         4,
         0
       ],
@@ -1380,7 +1295,12 @@
         0
       ],
       [
-        "Stone Connection",
+        "Conexão Ciência: Transformação Digital das Atividades do Centro de Ciência Educação e Cultura - Praça da Ciência",
+        4,
+        0
+      ],
+      [
+        "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
         3,
         0
       ],
@@ -1390,7 +1310,12 @@
         0
       ],
       [
-        "Sistema de apoio para rastreio e geolocalização de transtornos mentais comuns na atenção primária a saúde",
+        "My Pay: Um ERP em nuvem para foodtrucks",
+        3,
+        0
+      ],
+      [
+        "Stone Connection",
         3,
         0
       ],
@@ -1402,6 +1327,11 @@
       [
         "Sistema para auxiliar a gestão da Produção Agropecuária capixaba",
         3,
+        0
+      ],
+      [
+        "APEXT 2026 – Atendimentos Personalizados e Monitorias de Extensão Tecnológica",
+        2,
         0
       ],
       [
@@ -1444,32 +1374,32 @@
       [
         "Robótica e cultura maker",
         1610,
-        38
+        36
       ],
       [
         "Captação e ingresso",
-        1180,
-        28
+        1179,
+        27
       ],
       [
         "Mulheres e inclusão",
-        937,
+        978,
         22
       ],
       [
         "Empreendedorismo e incubação",
-        483,
-        11
+        725,
+        16
       ],
       [
         "Cultura e arte",
-        246,
+        249,
         6
       ],
       [
         "Saúde e bem-estar",
-        178,
-        4
+        155,
+        3
       ],
       [
         "Outros / formação",
@@ -1495,22 +1425,22 @@
     "area_nao": [
       [
         "Educação",
-        2755,
-        65
+        2770,
+        62
       ],
       [
         "Tecnologia e Produção",
-        1424,
-        34
+        1610,
+        36
       ],
       [
         "Saúde",
-        296,
+        294,
         7
       ],
       [
         "Cultura",
-        145,
+        148,
         3
       ],
       [
@@ -1522,19 +1452,19 @@
     "recorrencia": [
       [
         "1 iniciativa",
-        3645
+        3782
       ],
       [
         "2",
-        366
+        422
       ],
       [
         "3",
-        126
+        136
       ],
       [
         "4 ou mais",
-        93
+        92
       ]
     ],
     "por_ano_nao": [
@@ -1552,23 +1482,23 @@
       ],
       [
         "2016",
-        215
+        226
       ],
       [
         "2017",
-        92
+        309
       ],
       [
         "2018",
-        662
+        650
       ],
       [
         "2019",
-        731
+        713
       ],
       [
         "2020",
-        55
+        53
       ],
       [
         "2021",
@@ -1576,26 +1506,26 @@
       ],
       [
         "2022",
-        285
+        273
       ],
       [
         "2023",
-        740
+        720
       ],
       [
         "2024",
-        468
+        465
       ],
       [
         "2025",
-        308
+        307
       ],
       [
         "2026",
-        369
+        411
       ]
     ],
-    "um_so": 3645,
-    "um_so_pct": 86
+    "um_so": 3782,
+    "um_so_pct": 85
   }
 }
