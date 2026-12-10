@@ -47,24 +47,17 @@
     },
     {
       "ano": "2017",
-      "atividade_id": "3046",
-      "acao_id": "1116",
-      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
-      "pub": 0
-    },
-    {
-      "ano": "2017",
       "atividade_id": "3045",
       "acao_id": "1116",
       "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
     },
     {
-      "ano": "2020",
-      "atividade_id": "18849",
-      "acao_id": "3140",
-      "atividade": "I Workshop de Formação sobre Mediação EaD – Curso de Tecnologia em Sistemas para Internet",
-      "pub": 22
+      "ano": "2017",
+      "atividade_id": "3046",
+      "acao_id": "1116",
+      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
+      "pub": 0
     },
     {
       "ano": "2020",
@@ -72,6 +65,13 @@
       "acao_id": "3140",
       "atividade": "I Workshop de Formação sobre Mediação EaD – Curso de Tecnologia em Sistemas para Internet",
       "pub": 32
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "18849",
+      "acao_id": "3140",
+      "atividade": "I Workshop de Formação sobre Mediação EaD – Curso de Tecnologia em Sistemas para Internet",
+      "pub": 22
     },
     {
       "ano": "2020",

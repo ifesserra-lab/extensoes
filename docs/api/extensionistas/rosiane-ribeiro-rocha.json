@@ -146,69 +146,6 @@
     },
     {
       "ano": "2023",
-      "atividade_id": "17041",
-      "acao_id": "4655",
-      "atividade": "Palestra \"Inovação Sustentável: A Jornada da Intechno\"",
-      "pub": 75
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "19697",
-      "acao_id": "4655",
-      "atividade": "SerraMaker: fomentando a cultura Maker no município da Serra",
-      "pub": 0
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "17039",
-      "acao_id": "4655",
-      "atividade": "Palestra \"Incubadora de Empreendimentos: Instrumento para Empreendedorismo e Inovação\"",
-      "pub": 45
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "17038",
-      "acao_id": "4655",
-      "atividade": "Oficina \"Introdução aos Sistemas Microcontrolados: uso do Arduino e ESP32\"",
-      "pub": 5
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "17040",
-      "acao_id": "4655",
-      "atividade": "Palestra \"Prontualize, solução que promove bem-estar emocional e mental\"",
-      "pub": 28
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "17045",
-      "acao_id": "4655",
-      "atividade": "Palestra \"Mulher de energia solar: MEGA SOLUÇÕES ENERGÉTICAS\"",
-      "pub": 46
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "17046",
-      "acao_id": "4655",
-      "atividade": "Semana Nacional de Ciência e Tecnologia do IFES campus Serra",
-      "pub": 0
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "19698",
-      "acao_id": "4655",
-      "atividade": "Construindo Juntos no LabMaker Serra: Uma proposta de Educação com Sustentabilidade",
-      "pub": 0
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "17036",
-      "acao_id": "4655",
-      "atividade": "Oficina \"A Química do cérebro: ondas gamma e efeitos da dimetiltriptamina de plantas medicinais/ roda de chá com meditação\"",
-      "pub": 15
-    },
-    {
-      "ano": "2023",
       "atividade_id": "17037",
       "acao_id": "4655",
       "atividade": "Oficina \"Pintura em pneus\"",
@@ -223,10 +160,10 @@
     },
     {
       "ano": "2023",
-      "atividade_id": "17044",
+      "atividade_id": "17039",
       "acao_id": "4655",
-      "atividade": "Palestra \" Crimes Cibernéticos e Cyberbullying no Brasil\"",
-      "pub": 34
+      "atividade": "Palestra \"Incubadora de Empreendimentos: Instrumento para Empreendedorismo e Inovação\"",
+      "pub": 45
     },
     {
       "ano": "2023",
@@ -237,10 +174,73 @@
     },
     {
       "ano": "2023",
+      "atividade_id": "17036",
+      "acao_id": "4655",
+      "atividade": "Oficina \"A Química do cérebro: ondas gamma e efeitos da dimetiltriptamina de plantas medicinais/ roda de chá com meditação\"",
+      "pub": 15
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "17044",
+      "acao_id": "4655",
+      "atividade": "Palestra \" Crimes Cibernéticos e Cyberbullying no Brasil\"",
+      "pub": 34
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "17046",
+      "acao_id": "4655",
+      "atividade": "Semana Nacional de Ciência e Tecnologia do IFES campus Serra",
+      "pub": 0
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "19697",
+      "acao_id": "4655",
+      "atividade": "SerraMaker: fomentando a cultura Maker no município da Serra",
+      "pub": 0
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "17038",
+      "acao_id": "4655",
+      "atividade": "Oficina \"Introdução aos Sistemas Microcontrolados: uso do Arduino e ESP32\"",
+      "pub": 5
+    },
+    {
+      "ano": "2023",
       "atividade_id": "17035",
       "acao_id": "4655",
       "atividade": "Palestra \"Robótica, Programação e Simulações: desenvolvendo o pensamento computacional nas aulas\"",
       "pub": 80
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "17041",
+      "acao_id": "4655",
+      "atividade": "Palestra \"Inovação Sustentável: A Jornada da Intechno\"",
+      "pub": 75
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "17045",
+      "acao_id": "4655",
+      "atividade": "Palestra \"Mulher de energia solar: MEGA SOLUÇÕES ENERGÉTICAS\"",
+      "pub": 46
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "19698",
+      "acao_id": "4655",
+      "atividade": "Construindo Juntos no LabMaker Serra: Uma proposta de Educação com Sustentabilidade",
+      "pub": 0
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "17040",
+      "acao_id": "4655",
+      "atividade": "Palestra \"Prontualize, solução que promove bem-estar emocional e mental\"",
+      "pub": 28
     },
     {
       "ano": "2024",

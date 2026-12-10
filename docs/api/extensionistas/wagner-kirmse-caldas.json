@@ -5,12 +5,14 @@
   "anos": [
     "2016",
     "2018",
+    "2019",
     "2020"
   ],
   "funcoes": [
     "COLABORADOR(A)",
     "COORDENADOR(A)",
-    "ORIENTADOR(A)"
+    "ORIENTADOR(A)",
+    "PROFESSOR(A)"
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
@@ -34,6 +36,17 @@
       "pub": 500,
       "funcoes": [
         "COORDENADOR(A)"
+      ]
+    },
+    {
+      "acao_id": "2773",
+      "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "tipo": "Curso",
+      "ano": "2019",
+      "n": 13,
+      "pub": 6,
+      "funcoes": [
+        "PROFESSOR(A)"
       ]
     },
     {
@@ -76,10 +89,10 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "14469",
+      "atividade_id": "14470",
       "acao_id": "2107",
-      "atividade": "Visita CEEFMTI Joaquim Beato",
-      "pub": 36
+      "atividade": "Visita EEEFM Nova Carapina",
+      "pub": 91
     },
     {
       "ano": "2018",
@@ -97,10 +110,10 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "14470",
+      "atividade_id": "14469",
       "acao_id": "2107",
-      "atividade": "Visita EEEFM Nova Carapina",
-      "pub": 91
+      "atividade": "Visita CEEFMTI Joaquim Beato",
+      "pub": 36
     },
     {
       "ano": "2018",
@@ -108,6 +121,13 @@
       "acao_id": "2107",
       "atividade": "Visita EMEF Jonas Farias 2",
       "pub": 8
+    },
+    {
+      "ano": "2019",
+      "atividade_id": "9562",
+      "acao_id": "2773",
+      "atividade": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "pub": 6
     },
     {
       "ano": "2020",
@@ -125,8 +145,8 @@
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 313,
-  "impacto": 313,
+  "imp_eq": 319,
+  "impacto": 319,
   "temas": [
     {
       "tema": "Captação e ingresso",
@@ -135,17 +155,31 @@
     {
       "tema": "Robótica e cultura maker",
       "n": 2
+    },
+    {
+      "tema": "Escola e formação de professores",
+      "n": 1
     }
   ],
   "colaboradores": [
     {
       "nome": "Tatiane Policário Chagas",
       "slug": "tatiane-policario-chagas",
-      "acoes_comuns": 2
+      "acoes_comuns": 3
     },
     {
       "nome": "Fidelis Zanetti de Castro",
       "slug": "fidelis-zanetti-de-castro",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 2
     },
     {
@@ -199,13 +233,23 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Ronaldo Aparecida Marques",
-      "slug": "ronaldo-aparecida-marques",
+      "nome": "Bruno Ramos Gonzaga",
+      "slug": "bruno-ramos-gonzaga",
       "acoes_comuns": 1
     },
     {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
+      "nome": "Cláudia Ribeiro de Moraes",
+      "slug": "claudia-ribeiro-de-moraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Priscila dos Santos Moreira",
+      "slug": "priscila-dos-santos-moreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ronaldo Aparecida Marques",
+      "slug": "ronaldo-aparecida-marques",
       "acoes_comuns": 1
     },
     {
@@ -366,11 +410,6 @@
     {
       "nome": "Celeste Nascimento Souza Silva",
       "slug": "celeste-nascimento-souza-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 1
     },
     {

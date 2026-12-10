@@ -1,37 +1,9 @@
 [
   {
-    "acao_id": "1117",
-    "titulo": "PRÉ – IFES Campus Serra",
-    "tipo": "Curso",
-    "coordenador": "Alessandro Bermudes Gomes",
-    "ano": "2017"
-  },
-  {
     "acao_id": "1175",
     "titulo": "Let's Talk - oficina de conversação em inglês para o Técnico Integrado",
     "tipo": "Projeto",
     "coordenador": "Ana Paula Klauck",
-    "ano": "2017"
-  },
-  {
-    "acao_id": "1261",
-    "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-    "tipo": "Curso",
-    "coordenador": "Emmanuel Marques Silva",
-    "ano": "2017"
-  },
-  {
-    "acao_id": "1406",
-    "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-    "tipo": "Curso",
-    "coordenador": "Felipe Frechiani de Oliveira",
-    "ano": "2017"
-  },
-  {
-    "acao_id": "1426",
-    "titulo": "Semana de Ciência e Tecnologia do Campus Serra do Ifes",
-    "tipo": "Evento",
-    "coordenador": "Gilmar Luiz Vassoler",
     "ano": "2017"
   },
   {
@@ -46,13 +18,6 @@
     "titulo": "Tutoria em Estudos Avançados",
     "tipo": "Projeto",
     "coordenador": "Fabio de Oliveira Lima",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "1602",
-    "titulo": "Coral Musicante",
-    "tipo": "Projeto",
-    "coordenador": "Ricardo Ramos Costa",
     "ano": "2018"
   },
   {
@@ -77,46 +42,11 @@
     "ano": "2018"
   },
   {
-    "acao_id": "1795",
-    "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
-    "tipo": "Projeto",
-    "coordenador": "Moisés Savedra Omena",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "1829",
-    "titulo": "Desenvolvimento de um sistema multiplataforma para robôs de assistência e manutenção de quadras esportivas",
-    "tipo": "Projeto",
-    "coordenador": "Richard Junior Manuel Godinez Tello",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "1838",
-    "titulo": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
-    "tipo": "Programa",
-    "coordenador": "Felipe Frechiani de Oliveira",
-    "ano": "2018"
-  },
-  {
     "acao_id": "1939",
     "titulo": "Nova plataforma NVIDIA para HPC e Inteligência Artificial (IA)",
     "tipo": "Projeto",
     "coordenador": "Paulo Sérgio dos Santos Júnior",
     "ano": "2018"
-  },
-  {
-    "acao_id": "1945",
-    "titulo": "Intenção Profissional",
-    "tipo": "Projeto",
-    "coordenador": "Wallas Gusmão Thomas",
-    "ano": "2018"
-  },
-  {
-    "acao_id": "2193",
-    "titulo": "LifeBox: transporte e monitoramento de córnea de forma inteligente",
-    "tipo": "Projeto",
-    "coordenador": "Carlos Lins Borges Azevedo",
-    "ano": "2019"
   },
   {
     "acao_id": "2268",
@@ -140,13 +70,6 @@
     "ano": "2019"
   },
   {
-    "acao_id": "235",
-    "titulo": "11ª Semana Estadual de Ciência e Tecnologia: Ciência e Tecnologia para o Desenvolvimento Social",
-    "tipo": "Evento",
-    "coordenador": "Emmanuel Marques Silva",
-    "ano": "2014"
-  },
-  {
     "acao_id": "2365",
     "titulo": "Coral Musicante",
     "tipo": "Projeto",
@@ -154,31 +77,10 @@
     "ano": "2019"
   },
   {
-    "acao_id": "2522",
-    "titulo": "I Seminário do Núcleo de Estudos Afro-Brasileiros e Indígenas do Ifes Campus Serra – Levantamento das referências culturais de São José do Queimado, Serra/ES",
-    "tipo": "Evento",
-    "coordenador": "Diego Ramiro Araoz Alves",
-    "ano": "2019"
-  },
-  {
-    "acao_id": "2600",
-    "titulo": "Sistema para predição de transtornos mentais comuns na atenção primária a saúde",
-    "tipo": "Projeto",
-    "coordenador": "Moisés Savedra Omena",
-    "ano": "2019"
-  },
-  {
     "acao_id": "2750",
     "titulo": "Ritornelo",
     "tipo": "Projeto",
     "coordenador": "Geruza Ferreira Martins",
-    "ano": "2019"
-  },
-  {
-    "acao_id": "2773",
-    "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
-    "tipo": "Curso",
-    "coordenador": "Bruno Ramos Gonzaga",
     "ano": "2019"
   },
   {
@@ -215,20 +117,6 @@
     "tipo": "Projeto",
     "coordenador": "Bruno Ramos Gonzaga",
     "ano": "2020"
-  },
-  {
-    "acao_id": "320",
-    "titulo": "Curso de Pré-Incubação para Empreendedores",
-    "tipo": "Curso",
-    "coordenador": "Emmanuel Marques Silva",
-    "ano": "2014"
-  },
-  {
-    "acao_id": "3423",
-    "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
-    "tipo": "Programa",
-    "coordenador": "Francisco José Casarim Rapchan",
-    "ano": "2021"
   },
   {
     "acao_id": "3553",
@@ -280,24 +168,10 @@
     "ano": "2022"
   },
   {
-    "acao_id": "4051",
-    "titulo": "SISTEMA PARA PREDIÇÃO DE TRANSTORNOS MENTAIS COMUNS NA ATENÇÃO PRIMÁRIA À SAÚDE III",
-    "tipo": "Projeto",
-    "coordenador": "Moisés Savedra Omena",
-    "ano": "2022"
-  },
-  {
     "acao_id": "4064",
     "titulo": "Laboratório de Escrita Criativa",
     "tipo": "Evento",
     "coordenador": "Ana Paula Klauck",
-    "ano": "2022"
-  },
-  {
-    "acao_id": "4163",
-    "titulo": "Expedição Ifes",
-    "tipo": "Projeto",
-    "coordenador": "Alessandro Bermudes Gomes",
     "ano": "2022"
   },
   {
@@ -343,13 +217,6 @@
     "ano": "2023"
   },
   {
-    "acao_id": "4867",
-    "titulo": "Empresa Morpheus Jr",
-    "tipo": "Programa",
-    "coordenador": "Adelson Pereira do Nascimento",
-    "ano": "2024"
-  },
-  {
     "acao_id": "4962",
     "titulo": "SEMANA DE INTEGRAÇÃO",
     "tipo": "Curso",
@@ -371,20 +238,6 @@
     "ano": "2024"
   },
   {
-    "acao_id": "5138",
-    "titulo": "Semana destinada à Educação Especial Inclusiva - Setembro Verde",
-    "tipo": "Evento",
-    "coordenador": "Emilene Coco dos Santos",
-    "ano": "2024"
-  },
-  {
-    "acao_id": "5184",
-    "titulo": "Introdução à Linguagem LáTex para escrita de materiais acadêmicos",
-    "tipo": "Curso",
-    "coordenador": "Vinícius Secchin de Melo",
-    "ano": "2024"
-  },
-  {
     "acao_id": "5199",
     "titulo": "JOVEM APRENDIZ IFES CAMPUS SERRA",
     "tipo": "Programa",
@@ -397,13 +250,6 @@
     "tipo": "Projeto",
     "coordenador": "Marco Antônio de Souza Leite Cuadros",
     "ano": "2024"
-  },
-  {
-    "acao_id": "5406",
-    "titulo": "Jogos Estaduais do IFES 2025",
-    "tipo": "Projeto",
-    "coordenador": "Milainy Ludmila Santos Goulart",
-    "ano": "2025"
   },
   {
     "acao_id": "5421",
@@ -432,13 +278,6 @@
     "tipo": "Projeto",
     "coordenador": "Gabriel Tozatto Zago",
     "ano": "2025"
-  },
-  {
-    "acao_id": "569",
-    "titulo": "Desafio Ifes de Negócios Socais",
-    "tipo": "Evento",
-    "coordenador": "Rodrigo Fernandes Calhau",
-    "ano": "2015"
   },
   {
     "acao_id": "5907",
@@ -473,13 +312,6 @@
     "titulo": "Oficina de Crochê Tramando",
     "tipo": "Projeto",
     "coordenador": "Alessandra Aguiar Vilarinho",
-    "ano": "2026"
-  },
-  {
-    "acao_id": "6059",
-    "titulo": "Oficinas e Tutorias de Apoio às Disciplinas Curriculares na Perspectiva Inclusiva – NAPNE",
-    "tipo": "Projeto",
-    "coordenador": "Nauvia Maria Cancelieri",
     "ano": "2026"
   },
   {
@@ -518,27 +350,6 @@
     "ano": "2026"
   },
   {
-    "acao_id": "6297",
-    "titulo": "Projeto Competição de Construção de Pontes de Palitos e Macarrão",
-    "tipo": "Programa",
-    "coordenador": "Weverthon Lobo de Oliveira",
-    "ano": "2026"
-  },
-  {
-    "acao_id": "6336",
-    "titulo": "Oficina de Redação",
-    "tipo": "Projeto",
-    "coordenador": "Marta Talitha Carvalho Freire Mendes",
-    "ano": "2026"
-  },
-  {
-    "acao_id": "701",
-    "titulo": "Programação de Máquinas CNC",
-    "tipo": "Curso",
-    "coordenador": "Felipe Nascimento Martins",
-    "ano": "2016"
-  },
-  {
     "acao_id": "709",
     "titulo": "Let's Talk: Conversação em língua inglesa",
     "tipo": "Projeto",
@@ -550,20 +361,6 @@
     "titulo": "Sistema de georreferenciamento e detecção de vibração e queda para implementação de uma caixa inteligente de transporte de órgãos.",
     "tipo": "Projeto",
     "coordenador": "Flávio Lopes da Silva",
-    "ano": "2016"
-  },
-  {
-    "acao_id": "848",
-    "titulo": "Sistema de apoio para monitorar temperatura para preparaçãode caixas para transporte de órgão.",
-    "tipo": "Projeto",
-    "coordenador": "Carlos Lins Borges Azevedo",
-    "ano": "2016"
-  },
-  {
-    "acao_id": "930",
-    "titulo": "Despertar da Força - Processos e Ferramentas para o Gerenciamento Ágil de Projetos: Uma Abordagem Prática",
-    "tipo": "Curso",
-    "coordenador": "Paulo Sérgio dos Santos Júnior",
     "ano": "2016"
   }
 ]

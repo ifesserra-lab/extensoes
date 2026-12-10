@@ -6,7 +6,8 @@
     "2018"
   ],
   "funcoes": [
-    "PROFESSOR(A)"
+    "PROFESSOR(A)",
+    "SUPERVISOR(A)"
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
@@ -19,6 +20,17 @@
       "pub": 11,
       "funcoes": [
         "PROFESSOR(A)"
+      ]
+    },
+    {
+      "acao_id": "1795",
+      "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
+      "tipo": "Projeto",
+      "ano": "2018",
+      "n": 7,
+      "pub": 0,
+      "funcoes": [
+        "SUPERVISOR(A)"
       ]
     },
     {
@@ -43,6 +55,13 @@
     },
     {
       "ano": "2018",
+      "atividade_id": "5638",
+      "acao_id": "1795",
+      "atividade": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
+      "pub": 0
+    },
+    {
+      "ano": "2018",
       "atividade_id": "6874",
       "acao_id": "2082",
       "atividade": "Mulheres na Ciência",
@@ -56,6 +75,10 @@
     {
       "tema": "Mulheres e inclusão",
       "n": 2
+    },
+    {
+      "tema": "Ciência e divulgação",
+      "n": 1
     }
   ],
   "colaboradores": [
@@ -97,6 +120,36 @@
     {
       "nome": "Geovane de Araujo Ceolin",
       "slug": "geovane-de-araujo-ceolin",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Moisés Savedra Omena",
+      "slug": "moises-savedra-omena",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Helen França Medeiros",
+      "slug": "helen-franca-medeiros",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Magno Macedo de Oliveira",
+      "slug": "magno-macedo-de-oliveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Lucas Gomes Flegler",
+      "slug": "lucas-gomes-flegler",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Paulo Sérgio dos Santos Júnior",
+      "slug": "paulo-sergio-dos-santos-junior",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Sergio Nery Simões",
+      "slug": "sergio-nery-simoes",
       "acoes_comuns": 1
     },
     {

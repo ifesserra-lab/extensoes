@@ -28,8 +28,8 @@
       "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
       "tipo": "Curso",
       "ano": "2019",
-      "n": 0,
-      "pub": 0
+      "n": 13,
+      "pub": 6
     },
     {
       "acao_id": "2931",
@@ -83,6 +83,17 @@
       ]
     },
     {
+      "acao_id": "2773",
+      "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "tipo": "Curso",
+      "ano": "2019",
+      "n": 13,
+      "pub": 6,
+      "funcoes": [
+        "COORDENADOR(A)"
+      ]
+    },
+    {
       "acao_id": "4820",
       "titulo": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
       "tipo": "Curso",
@@ -128,6 +139,13 @@
       "pub": 5
     },
     {
+      "ano": "2019",
+      "atividade_id": "9562",
+      "acao_id": "2773",
+      "atividade": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "pub": 6
+    },
+    {
       "ano": "2023",
       "atividade_id": "20470",
       "acao_id": "4820",
@@ -142,24 +160,33 @@
       "pub": 24
     }
   ],
-  "imp_coord": 43,
+  "imp_coord": 49,
   "imp_eq": 66,
-  "impacto": 109,
+  "impacto": 115,
   "temas": [
     {
       "tema": "Mulheres e inclusão",
       "n": 7
+    },
+    {
+      "tema": "Escola e formação de professores",
+      "n": 2
     }
   ],
   "colaboradores": [
     {
       "nome": "Tatiane Policário Chagas",
       "slug": "tatiane-policario-chagas",
-      "acoes_comuns": 4
+      "acoes_comuns": 5
     },
     {
       "nome": "Alessandra Aguiar Vilarinho",
       "slug": "alessandra-aguiar-vilarinho",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
       "acoes_comuns": 3
     },
     {
@@ -178,8 +205,8 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 2
     },
     {
@@ -215,11 +242,6 @@
     {
       "nome": "Éllen Oliveira Silva Neves",
       "slug": "ellen-oliveira-silva-neves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 1
     },
     {
@@ -315,6 +337,21 @@
     {
       "nome": "Vitória Maciel de Carvalho",
       "slug": "vitoria-maciel-de-carvalho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Cláudia Ribeiro de Moraes",
+      "slug": "claudia-ribeiro-de-moraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Priscila dos Santos Moreira",
+      "slug": "priscila-dos-santos-moreira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Wagner Kirmse Caldas",
+      "slug": "wagner-kirmse-caldas",
       "acoes_comuns": 1
     },
     {

@@ -23,6 +23,7 @@
       "COLABORADOR(A)",
       "CONSULTOR(A)",
       "COORDENADOR(A)",
+      "INSTRUTOR(A)",
       "MENTOR(A)",
       "ORGANIZADOR(A)",
       "ORIENTADOR(A)"
@@ -36,10 +37,10 @@
       "2025"
     ],
     "coordena": 3,
-    "equipe": 6,
+    "equipe": 7,
     "imp_coord": 10,
-    "imp_eq": 83,
-    "impacto": 93,
+    "imp_eq": 90,
+    "impacto": 100,
     "url": "api/extensionistas/adelson-pereira-do-nascimento.json"
   },
   {
@@ -76,13 +77,14 @@
     "slug": "adriana-padua-lovatte",
     "nome": "Adriana Padua Lovatte",
     "funcoes": [
-      "PROFESSOR(A)"
+      "PROFESSOR(A)",
+      "SUPERVISOR(A)"
     ],
     "anos": [
       "2018"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 28,
     "impacto": 28,
@@ -278,6 +280,7 @@
     "slug": "alessandro-bermudes-gomes",
     "nome": "Alessandro Bermudes Gomes",
     "funcoes": [
+      "COLABORADOR(A)",
       "COORDENADOR(A)",
       "COORDENADOR(A) ADJUNTO(A)",
       "ORGANIZADOR(A)"
@@ -289,10 +292,10 @@
       "2026"
     ],
     "coordena": 2,
-    "equipe": 5,
-    "imp_coord": 17,
-    "imp_eq": 442,
-    "impacto": 459,
+    "equipe": 7,
+    "imp_coord": 50,
+    "imp_eq": 443,
+    "impacto": 493,
     "url": "api/extensionistas/alessandro-bermudes-gomes.json"
   },
   {
@@ -315,13 +318,15 @@
     "slug": "alex-rossoni-junior",
     "nome": "Alex Rossoni Junior",
     "funcoes": [
+      "ALUNO(A) VOLUNTARIO",
       "EXTENSIONISTA"
     ],
     "anos": [
+      "2024",
       "2026"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 47,
     "impacto": 47,
@@ -367,14 +372,15 @@
       "PROFESSOR(A)"
     ],
     "anos": [
+      "2017",
       "2018",
       "2019"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 154,
-    "impacto": 154,
+    "imp_eq": 187,
+    "impacto": 187,
     "url": "api/extensionistas/alexia-coelho-barbosa.json"
   },
   {
@@ -442,6 +448,22 @@
     "imp_eq": 197,
     "impacto": 197,
     "url": "api/extensionistas/amanda-balestreiro-ferreira.json"
+  },
+  {
+    "slug": "amanda-ferreira-falcao",
+    "nome": "Amanda Ferreira Falcão",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2024"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/amanda-ferreira-falcao.json"
   },
   {
     "slug": "amanda-ferreira-de-souza",
@@ -512,16 +534,18 @@
     "slug": "amarildo-mendes-lemos",
     "nome": "Amarildo Mendes Lemos",
     "funcoes": [
-      "COORDENADOR(A)"
+      "COORDENADOR(A)",
+      "PROFESSOR(A)"
     ],
     "anos": [
+      "2017",
       "2019"
     ],
     "coordena": 1,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 86,
-    "imp_eq": 0,
-    "impacto": 86,
+    "imp_eq": 33,
+    "impacto": 119,
     "url": "api/extensionistas/amarildo-mendes-lemos.json"
   },
   {
@@ -571,6 +595,22 @@
     "imp_eq": 69,
     "impacto": 69,
     "url": "api/extensionistas/ana-carolina-dos-santos-rangel.json"
+  },
+  {
+    "slug": "ana-gabriella-gomes-de-almeida-ferreira",
+    "nome": "Ana Gabriella Gomes de Almeida Ferreira",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/ana-gabriella-gomes-de-almeida-ferreira.json"
   },
   {
     "slug": "ana-julia-artem-dos-santos",
@@ -641,19 +681,22 @@
     "nome": "Ana Paula Klauck",
     "funcoes": [
       "COORDENADOR(A)",
+      "ORGANIZADOR(A)",
       "PALESTRANTE",
       "PROFESSOR(A)"
     ],
     "anos": [
+      "2015",
       "2016",
+      "2017",
       "2018",
       "2021"
     ],
     "coordena": 3,
-    "equipe": 3,
+    "equipe": 5,
     "imp_coord": 1,
-    "imp_eq": 17,
-    "impacto": 18,
+    "imp_eq": 50,
+    "impacto": 51,
     "url": "api/extensionistas/ana-paula-klauck.json"
   },
   {
@@ -799,10 +842,11 @@
     ],
     "anos": [
       "2016",
-      "2018"
+      "2018",
+      "2019"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -889,6 +933,22 @@
     "url": "api/extensionistas/andre-sarmento-spalenza.json"
   },
   {
+    "slug": "andre-silva-aguiar",
+    "nome": "André Silva Aguiar",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/andre-silva-aguiar.json"
+  },
+  {
     "slug": "andre-spadetto-leao",
     "nome": "André Spadetto Leão",
     "funcoes": [
@@ -898,11 +958,27 @@
       "2016"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/andre-spadetto-leao.json"
+  },
+  {
+    "slug": "andreia-sias-rodrigues",
+    "nome": "Andréia Sias Rodrigues",
+    "funcoes": [
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/andreia-sias-rodrigues.json"
   },
   {
     "slug": "angelo-dos-santos-teixeira",
@@ -963,10 +1039,11 @@
     ],
     "anos": [
       "2016",
-      "2018"
+      "2018",
+      "2019"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
     "imp_eq": 49,
     "impacto": 49,
@@ -987,6 +1064,22 @@
     "imp_eq": 27,
     "impacto": 27,
     "url": "api/extensionistas/antonio-ricardo-alexandre-brasil.json"
+  },
+  {
+    "slug": "antonione-da-silva-mascarenhas-pinho",
+    "nome": "Antonione da Silva Mascarenhas Pinho",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/antonione-da-silva-mascarenhas-pinho.json"
   },
   {
     "slug": "anyssa-satimi-komati-andrade",
@@ -1096,13 +1189,14 @@
       "ALUNO(A) EM ATIVIDADE CURRICULAR"
     ],
     "anos": [
+      "2021",
       "2022"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 2,
-    "impacto": 2,
+    "imp_eq": 9,
+    "impacto": 9,
     "url": "api/extensionistas/arthur-delpupo-coelho.json"
   },
   {
@@ -1237,13 +1331,15 @@
     "slug": "aurelia-hubner-peixouto",
     "nome": "Aurélia Hubner Peixouto",
     "funcoes": [
+      "AVALIADOR(A)",
       "COORDENADOR(A) ADJUNTO(A)"
     ],
     "anos": [
+      "2015",
       "2016"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -1269,13 +1365,15 @@
     "slug": "beatriz-ramos-souza",
     "nome": "Beatriz Ramos Souza",
     "funcoes": [
+      "INTÉRPRETE",
       "ORGANIZADOR(A)"
     ],
     "anos": [
+      "2015",
       "2016"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -1364,6 +1462,22 @@
     "imp_eq": 11,
     "impacto": 11,
     "url": "api/extensionistas/bianca-viana-hemenelgidio.json"
+  },
+  {
+    "slug": "brayan-mazega-de-freitas-souza",
+    "nome": "Brayan Mazega de Freitas Souza",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/brayan-mazega-de-freitas-souza.json"
   },
   {
     "slug": "brayham-procopio-de-carvalho",
@@ -1466,17 +1580,37 @@
     "slug": "breno-siquara-azevedo",
     "nome": "Breno Siquara Azevedo",
     "funcoes": [
+      "COLABORADOR(A)",
+      "PROFESSOR(A)"
+    ],
+    "anos": [
+      "2016",
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 2,
+    "imp_coord": 0,
+    "imp_eq": 102,
+    "impacto": 102,
+    "url": "api/extensionistas/breno-siquara-azevedo.json"
+  },
+  {
+    "slug": "brunna-dalzini-de-oliveira",
+    "nome": "Brunna Dalzini de Oliveira",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR",
       "COLABORADOR(A)"
     ],
     "anos": [
-      "2016"
+      "2017",
+      "2021"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
-    "imp_eq": 69,
-    "impacto": 69,
-    "url": "api/extensionistas/breno-siquara-azevedo.json"
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/brunna-dalzini-de-oliveira.json"
   },
   {
     "slug": "bruno-cardoso-coutinho",
@@ -1513,6 +1647,22 @@
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/bruno-carvalho-caxias.json"
+  },
+  {
+    "slug": "bruno-lima-zattoni",
+    "nome": "Bruno Lima Zattoni",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/bruno-lima-zattoni.json"
   },
   {
     "slug": "bruno-moreira-lourenco",
@@ -1562,10 +1712,10 @@
       "2025"
     ],
     "coordena": 4,
-    "equipe": 5,
-    "imp_coord": 43,
+    "equipe": 6,
+    "imp_coord": 49,
     "imp_eq": 66,
-    "impacto": 109,
+    "impacto": 115,
     "url": "api/extensionistas/bruno-ramos-gonzaga.json"
   },
   {
@@ -1655,6 +1805,24 @@
     "url": "api/extensionistas/caicke-carvalho-pinheiro.json"
   },
   {
+    "slug": "caio-abelar-kinupp-monteiro",
+    "nome": "Caio Abelar Kinupp Monteiro",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO",
+      "COLABORADOR(A)"
+    ],
+    "anos": [
+      "2015",
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 2,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/caio-abelar-kinupp-monteiro.json"
+  },
+  {
     "slug": "caio-bastos-buteri",
     "nome": "Caio Bastos Buteri",
     "funcoes": [
@@ -1687,6 +1855,72 @@
     "imp_eq": 24,
     "impacto": 24,
     "url": "api/extensionistas/caio-cesar-oliva-coronel.json"
+  },
+  {
+    "slug": "caio-fabio-vargas-morais",
+    "nome": "Caio Fabio Vargas Morais",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/caio-fabio-vargas-morais.json"
+  },
+  {
+    "slug": "caio-lessa-simao",
+    "nome": "Caio Lessa Simão",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/caio-lessa-simao.json"
+  },
+  {
+    "slug": "camila-braga-guimaraes",
+    "nome": "Camila Braga Guimarães",
+    "funcoes": [
+      "COORDENADOR(A) ADJUNTO(A)",
+      "INSTRUTOR(A)",
+      "ORGANIZADOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 36,
+    "impacto": 36,
+    "url": "api/extensionistas/camila-braga-guimaraes.json"
+  },
+  {
+    "slug": "camila-fornaciari-volponi",
+    "nome": "Camila Fornaciari Volponi",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/camila-fornaciari-volponi.json"
   },
   {
     "slug": "camila-zacche-de-aguiar",
@@ -1818,7 +2052,7 @@
       "2019"
     ],
     "coordena": 4,
-    "equipe": 5,
+    "equipe": 7,
     "imp_coord": 0,
     "imp_eq": 14,
     "impacto": 14,
@@ -1844,13 +2078,15 @@
     "slug": "cassiano-knsch-das-neves",
     "nome": "Cassiano Knsch das Neves",
     "funcoes": [
+      "ALUNO(A) VOLUNTARIO",
       "MINISTRANTE"
     ],
     "anos": [
-      "2016"
+      "2016",
+      "2019"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 12,
     "impacto": 12,
@@ -1905,6 +2141,22 @@
     "imp_eq": 29,
     "impacto": 29,
     "url": "api/extensionistas/celeste-nascimento-souza-silva.json"
+  },
+  {
+    "slug": "celio-proliciano-maioli",
+    "nome": "Celio Proliciano Maioli",
+    "funcoes": [
+      "COMUNICADOR(A) ORAL"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/celio-proliciano-maioli.json"
   },
   {
     "slug": "celesio-jose-de-souza",
@@ -1962,13 +2214,14 @@
       "PALESTRANTE"
     ],
     "anos": [
-      "2016"
+      "2016",
+      "2017"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 83,
-    "impacto": 83,
+    "imp_eq": 110,
+    "impacto": 110,
     "url": "api/extensionistas/christian-mariani-lucas-dos-santos.json"
   },
   {
@@ -2067,6 +2320,22 @@
     "imp_eq": 64,
     "impacto": 64,
     "url": "api/extensionistas/claudia-goncalves-de-freitas.json"
+  },
+  {
+    "slug": "claudia-ribeiro-de-moraes",
+    "nome": "Cláudia Ribeiro de Moraes",
+    "funcoes": [
+      "PROFESSOR(A)"
+    ],
+    "anos": [
+      "2019"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 6,
+    "impacto": 6,
+    "url": "api/extensionistas/claudia-ribeiro-de-moraes.json"
   },
   {
     "slug": "cristian-da-silva-anterio",
@@ -2211,14 +2480,15 @@
       "PROFESSOR(A)"
     ],
     "anos": [
+      "2017",
       "2018",
       "2019"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 154,
-    "impacto": 154,
+    "imp_eq": 187,
+    "impacto": 187,
     "url": "api/extensionistas/daniella-araujo-fraga-dos-santos.json"
   },
   {
@@ -2280,14 +2550,15 @@
       "PROFESSOR(A)"
     ],
     "anos": [
+      "2017",
       "2018",
       "2019"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
-    "imp_eq": 114,
-    "impacto": 114,
+    "imp_eq": 147,
+    "impacto": 147,
     "url": "api/extensionistas/davi-aragao-ascacibas.json"
   },
   {
@@ -2375,18 +2646,36 @@
     "url": "api/extensionistas/davi-mulullo-alcantara.json"
   },
   {
+    "slug": "davi-da-silva-alvarenga",
+    "nome": "Davi da Silva Alvarenga",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2024"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/davi-da-silva-alvarenga.json"
+  },
+  {
     "slug": "david-pantaleao-vilaca",
     "nome": "David Pantaleão Vilaça",
     "funcoes": [
       "ALUNO(A) BOLSISTA",
-      "COLABORADOR(A)"
+      "COLABORADOR(A)",
+      "PALESTRANTE"
     ],
     "anos": [
       "2016",
+      "2017",
       "2019"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -2667,11 +2956,27 @@
       "2017"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 0,
-    "impacto": 0,
+    "imp_eq": 1,
+    "impacto": 1,
     "url": "api/extensionistas/dirceu-soares-junior.json"
+  },
+  {
+    "slug": "douglas-correa-nunes",
+    "nome": "Douglas Correa Nunes",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/douglas-correa-nunes.json"
   },
   {
     "slug": "douglas-de-oliveira-alkimim",
@@ -2710,19 +3015,21 @@
     "nome": "Edilson Luiz do Nascimento",
     "funcoes": [
       "AUXILIAR TÉCNICO",
+      "COLABORADOR(A)",
       "MENTOR(A)",
       "ORGANIZADOR(A)"
     ],
     "anos": [
       "2016",
+      "2017",
       "2020",
       "2026"
     ],
     "coordena": 0,
-    "equipe": 4,
+    "equipe": 5,
     "imp_coord": 0,
-    "imp_eq": 121,
-    "impacto": 121,
+    "imp_eq": 122,
+    "impacto": 122,
     "url": "api/extensionistas/edilson-luiz-do-nascimento.json"
   },
   {
@@ -2828,13 +3135,15 @@
     "slug": "eduarda-rodrigues-simoes",
     "nome": "Eduarda Rodrigues Simões",
     "funcoes": [
-      "ALUNO(A) BOLSISTA"
+      "ALUNO(A) BOLSISTA",
+      "COLABORADOR(A)"
     ],
     "anos": [
+      "2017",
       "2022"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -2971,6 +3280,22 @@
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/eduardo-silva-guimaraes.json"
+  },
+  {
+    "slug": "eduardo-sousa-lima",
+    "nome": "Eduardo Sousa Lima",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/eduardo-sousa-lima.json"
   },
   {
     "slug": "eduardo-de-jesus-buquer-da-silva",
@@ -3158,6 +3483,7 @@
     "funcoes": [
       "AUXILIAR TÉCNICO",
       "AVALIADOR(A)",
+      "COLABORADOR(A)",
       "COORDENADOR(A) ADJUNTO(A)",
       "INSTRUTOR(A)",
       "MENTOR(A)",
@@ -3171,10 +3497,10 @@
       "2020"
     ],
     "coordena": 3,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 157,
-    "imp_eq": 159,
-    "impacto": 316,
+    "imp_eq": 187,
+    "impacto": 344,
     "url": "api/extensionistas/elizangela-campos-da-rosa-broetto.json"
   },
   {
@@ -3229,14 +3555,16 @@
     "slug": "elton-siqueira-moura",
     "nome": "Elton Siqueira Moura",
     "funcoes": [
-      "COORDENADOR(A)"
+      "COORDENADOR(A)",
+      "MENTOR(A)"
     ],
     "anos": [
+      "2015",
       "2017",
       "2018"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -3279,13 +3607,15 @@
     "nome": "Emanuel Rampinelli Gloria",
     "funcoes": [
       "AUTOR(A)",
+      "COLABORADOR(A)",
       "INSTRUTOR(A)"
     ],
     "anos": [
+      "2017",
       "2020"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 8,
     "impacto": 8,
@@ -3297,6 +3627,7 @@
     "funcoes": [
       "AVALIADOR(A)",
       "COLABORADOR(A)",
+      "INSTRUTOR(A)",
       "MEMBRO DE COMITÊ GESTOR"
     ],
     "anos": [
@@ -3305,10 +3636,10 @@
       "2024"
     ],
     "coordena": 1,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 0,
-    "impacto": 0,
+    "imp_eq": 27,
+    "impacto": 27,
     "url": "api/extensionistas/emerson-atilio-birchler.json"
   },
   {
@@ -3344,19 +3675,21 @@
     ],
     "anos": [
       "2014",
+      "2015",
       "2016",
       "2017",
       "2018",
+      "2019",
       "2020",
       "2021",
       "2025",
       "2026"
     ],
     "coordena": 6,
-    "equipe": 12,
-    "imp_coord": 297,
-    "imp_eq": 176,
-    "impacto": 473,
+    "equipe": 16,
+    "imp_coord": 344,
+    "imp_eq": 190,
+    "impacto": 534,
     "url": "api/extensionistas/emmanuel-marques-silva.json"
   },
   {
@@ -3511,9 +3844,26 @@
     "url": "api/extensionistas/erivania-oliveira-da-silva-gerhardt.json"
   },
   {
+    "slug": "erley-crevelin-valentim",
+    "nome": "Erley Crevelin Valentim",
+    "funcoes": [
+      "INSTRUTOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 12,
+    "impacto": 12,
+    "url": "api/extensionistas/erley-crevelin-valentim.json"
+  },
+  {
     "slug": "ernani-leite-ribeiro-filho",
     "nome": "Ernani Leite Ribeiro Filho",
     "funcoes": [
+      "AVALIADOR(A)",
       "COLABORADOR(A)",
       "ORGANIZADOR(A)",
       "PROFESSOR(A)"
@@ -3524,7 +3874,7 @@
       "2018"
     ],
     "coordena": 0,
-    "equipe": 4,
+    "equipe": 5,
     "imp_coord": 0,
     "imp_eq": 50,
     "impacto": 50,
@@ -3550,16 +3900,18 @@
     "slug": "estacio-righette-pereira",
     "nome": "Estácio Righette Pereira",
     "funcoes": [
+      "ALUNO(A) VOLUNTARIO",
       "EXPOSITOR(A)"
     ],
     "anos": [
+      "2017",
       "2018"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
-    "imp_eq": 9,
-    "impacto": 9,
+    "imp_eq": 17,
+    "impacto": 17,
     "url": "api/extensionistas/estacio-righette-pereira.json"
   },
   {
@@ -3756,11 +4108,27 @@
       "2022"
     ],
     "coordena": 6,
-    "equipe": 12,
-    "imp_coord": 36,
-    "imp_eq": 37,
-    "impacto": 73,
+    "equipe": 16,
+    "imp_coord": 45,
+    "imp_eq": 38,
+    "impacto": 83,
     "url": "api/extensionistas/felipe-frechiani-de-oliveira.json"
+  },
+  {
+    "slug": "fellipe-pesente",
+    "nome": "Fellipe Pesente",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/fellipe-pesente.json"
   },
   {
     "slug": "fernanda-aparecida-dias-de-freitas",
@@ -3917,6 +4285,7 @@
     "nome": "Flávio Barcelos Braz da Silva",
     "funcoes": [
       "COLABORADOR(A)",
+      "INSTRUTOR(A)",
       "MEMBRO DE COMITÊ GESTOR",
       "ORIENTADOR(A)",
       "PALESTRANTE"
@@ -3927,10 +4296,10 @@
       "2018"
     ],
     "coordena": 0,
-    "equipe": 4,
+    "equipe": 5,
     "imp_coord": 0,
-    "imp_eq": 65,
-    "impacto": 65,
+    "imp_eq": 81,
+    "impacto": 81,
     "url": "api/extensionistas/flavio-barcelos-braz-da-silva.json"
   },
   {
@@ -3974,16 +4343,18 @@
     "slug": "flavio-lopes-da-silva",
     "nome": "Flávio Lopes da Silva",
     "funcoes": [
-      "COLABORADOR(A)"
+      "COLABORADOR(A)",
+      "COORDENADOR(A) ADJUNTO(A)"
     ],
     "anos": [
-      "2016"
+      "2016",
+      "2019"
     ],
     "coordena": 1,
-    "equipe": 1,
+    "equipe": 4,
     "imp_coord": 0,
-    "imp_eq": 0,
-    "impacto": 0,
+    "imp_eq": 53,
+    "impacto": 53,
     "url": "api/extensionistas/flavio-lopes-da-silva.json"
   },
   {
@@ -4007,9 +4378,11 @@
     "nome": "Francisco José Casarim Rapchan",
     "funcoes": [
       "COORDENADOR(A)",
+      "COORDENADOR(A) ADJUNTO(A)",
       "INSTRUTOR(A)",
       "MEMBRO DE COMITÊ GESTOR",
-      "MENTOR(A)"
+      "MENTOR(A)",
+      "PROFESSOR(A)"
     ],
     "anos": [
       "2017",
@@ -4019,10 +4392,10 @@
       "2025"
     ],
     "coordena": 4,
-    "equipe": 4,
-    "imp_coord": 126,
-    "imp_eq": 16,
-    "impacto": 142,
+    "equipe": 6,
+    "imp_coord": 278,
+    "imp_eq": 25,
+    "impacto": 303,
     "url": "api/extensionistas/francisco-jose-casarim-rapchan.json"
   },
   {
@@ -4040,6 +4413,22 @@
     "imp_eq": 197,
     "impacto": 197,
     "url": "api/extensionistas/francisco-leal-alves.json"
+  },
+  {
+    "slug": "francisco-petronio-alencar-de-medeiros",
+    "nome": "Francisco Petronio Alencar de Medeiros",
+    "funcoes": [
+      "INSTRUTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/francisco-petronio-alencar-de-medeiros.json"
   },
   {
     "slug": "francisco-xavier-pereira-neto",
@@ -4104,6 +4493,22 @@
     "imp_eq": 24,
     "impacto": 24,
     "url": "api/extensionistas/gabriel-dias-brito.json"
+  },
+  {
+    "slug": "gabriel-goncalves-da-costa",
+    "nome": "Gabriel Gonçalves da Costa",
+    "funcoes": [
+      "ALUNO(A) BOLSISTA"
+    ],
+    "anos": [
+      "2018"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 1,
+    "impacto": 1,
+    "url": "api/extensionistas/gabriel-goncalves-da-costa.json"
   },
   {
     "slug": "gabriel-lopes-ribeiro-da-costa",
@@ -4262,13 +4667,16 @@
     "nome": "Gabrielle Azevedo Barros da Cunha Duda",
     "funcoes": [
       "ALUNO(A) BOLSISTA",
-      "ALUNO(A) VOLUNTARIO"
+      "ALUNO(A) VOLUNTARIO",
+      "COLABORADOR(A)",
+      "ORGANIZADOR(A)"
     ],
     "anos": [
+      "2017",
       "2020"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 27,
     "impacto": 27,
@@ -4287,11 +4695,12 @@
     ],
     "anos": [
       "2016",
+      "2017",
       "2019",
       "2020"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
     "imp_eq": 15,
     "impacto": 15,
@@ -4312,6 +4721,22 @@
     "imp_eq": 197,
     "impacto": 197,
     "url": "api/extensionistas/gelba-malta-cardoso.json"
+  },
+  {
+    "slug": "george-matheus-santos-oliveira",
+    "nome": "George Matheus Santos Oliveira",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/george-matheus-santos-oliveira.json"
   },
   {
     "slug": "geovane-de-araujo-ceolin",
@@ -4384,6 +4809,7 @@
     "slug": "gilmar-luiz-vassoler",
     "nome": "Gilmar Luiz Vassoler",
     "funcoes": [
+      "AVALIADOR(A)",
       "COLABORADOR(A)",
       "COORDENADOR(A) ADJUNTO(A)",
       "MEMBRO DE COMITÊ GESTOR",
@@ -4395,10 +4821,10 @@
       "2018"
     ],
     "coordena": 1,
-    "equipe": 3,
-    "imp_coord": 0,
-    "imp_eq": 0,
-    "impacto": 0,
+    "equipe": 4,
+    "imp_coord": 366,
+    "imp_eq": 15,
+    "impacto": 381,
     "url": "api/extensionistas/gilmar-luiz-vassoler.json"
   },
   {
@@ -4423,18 +4849,20 @@
     "nome": "Giordana dos Santos Sperandio",
     "funcoes": [
       "COORDENADOR(A)",
+      "MINISTRANTE",
       "ORIENTADOR(A)",
       "PROFESSOR(A)"
     ],
     "anos": [
+      "2017",
       "2018",
       "2020"
     ],
     "coordena": 2,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 36,
-    "imp_eq": 20,
-    "impacto": 56,
+    "imp_eq": 53,
+    "impacto": 89,
     "url": "api/extensionistas/giordana-dos-santos-sperandio.json"
   },
   {
@@ -4442,6 +4870,7 @@
     "nome": "Giovani Zanetti Neto",
     "funcoes": [
       "AUXILIAR TÉCNICO",
+      "COLABORADOR(A)",
       "INSTRUTOR(A)",
       "ORIENTADOR(A)"
     ],
@@ -4450,10 +4879,10 @@
       "2017"
     ],
     "coordena": 1,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 25,
-    "imp_eq": 29,
-    "impacto": 54,
+    "imp_eq": 30,
+    "impacto": 55,
     "url": "api/extensionistas/giovani-zanetti-neto.json"
   },
   {
@@ -4786,6 +5215,22 @@
     "url": "api/extensionistas/hanna-leticia-s-de-jesus.json"
   },
   {
+    "slug": "hanna-tatila-de-sousa",
+    "nome": "Hanna Tátila de Sousa",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/hanna-tatila-de-sousa.json"
+  },
+  {
     "slug": "harian-adami-chagas-radaelli",
     "nome": "Harian Adami Chagas Radaelli",
     "funcoes": [
@@ -4821,6 +5266,7 @@
     "slug": "helen-franca-medeiros",
     "nome": "Helen França Medeiros",
     "funcoes": [
+      "ALUNO(A) BOLSISTA",
       "ALUNO(A) VOLUNTARIO",
       "EXPOSITOR(A)",
       "ORGANIZADOR(A)",
@@ -4828,15 +5274,32 @@
     ],
     "anos": [
       "2016",
+      "2018",
       "2019",
       "2020"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
     "imp_eq": 20,
     "impacto": 20,
     "url": "api/extensionistas/helen-franca-medeiros.json"
+  },
+  {
+    "slug": "heremita-brasileiro-lira",
+    "nome": "Heremita Brasileiro Lira",
+    "funcoes": [
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/heremita-brasileiro-lira.json"
   },
   {
     "slug": "herian-louzada-ferreira-barbosa",
@@ -4871,6 +5334,22 @@
     "imp_eq": 276,
     "impacto": 276,
     "url": "api/extensionistas/herlane-de-souza-dos-santos.json"
+  },
+  {
+    "slug": "higor-martins-rebello",
+    "nome": "Higor Martins Rebello",
+    "funcoes": [
+      "COLABORADOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/higor-martins-rebello.json"
   },
   {
     "slug": "hilario-seibel-junior",
@@ -4949,14 +5428,31 @@
       "INSTRUTOR(A)"
     ],
     "anos": [
-      "2016"
+      "2016",
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 2,
+    "imp_coord": 0,
+    "imp_eq": 30,
+    "impacto": 30,
+    "url": "api/extensionistas/humberto-henrique-ramos-brotto.json"
+  },
+  {
+    "slug": "ian-drumond-duarte",
+    "nome": "Ian Drumond Duarte",
+    "funcoes": [
+      "PROFESSOR(A)"
+    ],
+    "anos": [
+      "2017"
     ],
     "coordena": 0,
     "equipe": 1,
     "imp_coord": 0,
-    "imp_eq": 15,
-    "impacto": 15,
-    "url": "api/extensionistas/humberto-henrique-ramos-brotto.json"
+    "imp_eq": 33,
+    "impacto": 33,
+    "url": "api/extensionistas/ian-drumond-duarte.json"
   },
   {
     "slug": "icaro-duarte-gavazza-lima",
@@ -4995,6 +5491,22 @@
     "imp_eq": 1,
     "impacto": 1,
     "url": "api/extensionistas/icaro-gandine-fialho-weiler.json"
+  },
+  {
+    "slug": "ieda-zannoti",
+    "nome": "Ieda Zannoti",
+    "funcoes": [
+      "ORGANIZADOR(A)"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/ieda-zannoti.json"
   },
   {
     "slug": "igor-cellia-bonomo",
@@ -5083,13 +5595,16 @@
     "slug": "irisson-junio-maximo-borges",
     "nome": "Irisson Junio Máximo Borges",
     "funcoes": [
+      "ALUNO(A) BOLSISTA",
+      "ALUNO(A) VOLUNTARIO",
       "MINISTRANTE"
     ],
     "anos": [
-      "2016"
+      "2016",
+      "2019"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 12,
     "impacto": 12,
@@ -5184,13 +5699,15 @@
     "slug": "isabella-sampaio-martins-dos-santos",
     "nome": "Isabella Sampaio Martins dos Santos",
     "funcoes": [
+      "ALUNO(A) BOLSISTA",
       "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
+      "2021",
       "2022"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 2,
     "impacto": 2,
@@ -5286,10 +5803,11 @@
       "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
+      "2015",
       "2016"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -5362,6 +5880,22 @@
     "url": "api/extensionistas/janaina-de-medeiros-freitas.json"
   },
   {
+    "slug": "jaqueline-carlos",
+    "nome": "Jaqueline Carlos",
+    "funcoes": [
+      "INSTRUTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/jaqueline-carlos.json"
+  },
+  {
     "slug": "jean-michel-pereira-de-queiroz",
     "nome": "Jean Michel Pereira de Queiroz",
     "funcoes": [
@@ -5404,18 +5938,20 @@
     "slug": "jefferson-ribeiro-de-lima",
     "nome": "Jefferson Ribeiro de Lima",
     "funcoes": [
+      "COLABORADOR(A)",
       "COORDENADOR(A)",
       "ORGANIZADOR(A)"
     ],
     "anos": [
+      "2017",
       "2020",
       "2026"
     ],
     "coordena": 1,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
-    "imp_eq": 135,
-    "impacto": 135,
+    "imp_eq": 136,
+    "impacto": 136,
     "url": "api/extensionistas/jefferson-ribeiro-de-lima.json"
   },
   {
@@ -5457,10 +5993,11 @@
       "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
+      "2015",
       "2016"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -5579,6 +6116,22 @@
     "url": "api/extensionistas/jhonatan-fonseca-de-lima.json"
   },
   {
+    "slug": "joao-pedro-garcia-pereira",
+    "nome": "Joao Pedro Garcia Pereira",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/joao-pedro-garcia-pereira.json"
+  },
+  {
     "slug": "joaquim-oliveira-vieira",
     "nome": "Joaquim Oliveira Vieira",
     "funcoes": [
@@ -5604,13 +6157,14 @@
     ],
     "anos": [
       "2016",
+      "2018",
       "2019"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 0,
-    "impacto": 0,
+    "imp_eq": 1,
+    "impacto": 1,
     "url": "api/extensionistas/joel-will-belmiro.json"
   },
   {
@@ -5780,6 +6334,38 @@
     "url": "api/extensionistas/jose-geraldo-das-neves-orlandi.json"
   },
   {
+    "slug": "jose-guilherme-silva-de-lima",
+    "nome": "José Guilherme Silva de Lima",
+    "funcoes": [
+      "COLABORADOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/jose-guilherme-silva-de-lima.json"
+  },
+  {
+    "slug": "jose-inacio-serafini",
+    "nome": "José Inácio Serafini",
+    "funcoes": [
+      "AVALIADOR(A)"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/jose-inacio-serafini.json"
+  },
+  {
     "slug": "jose-martins-de-oliveira-junior",
     "nome": "José Martins de Oliveira Junior",
     "funcoes": [
@@ -5812,6 +6398,38 @@
     "url": "api/extensionistas/jose-otavio-de-souza-lessa.json"
   },
   {
+    "slug": "jose-wlamir-barreto-soares",
+    "nome": "José Wlamir Barreto Soares",
+    "funcoes": [
+      "INSTRUTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/jose-wlamir-barreto-soares.json"
+  },
+  {
+    "slug": "jose-de-irigon-de-irigon",
+    "nome": "José de Irigon de Irigon",
+    "funcoes": [
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/jose-de-irigon-de-irigon.json"
+  },
+  {
     "slug": "joao-antonio-campos-panceri",
     "nome": "João Antonio Campos Panceri",
     "funcoes": [
@@ -5831,19 +6449,37 @@
     "slug": "joao-augusto-casagrande-da-silva",
     "nome": "João Augusto Casagrande da Silva",
     "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR",
       "ALUNO(A) VOLUNTARIO",
       "APOIO TÉCNICO"
     ],
     "anos": [
       "2018",
-      "2020"
+      "2020",
+      "2021"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 37,
-    "impacto": 37,
+    "imp_eq": 44,
+    "impacto": 44,
     "url": "api/extensionistas/joao-augusto-casagrande-da-silva.json"
+  },
+  {
+    "slug": "joao-carlos-pandolfi-santana",
+    "nome": "João Carlos Pandolfi Santana",
+    "funcoes": [
+      "PALESTRANTE"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/joao-carlos-pandolfi-santana.json"
   },
   {
     "slug": "joao-lucas-fonseca-da-silva-lima",
@@ -5860,6 +6496,22 @@
     "imp_eq": 197,
     "impacto": 197,
     "url": "api/extensionistas/joao-lucas-fonseca-da-silva-lima.json"
+  },
+  {
+    "slug": "joao-paulo-lebarck-pizzaia",
+    "nome": "João Paulo Lebarck Pizzaia",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/joao-paulo-lebarck-pizzaia.json"
   },
   {
     "slug": "joao-paulo-schaffel-bremenkamp",
@@ -5908,6 +6560,22 @@
     "imp_eq": 69,
     "impacto": 69,
     "url": "api/extensionistas/joao-pedro-quirino-filho.json"
+  },
+  {
+    "slug": "joao-pedro-ribeiro-silva",
+    "nome": "João Pedro Ribeiro Silva",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2024"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/joao-pedro-ribeiro-silva.json"
   },
   {
     "slug": "joao-pedro-spinasse-viana",
@@ -6092,13 +6760,15 @@
     "slug": "joao-vitor-zanchetta-corres",
     "nome": "João Vitor Zanchetta Corres",
     "funcoes": [
-      "COLABORADOR(A)"
+      "COLABORADOR(A)",
+      "INTÉRPRETE"
     ],
     "anos": [
+      "2015",
       "2016"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 69,
     "impacto": 69,
@@ -6178,13 +6848,15 @@
     "slug": "juliana-duarte-acerbi",
     "nome": "Juliana Duarte Acerbi",
     "funcoes": [
+      "INTÉRPRETE",
       "ORGANIZADOR(A)"
     ],
     "anos": [
+      "2015",
       "2016"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -6256,6 +6928,22 @@
     "url": "api/extensionistas/juliana-rohsner-vianna-toniati.json"
   },
   {
+    "slug": "juliana-yuri-kanezaki-de-souza",
+    "nome": "Juliana Yuri Kanezaki de Souza",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/juliana-yuri-kanezaki-de-souza.json"
+  },
+  {
     "slug": "juliano-antonio-da-silveira",
     "nome": "Juliano Antônio da Silveira",
     "funcoes": [
@@ -6276,13 +6964,15 @@
     "slug": "julio-cesar-da-silva",
     "nome": "Julio Cesar da Silva",
     "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR",
       "INSTRUTOR(A)"
     ],
     "anos": [
-      "2020"
+      "2020",
+      "2021"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 29,
     "impacto": 29,
@@ -6356,13 +7046,15 @@
     "slug": "jessika-de-oliveira-ferreira",
     "nome": "Jéssika de Oliveira Ferreira",
     "funcoes": [
+      "ALUNO(A) BOLSISTA",
       "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
+      "2021",
       "2022"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 11,
     "impacto": 11,
@@ -6468,13 +7160,15 @@
     "slug": "kamila-maria-vieira-pralon",
     "nome": "Kamila Maria Vieira Pralon",
     "funcoes": [
+      "INTÉRPRETE",
       "ORGANIZADOR(A)"
     ],
     "anos": [
+      "2015",
       "2016"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 69,
     "impacto": 69,
@@ -6520,10 +7214,10 @@
       "2024"
     ],
     "coordena": 0,
-    "equipe": 6,
+    "equipe": 7,
     "imp_coord": 0,
-    "imp_eq": 257,
-    "impacto": 257,
+    "imp_eq": 285,
+    "impacto": 285,
     "url": "api/extensionistas/karin-satie-komati.json"
   },
   {
@@ -6594,6 +7288,22 @@
     "url": "api/extensionistas/kaua-alexandre-bernardes.json"
   },
   {
+    "slug": "kellen-moura-ferreira",
+    "nome": "Kellen Moura Ferreira",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/kellen-moura-ferreira.json"
+  },
+  {
     "slug": "kelly-assis-de-souza-gazolli",
     "nome": "Kelly Assis de Souza Gazolli",
     "funcoes": [
@@ -6609,6 +7319,22 @@
     "imp_eq": 61,
     "impacto": 61,
     "url": "api/extensionistas/kelly-assis-de-souza-gazolli.json"
+  },
+  {
+    "slug": "ketter-zuchi-caliari-miranda",
+    "nome": "Ketter Zuchi Caliari Miranda",
+    "funcoes": [
+      "PALESTRANTE"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/ketter-zuchi-caliari-miranda.json"
   },
   {
     "slug": "kevin-gomes-matos",
@@ -6678,16 +7404,20 @@
     "slug": "laisa-bernabe-do-carmo",
     "nome": "Laisa Bernabe do Carmo",
     "funcoes": [
-      "PALESTRANTE"
+      "COORDENADOR(A) ADJUNTO(A)",
+      "MENTOR(A)",
+      "PALESTRANTE",
+      "PROFESSOR(A)"
     ],
     "anos": [
+      "2021",
       "2023"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
-    "imp_eq": 45,
-    "impacto": 45,
+    "imp_eq": 197,
+    "impacto": 197,
     "url": "api/extensionistas/laisa-bernabe-do-carmo.json"
   },
   {
@@ -6715,10 +7445,11 @@
       "INSTRUTOR(A)"
     ],
     "anos": [
-      "2020"
+      "2020",
+      "2024"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -6776,16 +7507,19 @@
     "slug": "larissa-batista-rangel",
     "nome": "Larissa Batista Rangel",
     "funcoes": [
+      "ALUNO(A) BOLSISTA",
       "ALUNO(A) EM ATIVIDADE CURRICULAR",
       "ALUNO(A) VOLUNTARIO",
       "COLABORADOR(A)"
     ],
     "anos": [
       "2020",
-      "2022"
+      "2021",
+      "2022",
+      "2024"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 5,
     "imp_coord": 0,
     "imp_eq": 4,
     "impacto": 4,
@@ -6976,16 +7710,18 @@
     "nome": "Leonardo Azevedo Scardua",
     "funcoes": [
       "AUXILIAR TÉCNICO",
+      "COLABORADOR(A)",
       "ORIENTADOR(A)"
     ],
     "anos": [
-      "2016"
+      "2016",
+      "2017"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 18,
-    "impacto": 18,
+    "imp_eq": 19,
+    "impacto": 19,
     "url": "api/extensionistas/leonardo-azevedo-scardua.json"
   },
   {
@@ -7103,6 +7839,22 @@
     "url": "api/extensionistas/leticia-comissario-da-silva.json"
   },
   {
+    "slug": "leticia-schulthais-senna",
+    "nome": "Leticia Schulthais Senna",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/leticia-schulthais-senna.json"
+  },
+  {
     "slug": "ligia-aparecida-guedes",
     "nome": "Ligia Aparecida Guedes",
     "funcoes": [
@@ -7186,6 +7938,22 @@
     "url": "api/extensionistas/lorenzzo-gabriel-ramos-doelinger-oliveira.json"
   },
   {
+    "slug": "lorhan-de-souza",
+    "nome": "Lorhan de Souza",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/lorhan-de-souza.json"
+  },
+  {
     "slug": "luan-bottoni-do-carmo-oliveira",
     "nome": "Luan Bottoni do Carmo Oliveira",
     "funcoes": [
@@ -7200,6 +7968,38 @@
     "imp_eq": 197,
     "impacto": 197,
     "url": "api/extensionistas/luan-bottoni-do-carmo-oliveira.json"
+  },
+  {
+    "slug": "luana-santos-lemos",
+    "nome": "Luana Santos Lemos",
+    "funcoes": [
+      "COORDENADOR(A) ADJUNTO(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 33,
+    "impacto": 33,
+    "url": "api/extensionistas/luana-santos-lemos.json"
+  },
+  {
+    "slug": "lucas-almeida-de-oliveira",
+    "nome": "Lucas Almeida de Oliveira",
+    "funcoes": [
+      "ALUNO(A) BOLSISTA"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/lucas-almeida-de-oliveira.json"
   },
   {
     "slug": "lucas-caetano-possatti",
@@ -7264,11 +8064,12 @@
     ],
     "anos": [
       "2016",
+      "2018",
       "2019",
       "2020"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
     "imp_eq": 15,
     "impacto": 15,
@@ -7289,6 +8090,22 @@
     "imp_eq": 11,
     "impacto": 11,
     "url": "api/extensionistas/lucas-leonardo-nobrega-dos-santos.json"
+  },
+  {
+    "slug": "lucas-lorenzon-de-aragao",
+    "nome": "Lucas Lorenzon de Aragão",
+    "funcoes": [
+      "AVALIADOR(A)"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/lucas-lorenzon-de-aragao.json"
   },
   {
     "slug": "lucas-machado-santos",
@@ -7356,6 +8173,22 @@
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/lucas-tejada-fabres.json"
+  },
+  {
+    "slug": "lucas-velten-henker",
+    "nome": "Lucas Velten Henker",
+    "funcoes": [
+      "ALUNO(A) BOLSISTA"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 8,
+    "impacto": 8,
+    "url": "api/extensionistas/lucas-velten-henker.json"
   },
   {
     "slug": "lucas-vieira-da-silva",
@@ -7447,17 +8280,21 @@
     "funcoes": [
       "AVALIADOR(A)",
       "COLABORADOR(A)",
-      "MEMBRO DE COMITÊ GESTOR"
+      "COORDENADOR(A) ADJUNTO(A)",
+      "INSTRUTOR(A)",
+      "MEMBRO DE COMITÊ GESTOR",
+      "ORGANIZADOR(A)"
     ],
     "anos": [
       "2016",
+      "2017",
       "2024"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
-    "imp_eq": 144,
-    "impacto": 144,
+    "imp_eq": 171,
+    "impacto": 171,
     "url": "api/extensionistas/luis-henrique-rosado-torres.json"
   },
   {
@@ -7672,6 +8509,38 @@
     "url": "api/extensionistas/luiza-broseghini-pin.json"
   },
   {
+    "slug": "luiza-de-alencar",
+    "nome": "Luiza de Alencar",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/luiza-de-alencar.json"
+  },
+  {
+    "slug": "lukese-rosa-menegussi",
+    "nome": "Lukese Rosa Menegussi",
+    "funcoes": [
+      "INSTRUTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/lukese-rosa-menegussi.json"
+  },
+  {
     "slug": "luma-tavares-lopes-de-souza",
     "nome": "Luma Tavares Lopes de Souza",
     "funcoes": [
@@ -7728,15 +8597,18 @@
     "slug": "magno-macedo-de-oliveira",
     "nome": "Magno Macedo de Oliveira",
     "funcoes": [
+      "ALUNO(A) BOLSISTA",
       "ALUNO(A) VOLUNTARIO",
       "ORGANIZADOR(A)",
       "PALESTRANTE"
     ],
     "anos": [
-      "2016"
+      "2016",
+      "2017",
+      "2018"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 4,
     "imp_coord": 0,
     "imp_eq": 15,
     "impacto": 15,
@@ -7830,6 +8702,22 @@
     "imp_eq": 7,
     "impacto": 7,
     "url": "api/extensionistas/marcelo-victor-ferreira-barbosa.json"
+  },
+  {
+    "slug": "marcio-bender-machado",
+    "nome": "Marcio Bender Machado",
+    "funcoes": [
+      "INSTRUTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/marcio-bender-machado.json"
   },
   {
     "slug": "marcio-moneque-rosa",
@@ -7990,6 +8878,7 @@
     "funcoes": [
       "AVALIADOR(A)",
       "COLABORADOR(A)",
+      "COORDENADOR(A) ADJUNTO(A)",
       "MEMBRO DE COMITÊ GESTOR"
     ],
     "anos": [
@@ -8000,10 +8889,10 @@
       "2025"
     ],
     "coordena": 0,
-    "equipe": 5,
+    "equipe": 6,
     "imp_coord": 0,
-    "imp_eq": 0,
-    "impacto": 0,
+    "imp_eq": 15,
+    "impacto": 15,
     "url": "api/extensionistas/marcos-simao-guimaraes.json"
   },
   {
@@ -8027,17 +8916,35 @@
     "slug": "marcos-vinicius-forecchi-accioly",
     "nome": "Marcos Vinícius Forecchi Accioly",
     "funcoes": [
-      "COLABORADOR(A)"
+      "COLABORADOR(A)",
+      "MENTOR(A)"
     ],
     "anos": [
+      "2015",
       "2016"
+    ],
+    "coordena": 0,
+    "equipe": 2,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/marcos-vinicius-forecchi-accioly.json"
+  },
+  {
+    "slug": "marcos-vinicius-souza-dos-santos",
+    "nome": "Marcos Vinícius Souza dos Santos",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
     ],
     "coordena": 0,
     "equipe": 1,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
-    "url": "api/extensionistas/marcos-vinicius-forecchi-accioly.json"
+    "url": "api/extensionistas/marcos-vinicius-souza-dos-santos.json"
   },
   {
     "slug": "marcus-romano-salles-bernardes-de-souza",
@@ -8063,10 +8970,11 @@
       "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
-      "2022"
+      "2022",
+      "2024"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 5,
     "impacto": 5,
@@ -8238,13 +9146,15 @@
     "slug": "maria-luiza-guimaraes-silva",
     "nome": "Maria Luiza Guimaraes Silva",
     "funcoes": [
-      "ALUNO(A) BOLSISTA"
+      "ALUNO(A) BOLSISTA",
+      "INTÉRPRETE"
     ],
     "anos": [
+      "2015",
       "2018"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -8389,10 +9299,11 @@
       "MINISTRANTE"
     ],
     "anos": [
-      "2016"
+      "2016",
+      "2019"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 12,
     "impacto": 12,
@@ -8465,6 +9376,22 @@
     "imp_eq": 94,
     "impacto": 94,
     "url": "api/extensionistas/mateus-conrad-barcelos-da-costa.json"
+  },
+  {
+    "slug": "mateus-damaceno-schineider",
+    "nome": "Mateus Damaceno Schineider",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/mateus-damaceno-schineider.json"
   },
   {
     "slug": "mateus-lannes-cunha",
@@ -8555,13 +9482,15 @@
     "slug": "matheus-butter-dias",
     "nome": "Matheus Butter Dias",
     "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR",
       "COLABORADOR(A)"
     ],
     "anos": [
-      "2020"
+      "2020",
+      "2021"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 118,
     "impacto": 118,
@@ -8752,6 +9681,39 @@
     "url": "api/extensionistas/matheus-veker-camatta-santana-de-brito.json"
   },
   {
+    "slug": "matheus-xavier-melotti",
+    "nome": "Matheus Xavier Melotti",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/matheus-xavier-melotti.json"
+  },
+  {
+    "slug": "matheus-de-souza-pereira-de-oliveira",
+    "nome": "Matheus de Souza Pereira de Oliveira",
+    "funcoes": [
+      "ALUNO(A) BOLSISTA"
+    ],
+    "anos": [
+      "2019",
+      "2022"
+    ],
+    "coordena": 0,
+    "equipe": 2,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/matheus-de-souza-pereira-de-oliveira.json"
+  },
+  {
     "slug": "matielo-pereira-lopes",
     "nome": "Matielo Pereira Lopes",
     "funcoes": [
@@ -8798,6 +9760,22 @@
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/maxwell-eduardo-monteiro.json"
+  },
+  {
+    "slug": "mayannara-trindade-carvalho",
+    "nome": "Mayannara Trindade Carvalho",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/mayannara-trindade-carvalho.json"
   },
   {
     "slug": "maycon-pequeno-silva",
@@ -8965,27 +9943,45 @@
     "url": "api/extensionistas/mirleni-de-jesus.json"
   },
   {
+    "slug": "mizael-fernandes-de-oliveira",
+    "nome": "Mizael Fernandes de Oliveira",
+    "funcoes": [
+      "COORDENADOR(A) ADJUNTO(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 33,
+    "impacto": 33,
+    "url": "api/extensionistas/mizael-fernandes-de-oliveira.json"
+  },
+  {
     "slug": "moises-savedra-omena",
     "nome": "Moisés Savedra Omena",
     "funcoes": [
       "COLABORADOR(A)",
       "COORDENADOR(A)",
       "COORDENADOR(A) ADJUNTO(A)",
+      "MENTOR(A)",
       "ORGANIZADOR(A)"
     ],
     "anos": [
       "2015",
       "2016",
+      "2017",
       "2018",
       "2019",
       "2020",
       "2022"
     ],
     "coordena": 10,
-    "equipe": 12,
-    "imp_coord": 35,
-    "imp_eq": 39,
-    "impacto": 74,
+    "equipe": 17,
+    "imp_coord": 42,
+    "imp_eq": 40,
+    "impacto": 82,
     "url": "api/extensionistas/moises-savedra-omena.json"
   },
   {
@@ -8996,14 +9992,15 @@
       "PROFESSOR(A)"
     ],
     "anos": [
+      "2017",
       "2018",
       "2019"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
-    "imp_eq": 188,
-    "impacto": 188,
+    "imp_eq": 221,
+    "impacto": 221,
     "url": "api/extensionistas/murilo-andrade-carvalho.json"
   },
   {
@@ -9053,6 +10050,22 @@
     "imp_eq": 11,
     "impacto": 11,
     "url": "api/extensionistas/mario-cesar-cunha-fialho.json"
+  },
+  {
+    "slug": "nadja-da-nobrega-rodrigues",
+    "nome": "Nadja da Nóbrega Rodrigues",
+    "funcoes": [
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/nadja-da-nobrega-rodrigues.json"
   },
   {
     "slug": "natan-paschoal-cypriano",
@@ -9306,6 +10319,22 @@
     "url": "api/extensionistas/patricia-maria-bortolon.json"
   },
   {
+    "slug": "paula-felipe-schlemper-de-oliveira",
+    "nome": "Paula Felipe Schlemper de Oliveira",
+    "funcoes": [
+      "INSTRUTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/paula-felipe-schlemper-de-oliveira.json"
+  },
+  {
     "slug": "paulo-antonio-de-souza-junior",
     "nome": "Paulo Antonio de Souza Junior",
     "funcoes": [
@@ -9342,6 +10371,38 @@
     "url": "api/extensionistas/paulo-cezar-camargo-guedes.json"
   },
   {
+    "slug": "paulo-ditarso-maciel-junior",
+    "nome": "Paulo Ditarso Maciel Junior",
+    "funcoes": [
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/paulo-ditarso-maciel-junior.json"
+  },
+  {
+    "slug": "paulo-gabriel-mello-mota",
+    "nome": "Paulo Gabriel Mello Mota",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/paulo-gabriel-mello-mota.json"
+  },
+  {
     "slug": "paulo-henrique-freitas-de-souza",
     "nome": "Paulo Henrique Freitas de Souza",
     "funcoes": [
@@ -9372,6 +10433,22 @@
     "imp_eq": 69,
     "impacto": 69,
     "url": "api/extensionistas/paulo-jose-de-almeida-barbosa.json"
+  },
+  {
+    "slug": "paulo-ricardo-pereira-gomes",
+    "nome": "Paulo Ricardo Pereira Gomes",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/paulo-ricardo-pereira-gomes.json"
   },
   {
     "slug": "paulo-ricardo-viana-ferreira",
@@ -9416,20 +10493,38 @@
       "COLABORADOR(A)",
       "COORDENADOR(A)",
       "COORDENADOR(A) ADJUNTO(A)",
-      "INSTRUTOR(A)"
+      "INSTRUTOR(A)",
+      "SUPERVISOR(A)"
     ],
     "anos": [
+      "2015",
       "2016",
       "2018",
       "2019",
       "2023"
     ],
     "coordena": 3,
-    "equipe": 7,
-    "imp_coord": 86,
+    "equipe": 12,
+    "imp_coord": 139,
     "imp_eq": 16,
-    "impacto": 102,
+    "impacto": 155,
     "url": "api/extensionistas/paulo-sergio-dos-santos-junior.json"
+  },
+  {
+    "slug": "paulo-vitor-callegari-dalvi",
+    "nome": "Paulo Vitor Callegari Dalvi",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2024"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/paulo-vitor-callegari-dalvi.json"
   },
   {
     "slug": "pedro-aguiar-alves",
@@ -9528,6 +10623,23 @@
     "url": "api/extensionistas/pedro-luiz-augusto-rosa.json"
   },
   {
+    "slug": "pedro-mathias-nakibar",
+    "nome": "Pedro Mathias Nakibar",
+    "funcoes": [
+      "ORGANIZADOR(A)",
+      "PALESTRANTE"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/pedro-mathias-nakibar.json"
+  },
+  {
     "slug": "pedro-santana-prates",
     "nome": "Pedro Santana Prates",
     "funcoes": [
@@ -9576,6 +10688,22 @@
     "url": "api/extensionistas/phillipe-alcantara-fonseca-lopes.json"
   },
   {
+    "slug": "priscila-dos-santos-moreira",
+    "nome": "Priscila dos Santos Moreira",
+    "funcoes": [
+      "PROFESSOR(A)"
+    ],
+    "anos": [
+      "2019"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 6,
+    "impacto": 6,
+    "url": "api/extensionistas/priscila-dos-santos-moreira.json"
+  },
+  {
     "slug": "pamella-victoria-bitencourt-novais-dos-santos",
     "nome": "Pâmella Victória Bitencourt Novais dos Santos",
     "funcoes": [
@@ -9612,15 +10740,17 @@
     "nome": "Rafael Afonso dos Anjos",
     "funcoes": [
       "ALUNO(A) BOLSISTA",
+      "COLABORADOR(A)",
       "EXPOSITOR(A)",
       "PALESTRANTE"
     ],
     "anos": [
       "2016",
+      "2017",
       "2018"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -9692,6 +10822,38 @@
     "url": "api/extensionistas/rafael-pratti-dettmann.json"
   },
   {
+    "slug": "rafael-rabello-de-carvalho-guzzo",
+    "nome": "Rafael Rabello de Carvalho Guzzo",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/rafael-rabello-de-carvalho-guzzo.json"
+  },
+  {
+    "slug": "rafael-vieira-motta",
+    "nome": "Rafael Vieira Motta",
+    "funcoes": [
+      "PALESTRANTE"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/rafael-vieira-motta.json"
+  },
+  {
     "slug": "rafael-de-almeida-viana-gusmao",
     "nome": "Rafael de Almeida Viana Gusmão",
     "funcoes": [
@@ -9728,6 +10890,22 @@
     "url": "api/extensionistas/rafaela-amorim-pessin.json"
   },
   {
+    "slug": "rafaela-elisa-maurin-benedicto",
+    "nome": "Rafaela Elisa Maurin Benedicto",
+    "funcoes": [
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/rafaela-elisa-maurin-benedicto.json"
+  },
+  {
     "slug": "rafaela-guedes-de-souza",
     "nome": "Rafaela Guedes de Souza",
     "funcoes": [
@@ -9758,6 +10936,22 @@
     "imp_eq": 32,
     "impacto": 32,
     "url": "api/extensionistas/raiane-reinhoz.json"
+  },
+  {
+    "slug": "ramon-kazushi-cossual-sakurada",
+    "nome": "Ramon Kazushi Cossual Sakurada",
+    "funcoes": [
+      "COLABORADOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/ramon-kazushi-cossual-sakurada.json"
   },
   {
     "slug": "ramyson-de-araujo-nascimento",
@@ -10018,6 +11212,22 @@
     "url": "api/extensionistas/renata-carneiro-sousa.json"
   },
   {
+    "slug": "renata-co-e-gomes",
+    "nome": "Renata Có e Gomes",
+    "funcoes": [
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/renata-co-e-gomes.json"
+  },
+  {
     "slug": "renata-imaculada-de-oliveira-teixeira",
     "nome": "Renata Imaculada de Oliveira Teixeira",
     "funcoes": [
@@ -10065,6 +11275,22 @@
     "imp_eq": 20,
     "impacto": 20,
     "url": "api/extensionistas/renato-eugenio-da-mota.json"
+  },
+  {
+    "slug": "renato-marques-teixeira-ferreira",
+    "nome": "Renato Marques Teixeira Ferreira",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/renato-marques-teixeira-ferreira.json"
   },
   {
     "slug": "renato-tannure-rotta-de-almeida",
@@ -10182,7 +11408,9 @@
     ],
     "anos": [
       "2016",
+      "2017",
       "2018",
+      "2019",
       "2020",
       "2021",
       "2023",
@@ -10190,11 +11418,27 @@
       "2025"
     ],
     "coordena": 4,
-    "equipe": 12,
-    "imp_coord": 210,
-    "imp_eq": 268,
-    "impacto": 478,
+    "equipe": 15,
+    "imp_coord": 211,
+    "imp_eq": 275,
+    "impacto": 486,
     "url": "api/extensionistas/richard-junior-manuel-godinez-tello.json"
+  },
+  {
+    "slug": "richard-lucas-pereira-nunes",
+    "nome": "Richard Lucas Pereira Nunes",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2024"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/richard-lucas-pereira-nunes.json"
   },
   {
     "slug": "ridley-francis-miranda-amorim",
@@ -10264,6 +11508,38 @@
     "url": "api/extensionistas/rodolfo-luiz-de-oliveira.json"
   },
   {
+    "slug": "rodolpho-da-cruz-rangel",
+    "nome": "Rodolpho da Cruz Rangel",
+    "funcoes": [
+      "INSTRUTOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 27,
+    "impacto": 27,
+    "url": "api/extensionistas/rodolpho-da-cruz-rangel.json"
+  },
+  {
+    "slug": "rodrigo-couto-rodrigues",
+    "nome": "Rodrigo Couto Rodrigues",
+    "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+    ],
+    "anos": [
+      "2021"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 7,
+    "impacto": 7,
+    "url": "api/extensionistas/rodrigo-couto-rodrigues.json"
+  },
+  {
     "slug": "rodrigo-fernandes-calhau",
     "nome": "Rodrigo Fernandes Calhau",
     "funcoes": [
@@ -10279,17 +11555,34 @@
     "anos": [
       "2015",
       "2016",
+      "2017",
       "2018",
       "2020",
       "2021",
       "2022"
     ],
     "coordena": 3,
-    "equipe": 7,
+    "equipe": 9,
     "imp_coord": 0,
-    "imp_eq": 40,
-    "impacto": 40,
+    "imp_eq": 67,
+    "impacto": 67,
     "url": "api/extensionistas/rodrigo-fernandes-calhau.json"
+  },
+  {
+    "slug": "rodrigo-lampier-dos-santos",
+    "nome": "Rodrigo Lampier dos Santos",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/rodrigo-lampier-dos-santos.json"
   },
   {
     "slug": "roger-leonardo-coimbra-silva",
@@ -10344,10 +11637,10 @@
       "2026"
     ],
     "coordena": 1,
-    "equipe": 4,
+    "equipe": 5,
     "imp_coord": 932,
-    "imp_eq": 100,
-    "impacto": 1032,
+    "imp_eq": 128,
+    "impacto": 1060,
     "url": "api/extensionistas/ronaldo-aparecida-marques.json"
   },
   {
@@ -10480,6 +11773,22 @@
     "url": "api/extensionistas/ryan-costa-rodrigues-de-oliveira.json"
   },
   {
+    "slug": "ryan-lima-pecanha",
+    "nome": "Ryan Lima Peçanha",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2024"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/ryan-lima-pecanha.json"
+  },
+  {
     "slug": "samara-cristina-zupeli-babilon",
     "nome": "Samara Cristina Zupeli Babilon",
     "funcoes": [
@@ -10535,10 +11844,11 @@
       "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
-      "2022"
+      "2022",
+      "2024"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 1,
     "impacto": 1,
@@ -10559,6 +11869,24 @@
     "imp_eq": 27,
     "impacto": 27,
     "url": "api/extensionistas/samuel-da-silva-jose.json"
+  },
+  {
+    "slug": "sandro-de-freitas-nascimento",
+    "nome": "Sandro de Freitas Nascimento",
+    "funcoes": [
+      "INSTRUTOR(A)",
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2015",
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 2,
+    "imp_coord": 0,
+    "imp_eq": 15,
+    "impacto": 15,
+    "url": "api/extensionistas/sandro-de-freitas-nascimento.json"
   },
   {
     "slug": "sara-carolina-napoleao-pimenta",
@@ -10597,6 +11925,22 @@
     "url": "api/extensionistas/sarah-silva-ferreira.json"
   },
   {
+    "slug": "serenna-ferrari-lima",
+    "nome": "Serenna Ferrari Lima",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2019"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/serenna-ferrari-lima.json"
+  },
+  {
     "slug": "sergio-nery-simoes",
     "nome": "Sergio Nery Simões",
     "funcoes": [
@@ -10607,10 +11951,11 @@
     ],
     "anos": [
       "2016",
+      "2018",
       "2020"
     ],
     "coordena": 1,
-    "equipe": 4,
+    "equipe": 5,
     "imp_coord": 1,
     "imp_eq": 0,
     "impacto": 1,
@@ -10633,6 +11978,22 @@
     "imp_eq": 11,
     "impacto": 11,
     "url": "api/extensionistas/shayane-teixeira-da-cruz.json"
+  },
+  {
+    "slug": "sillas-ribeiro-ataide",
+    "nome": "Sillas Ribeiro Ataide",
+    "funcoes": [
+      "PROFESSOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 33,
+    "impacto": 33,
+    "url": "api/extensionistas/sillas-ribeiro-ataide.json"
   },
   {
     "slug": "simone-miranda-dos-santos",
@@ -10822,10 +12183,11 @@
     ],
     "anos": [
       "2016",
+      "2017",
       "2019"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
     "imp_eq": 1,
     "impacto": 1,
@@ -10848,10 +12210,10 @@
       "2026"
     ],
     "coordena": 7,
-    "equipe": 6,
+    "equipe": 7,
     "imp_coord": 1000,
-    "imp_eq": 45,
-    "impacto": 1045,
+    "imp_eq": 51,
+    "impacto": 1051,
     "url": "api/extensionistas/tatiane-policario-chagas.json"
   },
   {
@@ -10901,6 +12263,38 @@
     "imp_eq": 47,
     "impacto": 47,
     "url": "api/extensionistas/thalison-vinicius-euzebio-ribeiro.json"
+  },
+  {
+    "slug": "thamiris-ramos-oliveira",
+    "nome": "Thamiris Ramos Oliveira",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/thamiris-ramos-oliveira.json"
+  },
+  {
+    "slug": "thanner-soares-silva",
+    "nome": "Thanner Soares Silva",
+    "funcoes": [
+      "ALUNO(A) VOLUNTARIO"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/thanner-soares-silva.json"
   },
   {
     "slug": "thais-pedruzzi-do-nascimento",
@@ -10961,10 +12355,11 @@
       "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
-      "2022"
+      "2022",
+      "2024"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 2,
     "impacto": 2,
@@ -11031,7 +12426,7 @@
       "2024"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
     "imp_eq": 112,
     "impacto": 112,
@@ -11045,14 +12440,15 @@
       "PROFESSOR(A)"
     ],
     "anos": [
+      "2017",
       "2018",
       "2019"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 154,
-    "impacto": 154,
+    "imp_eq": 187,
+    "impacto": 187,
     "url": "api/extensionistas/thiago-machado-oliveira.json"
   },
   {
@@ -11104,6 +12500,39 @@
     "url": "api/extensionistas/thiago-viguini-de-carvalho.json"
   },
   {
+    "slug": "thiago-da-costa-freitas",
+    "nome": "Thiago da Costa Freitas",
+    "funcoes": [
+      "COLABORADOR(A)",
+      "ORGANIZADOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/thiago-da-costa-freitas.json"
+  },
+  {
+    "slug": "tiago-ribeiro-santos",
+    "nome": "Tiago Ribeiro Santos",
+    "funcoes": [
+      "PALESTRANTE"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/tiago-ribeiro-santos.json"
+  },
+  {
     "slug": "tiago-da-silva-comerio",
     "nome": "Tiago da Silva Comério",
     "funcoes": [
@@ -11118,6 +12547,22 @@
     "imp_eq": 10,
     "impacto": 10,
     "url": "api/extensionistas/tiago-da-silva-comerio.json"
+  },
+  {
+    "slug": "timoteo-de-rezende-potin",
+    "nome": "Timoteo de Rezende Potin",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/timoteo-de-rezende-potin.json"
   },
   {
     "slug": "ursula-dart-bottrel-do-nascimento",
@@ -11165,10 +12610,10 @@
       "2020"
     ],
     "coordena": 0,
-    "equipe": 2,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 0,
-    "impacto": 0,
+    "imp_eq": 9,
+    "impacto": 9,
     "url": "api/extensionistas/valeria-gabriel-estanislau.json"
   },
   {
@@ -11202,6 +12647,22 @@
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/vantuil-manoel-thebas.json"
+  },
+  {
+    "slug": "veronica-maia-viana-marcial",
+    "nome": "Veronica Maia Viana Marcial",
+    "funcoes": [
+      "INTÉRPRETE"
+    ],
+    "anos": [
+      "2015"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/veronica-maia-viana-marcial.json"
   },
   {
     "slug": "victor-campelo-do-nascimento",
@@ -11319,6 +12780,22 @@
     "url": "api/extensionistas/vinicius-freitas-rocha.json"
   },
   {
+    "slug": "vinicius-kruger-da-costa",
+    "nome": "Vinicius Kruger da Costa",
+    "funcoes": [
+      "MENTOR(A)"
+    ],
+    "anos": [
+      "2016"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 53,
+    "impacto": 53,
+    "url": "api/extensionistas/vinicius-kruger-da-costa.json"
+  },
+  {
     "slug": "vinicius-prata-lima",
     "nome": "Vinicius Prata Lima",
     "funcoes": [
@@ -11338,29 +12815,35 @@
     "slug": "vinicius-da-hora-corte",
     "nome": "Vinicius da Hora Corte",
     "funcoes": [
-      "ALUNO(A) BOLSISTA"
+      "ALUNO(A) BOLSISTA",
+      "ALUNO(A) EM ATIVIDADE CURRICULAR",
+      "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
-      "2019"
+      "2019",
+      "2021",
+      "2024"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 3,
     "imp_coord": 0,
-    "imp_eq": 0,
-    "impacto": 0,
+    "imp_eq": 7,
+    "impacto": 7,
     "url": "api/extensionistas/vinicius-da-hora-corte.json"
   },
   {
     "slug": "vinicius-gomes-caetano",
     "nome": "Vinícius Gomes Caetano",
     "funcoes": [
+      "ALUNO(A) EM ATIVIDADE CURRICULAR",
       "ALUNO(A) VOLUNTARIO"
     ],
     "anos": [
-      "2020"
+      "2020",
+      "2021"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 14,
     "impacto": 14,
@@ -11448,6 +12931,22 @@
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/vitor-siqueira-da-silva.json"
+  },
+  {
+    "slug": "vitor-soares-salzman",
+    "nome": "Vitor Soares Salzman",
+    "funcoes": [
+      "COLABORADOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/vitor-soares-salzman.json"
   },
   {
     "slug": "vitor-do-nascimento-ramos",
@@ -11556,18 +13055,20 @@
     "funcoes": [
       "COLABORADOR(A)",
       "COORDENADOR(A)",
-      "ORIENTADOR(A)"
+      "ORIENTADOR(A)",
+      "PROFESSOR(A)"
     ],
     "anos": [
       "2016",
       "2018",
+      "2019",
       "2020"
     ],
     "coordena": 0,
-    "equipe": 4,
+    "equipe": 5,
     "imp_coord": 0,
-    "imp_eq": 313,
-    "impacto": 313,
+    "imp_eq": 319,
+    "impacto": 319,
     "url": "api/extensionistas/wagner-kirmse-caldas.json"
   },
   {
@@ -11630,13 +13131,15 @@
     "slug": "walber-antonio-ramos-beltrame",
     "nome": "Walber Antonio Ramos Beltrame",
     "funcoes": [
-      "COORDENADOR(A) ADJUNTO(A)"
+      "COORDENADOR(A) ADJUNTO(A)",
+      "MENTOR(A)"
     ],
     "anos": [
+      "2015",
       "2016"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
     "imp_eq": 0,
     "impacto": 0,
@@ -11789,6 +13292,22 @@
     "url": "api/extensionistas/yan-dheimi-gomes-weise.json"
   },
   {
+    "slug": "yasmim-da-silva-nunes",
+    "nome": "Yasmim da Silva Nunes",
+    "funcoes": [
+      "COLABORADOR(A)"
+    ],
+    "anos": [
+      "2017"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 0,
+    "impacto": 0,
+    "url": "api/extensionistas/yasmim-da-silva-nunes.json"
+  },
+  {
     "slug": "yasmin-soares-cavatti",
     "nome": "Yasmin Soares Cavatti",
     "funcoes": [
@@ -11812,18 +13331,20 @@
     "nome": "Éllen Oliveira Silva Neves",
     "funcoes": [
       "ALUNO(A) BOLSISTA",
+      "ALUNO(A) EM ATIVIDADE CURRICULAR",
       "ALUNO(A) VOLUNTARIO",
       "MONITOR(A)"
     ],
     "anos": [
       "2018",
+      "2021",
       "2022"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
-    "imp_eq": 35,
-    "impacto": 35,
+    "imp_eq": 42,
+    "impacto": 42,
     "url": "api/extensionistas/ellen-oliveira-silva-neves.json"
   },
   {

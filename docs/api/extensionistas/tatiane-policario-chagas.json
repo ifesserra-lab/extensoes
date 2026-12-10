@@ -97,6 +97,17 @@
       ]
     },
     {
+      "acao_id": "2773",
+      "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "tipo": "Curso",
+      "ano": "2019",
+      "n": 13,
+      "pub": 6,
+      "funcoes": [
+        "PROFESSOR(A)"
+      ]
+    },
+    {
       "acao_id": "4209",
       "titulo": "ELETRICISTA INSTALADOR PREDIAL DE BAIXA TENSÃO",
       "tipo": "Curso",
@@ -157,6 +168,13 @@
       "pub": 5
     },
     {
+      "ano": "2019",
+      "atividade_id": "9562",
+      "acao_id": "2773",
+      "atividade": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+      "pub": 6
+    },
+    {
       "ano": "2022",
       "atividade_id": "14474",
       "acao_id": "4209",
@@ -165,17 +183,17 @@
     },
     {
       "ano": "2023",
-      "atividade_id": "20470",
-      "acao_id": "4820",
-      "atividade": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
-      "pub": 20
-    },
-    {
-      "ano": "2023",
       "atividade_id": "17244",
       "acao_id": "4820",
       "atividade": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
       "pub": 42
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "20470",
+      "acao_id": "4820",
+      "atividade": "Mulheres Mil – Eletricista Instalador Predial em Baixa Tensão",
+      "pub": 20
     },
     {
       "ano": "2025",
@@ -193,8 +211,8 @@
     }
   ],
   "imp_coord": 1000,
-  "imp_eq": 45,
-  "impacto": 1045,
+  "imp_eq": 51,
+  "impacto": 1051,
   "temas": [
     {
       "tema": "Mulheres e inclusão",
@@ -205,6 +223,10 @@
       "n": 2
     },
     {
+      "tema": "Escola e formação de professores",
+      "n": 1
+    },
+    {
       "tema": "Empreendedorismo e incubação",
       "n": 1
     }
@@ -213,7 +235,7 @@
     {
       "nome": "Bruno Ramos Gonzaga",
       "slug": "bruno-ramos-gonzaga",
-      "acoes_comuns": 4
+      "acoes_comuns": 5
     },
     {
       "nome": "Fidelis Zanetti de Castro",
@@ -221,14 +243,19 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Marcos Paulo Kohler Caldas",
-      "slug": "marcos-paulo-kohler-caldas",
+      "nome": "Wagner Kirmse Caldas",
+      "slug": "wagner-kirmse-caldas",
       "acoes_comuns": 3
     },
     {
-      "nome": "Wagner Kirmse Caldas",
-      "slug": "wagner-kirmse-caldas",
-      "acoes_comuns": 2
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Marcos Paulo Kohler Caldas",
+      "slug": "marcos-paulo-kohler-caldas",
+      "acoes_comuns": 3
     },
     {
       "nome": "Ana Rúbia Ramos Vicente",
@@ -241,8 +268,8 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
+      "nome": "Richard Junior Manuel Godinez Tello",
+      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 2
     },
     {
@@ -278,11 +305,6 @@
     {
       "nome": "Éllen Oliveira Silva Neves",
       "slug": "ellen-oliveira-silva-neves",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Richard Junior Manuel Godinez Tello",
-      "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 1
     },
     {
@@ -423,6 +445,16 @@
     {
       "nome": "Vitória Maciel de Carvalho",
       "slug": "vitoria-maciel-de-carvalho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Cláudia Ribeiro de Moraes",
+      "slug": "claudia-ribeiro-de-moraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Priscila dos Santos Moreira",
+      "slug": "priscila-dos-santos-moreira",
       "acoes_comuns": 1
     },
     {

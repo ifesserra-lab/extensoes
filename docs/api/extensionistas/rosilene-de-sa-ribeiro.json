@@ -99,16 +99,9 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "9599",
+      "atividade_id": "6232",
       "acao_id": "2021",
-      "atividade": "Palestra: Biocombustíveis na Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 57
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "9601",
-      "acao_id": "2021",
-      "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
+      "atividade": "Física ao Alcance de Todos",
       "pub": 0
     },
     {
@@ -120,10 +113,24 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "7750",
+      "atividade_id": "9594",
       "acao_id": "2021",
-      "atividade": "Trabalho de Iniciação Científica",
-      "pub": 0
+      "atividade": "Palestra: Mulheres na Ciência durante a Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 49
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9599",
+      "acao_id": "2021",
+      "atividade": "Palestra: Biocombustíveis na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 57
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9600",
+      "acao_id": "2021",
+      "atividade": "Palestra: Energia Fotovoltaica na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 47
     },
     {
       "ano": "2018",
@@ -134,27 +141,6 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "6522",
-      "acao_id": "2021",
-      "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
-      "pub": 30
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "6232",
-      "acao_id": "2021",
-      "atividade": "Física ao Alcance de Todos",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "9594",
-      "acao_id": "2021",
-      "atividade": "Palestra: Mulheres na Ciência durante a Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 49
-    },
-    {
-      "ano": "2018",
       "atividade_id": "9596",
       "acao_id": "2021",
       "atividade": "Minicurso: Ideias para brincar: Programando com Arduino e Raspberry Pi na Semana Nacional de Ciência e Tecnologia 2019",
@@ -162,10 +148,24 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "9600",
+      "atividade_id": "7750",
       "acao_id": "2021",
-      "atividade": "Palestra: Energia Fotovoltaica na Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 47
+      "atividade": "Trabalho de Iniciação Científica",
+      "pub": 0
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9601",
+      "acao_id": "2021",
+      "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 0
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "6522",
+      "acao_id": "2021",
+      "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
+      "pub": 30
     },
     {
       "ano": "2020",
@@ -183,17 +183,17 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "13271",
-      "acao_id": "3768",
-      "atividade": "Física ao Alcance de Todos",
-      "pub": 3
-    },
-    {
-      "ano": "2022",
       "atividade_id": "17383",
       "acao_id": "3768",
       "atividade": "Inciciação Científica",
       "pub": 0
+    },
+    {
+      "ano": "2022",
+      "atividade_id": "13271",
+      "acao_id": "3768",
+      "atividade": "Física ao Alcance de Todos",
+      "pub": 3
     }
   ],
   "imp_coord": 238,

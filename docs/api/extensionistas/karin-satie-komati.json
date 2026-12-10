@@ -38,6 +38,18 @@
       ]
     },
     {
+      "acao_id": "1261",
+      "titulo": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
+      "tipo": "Curso",
+      "ano": "2017",
+      "n": 84,
+      "pub": 36,
+      "funcoes": [
+        "COLABORADOR(A)",
+        "INSTRUTOR(A)"
+      ]
+    },
+    {
       "acao_id": "3140",
       "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
       "tipo": "Programa",
@@ -103,20 +115,6 @@
   "atividades": [
     {
       "ano": "2017",
-      "atividade_id": "3048",
-      "acao_id": "1116",
-      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
-      "pub": 0
-    },
-    {
-      "ano": "2017",
-      "atividade_id": "3045",
-      "acao_id": "1116",
-      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
-      "pub": 0
-    },
-    {
-      "ano": "2017",
       "atividade_id": "3047",
       "acao_id": "1116",
       "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
@@ -138,10 +136,45 @@
     },
     {
       "ano": "2017",
+      "atividade_id": "3048",
+      "acao_id": "1116",
+      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
+      "pub": 0
+    },
+    {
+      "ano": "2017",
       "atividade_id": "3046",
       "acao_id": "1116",
       "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
+    },
+    {
+      "ano": "2017",
+      "atividade_id": "3045",
+      "acao_id": "1116",
+      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
+      "pub": 0
+    },
+    {
+      "ano": "2017",
+      "atividade_id": "4818",
+      "acao_id": "1261",
+      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
+      "pub": 12
+    },
+    {
+      "ano": "2017",
+      "atividade_id": "3353",
+      "acao_id": "1261",
+      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
+      "pub": 15
+    },
+    {
+      "ano": "2017",
+      "atividade_id": "4502",
+      "acao_id": "1261",
+      "atividade": "Seminário de Apresentação dos Empreendimentos",
+      "pub": 1
     },
     {
       "ano": "2020",
@@ -159,37 +192,9 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "22290",
-      "acao_id": "3140",
-      "atividade": "Ideathon do XXII Simpósio Brasileiro de Sistemas de Informação SBSI 2026",
-      "pub": 27
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "21062",
-      "acao_id": "3140",
-      "atividade": "Equipe de organização do SCAI 2025",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "16071",
-      "acao_id": "3140",
-      "atividade": "I Semana do Estágio e Emprego IFES Campus Serra",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
       "atividade_id": "19127",
       "acao_id": "3140",
       "atividade": "17th Brazilian Symposium on Bioinformatics",
-      "pub": 0
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "22288",
-      "acao_id": "3140",
-      "atividade": "Maratona de Programação 2026",
       "pub": 0
     },
     {
@@ -208,9 +213,37 @@
     },
     {
       "ano": "2020",
+      "atividade_id": "21062",
+      "acao_id": "3140",
+      "atividade": "Equipe de organização do SCAI 2025",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
       "atividade_id": "21063",
       "acao_id": "3140",
       "atividade": "Equipe de organização da Maratona de Programação 2025",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "22290",
+      "acao_id": "3140",
+      "atividade": "Ideathon do XXII Simpósio Brasileiro de Sistemas de Informação SBSI 2026",
+      "pub": 27
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "16071",
+      "acao_id": "3140",
+      "atividade": "I Semana do Estágio e Emprego IFES Campus Serra",
+      "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "22288",
+      "acao_id": "3140",
+      "atividade": "Maratona de Programação 2026",
       "pub": 0
     },
     {
@@ -236,13 +269,6 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "1523",
-      "acao_id": "708",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
-      "pub": 14
-    },
-    {
-      "ano": "2016",
       "atividade_id": "1524",
       "acao_id": "708",
       "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
@@ -250,10 +276,10 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "3213",
-      "acao_id": "912",
-      "atividade": "Banca de Apresentação do Trabalho Final de Curso do aluno Renahn Pazini Marim",
-      "pub": 0
+      "atividade_id": "1523",
+      "acao_id": "708",
+      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
+      "pub": 14
     },
     {
       "ano": "2016",
@@ -261,15 +287,22 @@
       "acao_id": "912",
       "atividade": "Banca de Apresentação do Trabalho Final de Curso do aluno Carlos de Melo Batista",
       "pub": 0
+    },
+    {
+      "ano": "2016",
+      "atividade_id": "3213",
+      "acao_id": "912",
+      "atividade": "Banca de Apresentação do Trabalho Final de Curso do aluno Renahn Pazini Marim",
+      "pub": 0
     }
   ],
   "imp_coord": 0,
-  "imp_eq": 257,
-  "impacto": 257,
+  "imp_eq": 285,
+  "impacto": 285,
   "temas": [
     {
       "tema": "Empreendedorismo e incubação",
-      "n": 3
+      "n": 4
     },
     {
       "tema": "Robótica e cultura maker",
@@ -280,26 +313,51 @@
     {
       "nome": "Emmanuel Marques Silva",
       "slug": "emmanuel-marques-silva",
-      "acoes_comuns": 4
+      "acoes_comuns": 5
     },
     {
       "nome": "Richard Junior Manuel Godinez Tello",
       "slug": "richard-junior-manuel-godinez-tello",
-      "acoes_comuns": 4
+      "acoes_comuns": 5
     },
     {
       "nome": "Marcos Simão Guimarães",
       "slug": "marcos-simao-guimaraes",
-      "acoes_comuns": 3
+      "acoes_comuns": 4
     },
     {
       "nome": "Ronaldo Aparecida Marques",
       "slug": "ronaldo-aparecida-marques",
-      "acoes_comuns": 3
+      "acoes_comuns": 4
     },
     {
       "nome": "Flávio Barcelos Braz da Silva",
       "slug": "flavio-barcelos-braz-da-silva",
+      "acoes_comuns": 4
+    },
+    {
+      "nome": "Felipe Frechiani de Oliveira",
+      "slug": "felipe-frechiani-de-oliveira",
+      "acoes_comuns": 4
+    },
+    {
+      "nome": "Elizangela Campos da Rosa Broetto",
+      "slug": "elizangela-campos-da-rosa-broetto",
+      "acoes_comuns": 4
+    },
+    {
+      "nome": "Luis Henrique Rosado Torres",
+      "slug": "luis-henrique-rosado-torres",
+      "acoes_comuns": 4
+    },
+    {
+      "nome": "Francisco José Casarim Rapchan",
+      "slug": "francisco-jose-casarim-rapchan",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Emerson Atílio Birchler",
+      "slug": "emerson-atilio-birchler",
       "acoes_comuns": 3
     },
     {
@@ -313,13 +371,18 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Felipe Frechiani de Oliveira",
-      "slug": "felipe-frechiani-de-oliveira",
+      "nome": "Valéria Gabriel Estanislau",
+      "slug": "valeria-gabriel-estanislau",
       "acoes_comuns": 3
     },
     {
-      "nome": "Elizangela Campos da Rosa Broetto",
-      "slug": "elizangela-campos-da-rosa-broetto",
+      "nome": "Leonardo Azevedo Scardua",
+      "slug": "leonardo-azevedo-scardua",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Edilson Luiz do Nascimento",
+      "slug": "edilson-luiz-do-nascimento",
       "acoes_comuns": 3
     },
     {
@@ -328,23 +391,8 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Luis Henrique Rosado Torres",
-      "slug": "luis-henrique-rosado-torres",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Francisco José Casarim Rapchan",
-      "slug": "francisco-jose-casarim-rapchan",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Giovani de Oliveira Silva Jr",
       "slug": "giovani-de-oliveira-silva-jr",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Emerson Atílio Birchler",
-      "slug": "emerson-atilio-birchler",
       "acoes_comuns": 2
     },
     {
@@ -358,13 +406,43 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Dirceu Soares Júnior",
+      "slug": "dirceu-soares-junior",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Gilmar Luiz Vassoler",
+      "slug": "gilmar-luiz-vassoler",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Renata Carneiro Sousa",
       "slug": "renata-carneiro-sousa",
       "acoes_comuns": 2
     },
     {
-      "nome": "Valéria Gabriel Estanislau",
-      "slug": "valeria-gabriel-estanislau",
+      "nome": "Humberto Henrique Ramos Brotto",
+      "slug": "humberto-henrique-ramos-brotto",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Christian Mariani Lucas dos Santos",
+      "slug": "christian-mariani-lucas-dos-santos",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Rodrigo Fernandes Calhau",
+      "slug": "rodrigo-fernandes-calhau",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Jefferson Ribeiro de Lima",
+      "slug": "jefferson-ribeiro-de-lima",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Giovani Zanetti Neto",
+      "slug": "giovani-zanetti-neto",
       "acoes_comuns": 2
     },
     {
@@ -383,11 +461,6 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Edilson Luiz do Nascimento",
-      "slug": "edilson-luiz-do-nascimento",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Gabriel Tozatto Zago",
       "slug": "gabriel-tozatto-zago",
       "acoes_comuns": 2
@@ -395,11 +468,6 @@
     {
       "nome": "Ícaro Lessa Secchin",
       "slug": "icaro-lessa-secchin",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Leonardo Azevedo Scardua",
-      "slug": "leonardo-azevedo-scardua",
       "acoes_comuns": 2
     },
     {
@@ -453,16 +521,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Dirceu Soares Júnior",
-      "slug": "dirceu-soares-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Gilmar Luiz Vassoler",
-      "slug": "gilmar-luiz-vassoler",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Roberto Inhance",
       "slug": "roberto-inhance",
       "acoes_comuns": 1
@@ -500,6 +558,36 @@
     {
       "nome": "Daniel Arrais",
       "slug": "daniel-arrais",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Camila Braga Guimarães",
+      "slug": "camila-braga-guimaraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rodolpho da Cruz Rangel",
+      "slug": "rodolpho-da-cruz-rangel",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Sandro de Freitas Nascimento",
+      "slug": "sandro-de-freitas-nascimento",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Alessandro Bermudes Gomes",
+      "slug": "alessandro-bermudes-gomes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Moisés Savedra Omena",
+      "slug": "moises-savedra-omena",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Erley Crevelin Valentim",
+      "slug": "erley-crevelin-valentim",
       "acoes_comuns": 1
     },
     {
@@ -1243,11 +1331,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Jefferson Ribeiro de Lima",
-      "slug": "jefferson-ribeiro-de-lima",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Yan Dheimi Gomes Weise",
       "slug": "yan-dheimi-gomes-weise",
       "acoes_comuns": 1
@@ -1523,23 +1606,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Giovani Zanetti Neto",
-      "slug": "giovani-zanetti-neto",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Aguinaldo Barata",
       "slug": "aguinaldo-barata",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Christian Mariani Lucas dos Santos",
-      "slug": "christian-mariani-lucas-dos-santos",
       "acoes_comuns": 1
     },
     {
@@ -1550,11 +1618,6 @@
     {
       "nome": "Paulo Sérgio dos Santos Júnior",
       "slug": "paulo-sergio-dos-santos-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Humberto Henrique Ramos Brotto",
-      "slug": "humberto-henrique-ramos-brotto",
       "acoes_comuns": 1
     }
   ]

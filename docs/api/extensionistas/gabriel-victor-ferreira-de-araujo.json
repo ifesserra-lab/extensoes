@@ -72,16 +72,9 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "11184",
+      "atividade_id": "11192",
       "acao_id": "3140",
-      "atividade": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-      "pub": 2
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "11199",
-      "acao_id": "3140",
-      "atividade": "Desenvolvimento de Materiais e Objetos de Aprendizagem para o LAMPEX",
+      "atividade": "Desenvolvimento de uma Sistemática para Agendamento do Atendimento à Comunidade no LAMPEX",
       "pub": 0
     },
     {
@@ -93,9 +86,16 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "11192",
+      "atividade_id": "11184",
       "acao_id": "3140",
-      "atividade": "Desenvolvimento de uma Sistemática para Agendamento do Atendimento à Comunidade no LAMPEX",
+      "atividade": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+      "pub": 2
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "11199",
+      "acao_id": "3140",
+      "atividade": "Desenvolvimento de Materiais e Objetos de Aprendizagem para o LAMPEX",
       "pub": 0
     }
   ],

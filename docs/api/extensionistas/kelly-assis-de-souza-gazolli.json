@@ -27,9 +27,9 @@
   "atividades": [
     {
       "ano": "2020",
-      "atividade_id": "22295",
+      "atividade_id": "22297",
       "acao_id": "3140",
-      "atividade": "Atendimentos Personalizados e Monitorias de Extensão Tecnológica - área de Programação e Desenvolvimento",
+      "atividade": "Atendimentos Personalizados e Monitorias de Extensão Tecnológica - área de Lógica e Raciocínio Computacional",
       "pub": 17
     },
     {
@@ -41,9 +41,9 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "22297",
+      "atividade_id": "22295",
       "acao_id": "3140",
-      "atividade": "Atendimentos Personalizados e Monitorias de Extensão Tecnológica - área de Lógica e Raciocínio Computacional",
+      "atividade": "Atendimentos Personalizados e Monitorias de Extensão Tecnológica - área de Programação e Desenvolvimento",
       "pub": 17
     }
   ],
