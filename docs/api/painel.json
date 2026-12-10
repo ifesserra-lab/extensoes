@@ -1938,7 +1938,47 @@
       ]
     ]
   },
-  "formados": null,
+  "formados": {
+    "total_formados": 306,
+    "em_ext_publico": 168,
+    "em_ext_equipe": 108,
+    "em_ext_qualquer": 190,
+    "pct_qualquer": 62.091503267973856,
+    "participou_dist": [
+      [
+        "Participou da Extensão",
+        190
+      ],
+      [
+        "Sem registro",
+        116
+      ]
+    ],
+    "papel_dist": [
+      [
+        "Só público-alvo",
+        82
+      ],
+      [
+        "Só equipe",
+        22
+      ],
+      [
+        "Ambos",
+        86
+      ]
+    ],
+    "por_curso": [
+      [
+        "Sistemas de Informação (134/196)",
+        134
+      ],
+      [
+        "Engenharia de Controle e A (56/110)",
+        56
+      ]
+    ]
+  },
   "impacto": {
     "horas_aluno": 283440,
     "horas_por_part": 29.760604787904242,
@@ -2310,8 +2350,8 @@
     "disc": 608,
     "serv": 140,
     "conv": 219,
-    "form_alc": 0,
-    "n_form": 0,
+    "form_alc": 197,
+    "n_form": 306,
     "npub": 5256,
     "atend": 9524,
     "preuni": 2294,

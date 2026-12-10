@@ -78,6 +78,15 @@ def _grava(path: Path, dados) -> None:
     path.write_text(texto, encoding="utf-8")
 
 
+def _manter_formados(painel: dict, anterior: dict) -> None:
+    """Sem as planilhas de formados (PII, fora do CI), mantém os últimos números publicados."""
+    if not (painel["formados"] or {}).get("total_formados"):
+        painel["formados"] = anterior.get("formados")
+    fpx, fpx_ant = painel["forproex"], anterior.get("forproex") or {}
+    if fpx and not fpx["n_form"] and fpx_ant.get("n_form"):
+        fpx.update(form_alc=fpx_ant["form_alc"], n_form=fpx_ant["n_form"])
+
+
 def _equipe_publica(membros: list[dict]) -> list[dict]:
     """Equipe como crédito público — sem CPF/e-mail/nascimento."""
     return [{"nome": (m.get("Nome") or "").strip(),
@@ -328,9 +337,12 @@ def exportar_api(
     except Exception as e:      # FORPROEX depende dos formados (xlsx); nunca quebra o export
         print("forproex:", e)
         a_fpx = None
-    _grava(api / "painel.json", {"visao_geral": a_rel, "indicadores": a_ind,
-                                 "rede_programas": a_net, "formados": a_form,
-                                 "impacto": a_imp, "forproex": a_fpx})
+    painel = {"visao_geral": a_rel, "indicadores": a_ind, "rede_programas": a_net,
+              "formados": a_form, "impacto": a_imp, "forproex": a_fpx}
+    arq_painel = api / "painel.json"
+    if arq_painel.exists():
+        _manter_formados(painel, json.loads(arq_painel.read_text(encoding="utf-8")))
+    _grava(arq_painel, painel)
 
     # análise de investimento (nicho × impacto × status) — espelho da página
     _grava(api / "investimento.json", agregar_investimento(cons))
