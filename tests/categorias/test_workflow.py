@@ -44,6 +44,7 @@ def test_ordem_dos_passos(texto: str):
         "Raspar ações públicas",
         "Reaplicar categorias persistidas",
         "Raspar participações",
+        "Aplicar curadoria",
         "Consolidar",
         "Exportar API JSON",
         "Validar arquivo de categorias",

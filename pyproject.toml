@@ -23,6 +23,7 @@ dependencies = [
     "pydantic>=2.6",
     "infisicalsdk>=1.0.3",
     "tenacity>=8.2",
+    "odfpy>=1.4",  # src-etl-relatorio-odt
 ]
 
 [project.optional-dependencies]
@@ -34,6 +35,7 @@ src-etl-part = "src_etl.cli_part:main"
 src-etl-report = "src_etl.dashboard.relatorio:_cli"
 src-etl-enrich = "src_etl.categorias.cli:main_enrich"
 src-etl-categorias = "src_etl.categorias.cli:main"
+src-etl-curadoria = "src_etl.curadoria.cli:main"
 src-etl-consolidate = "src_etl.etl.consolidar:_cli"
 src-etl-vinculadas = "src_etl.etl.vinculadas:_cli"
 src-etl-indicadores = "src_etl.dashboard.indicadores:_cli"
@@ -45,8 +47,8 @@ src-etl-relatorio-odt = "src_etl.dashboard.relatorio_odt:_cli"
 src-etl-temas = "src_etl.dashboard.temas:_cli"
 
 [project.urls]
-Homepage = "https://github.com/ifesserra-lab/src"
-Repository = "https://github.com/ifesserra-lab/src"
+Homepage = "https://github.com/ifesserra-lab/extensoes"
+Repository = "https://github.com/ifesserra-lab/extensoes"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/src_etl"]
