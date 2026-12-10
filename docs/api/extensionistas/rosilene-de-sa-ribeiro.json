@@ -3,11 +3,13 @@
   "nome": "Rosilene de Sá Ribeiro",
   "resumo_ia": null,
   "anos": [
+    "2017",
     "2018",
     "2020",
     "2022"
   ],
   "funcoes": [
+    "COLABORADOR(A)",
     "COORDENADOR(A)",
     "ORIENTADOR(A)",
     "PALESTRANTE"
@@ -39,6 +41,17 @@
     }
   ],
   "participacoes_equipe": [
+    {
+      "acao_id": "1116",
+      "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+      "tipo": "Programa",
+      "ano": "2017",
+      "n": 220,
+      "pub": 126,
+      "funcoes": [
+        "COLABORADOR(A)"
+      ]
+    },
     {
       "acao_id": "2021",
       "titulo": "Física ao Alcance de Todos",
@@ -78,53 +91,11 @@
   ],
   "atividades": [
     {
-      "ano": "2018",
-      "atividade_id": "7750",
-      "acao_id": "2021",
-      "atividade": "Trabalho de Iniciação Científica",
+      "ano": "2017",
+      "atividade_id": "3045",
+      "acao_id": "1116",
+      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "9600",
-      "acao_id": "2021",
-      "atividade": "Palestra: Energia Fotovoltaica na Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 47
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "6519",
-      "acao_id": "2021",
-      "atividade": "Palestra: Mulheres na Ciência - Palestrante: Rosilene de Sá Ribeiro",
-      "pub": 6
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "6232",
-      "acao_id": "2021",
-      "atividade": "Física ao Alcance de Todos",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "9596",
-      "acao_id": "2021",
-      "atividade": "Minicurso: Ideias para brincar: Programando com Arduino e Raspberry Pi na Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 29
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "6522",
-      "acao_id": "2021",
-      "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
-      "pub": 30
-    },
-    {
-      "ano": "2018",
-      "atividade_id": "9594",
-      "acao_id": "2021",
-      "atividade": "Palestra: Mulheres na Ciência durante a Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 49
     },
     {
       "ano": "2018",
@@ -135,6 +106,27 @@
     },
     {
       "ano": "2018",
+      "atividade_id": "9601",
+      "acao_id": "2021",
+      "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 0
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "6519",
+      "acao_id": "2021",
+      "atividade": "Palestra: Mulheres na Ciência - Palestrante: Rosilene de Sá Ribeiro",
+      "pub": 6
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "7750",
+      "acao_id": "2021",
+      "atividade": "Trabalho de Iniciação Científica",
+      "pub": 0
+    },
+    {
+      "ano": "2018",
       "atividade_id": "9595",
       "acao_id": "2021",
       "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
@@ -142,10 +134,38 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "9601",
+      "atividade_id": "6522",
       "acao_id": "2021",
-      "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
+      "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
+      "pub": 30
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "6232",
+      "acao_id": "2021",
+      "atividade": "Física ao Alcance de Todos",
       "pub": 0
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9594",
+      "acao_id": "2021",
+      "atividade": "Palestra: Mulheres na Ciência durante a Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 49
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9596",
+      "acao_id": "2021",
+      "atividade": "Minicurso: Ideias para brincar: Programando com Arduino e Raspberry Pi na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 29
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9600",
+      "acao_id": "2021",
+      "atividade": "Palestra: Energia Fotovoltaica na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 47
     },
     {
       "ano": "2020",
@@ -187,6 +207,10 @@
     {
       "tema": "Robótica e cultura maker",
       "n": 2
+    },
+    {
+      "tema": "Empreendedorismo e incubação",
+      "n": 1
     }
   ],
   "colaboradores": [
@@ -194,6 +218,11 @@
       "nome": "Leandro Melo de Sá",
       "slug": "leandro-melo-de-sa",
       "acoes_comuns": 3
+    },
+    {
+      "nome": "Flávio Barcelos Braz da Silva",
+      "slug": "flavio-barcelos-braz-da-silva",
+      "acoes_comuns": 2
     },
     {
       "nome": "Faye Manski Queiroz",
@@ -204,6 +233,171 @@
       "nome": "Richard Junior Manuel Godinez Tello",
       "slug": "richard-junior-manuel-godinez-tello",
       "acoes_comuns": 2
+    },
+    {
+      "nome": "Francisco José Casarim Rapchan",
+      "slug": "francisco-jose-casarim-rapchan",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Elton Siqueira Moura",
+      "slug": "elton-siqueira-moura",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Jennifer Gonçalves do Amaral",
+      "slug": "jennifer-goncalves-do-amaral",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Giovani de Oliveira Silva Jr",
+      "slug": "giovani-de-oliveira-silva-jr",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Claudemir Jose Malacarne",
+      "slug": "claudemir-jose-malacarne",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Walace Andrade Cruz Nascimento",
+      "slug": "walace-andrade-cruz-nascimento",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Bene Regis Figueiredo",
+      "slug": "bene-regis-figueiredo",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Renato Tannure Rotta de Almeida",
+      "slug": "renato-tannure-rotta-de-almeida",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Emerson Atílio Birchler",
+      "slug": "emerson-atilio-birchler",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Mateus Conrad Barcelos da Costa",
+      "slug": "mateus-conrad-barcelos-da-costa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Adelson Pereira do Nascimento",
+      "slug": "adelson-pereira-do-nascimento",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Karin Satie Komati",
+      "slug": "karin-satie-komati",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Juciéli Alves da Costa",
+      "slug": "jucieli-alves-da-costa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Marcos Simão Guimarães",
+      "slug": "marcos-simao-guimaraes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ronaldo Aparecida Marques",
+      "slug": "ronaldo-aparecida-marques",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Dennia Lúcia Goldner Schrock",
+      "slug": "dennia-lucia-goldner-schrock",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Dirceu Soares Júnior",
+      "slug": "dirceu-soares-junior",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Gilmar Luiz Vassoler",
+      "slug": "gilmar-luiz-vassoler",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Roberto Inhance",
+      "slug": "roberto-inhance",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Renata Carneiro Sousa",
+      "slug": "renata-carneiro-sousa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Flávio Garcia Pereira",
+      "slug": "flavio-garcia-pereira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Daniel Cruz Cavalieri",
+      "slug": "daniel-cruz-cavalieri",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Felipe Frechiani de Oliveira",
+      "slug": "felipe-frechiani-de-oliveira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Fabiano Borges Ruy",
+      "slug": "fabiano-borges-ruy",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Valéria Gabriel Estanislau",
+      "slug": "valeria-gabriel-estanislau",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Sâmela Pedrada Cardoso",
+      "slug": "samela-pedrada-cardoso",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Jéssica Yamada",
+      "slug": "jessica-yamada",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Michele Silva da Mata",
+      "slug": "michele-silva-da-mata",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Jéssica Nascimento Galvani",
+      "slug": "jessica-nascimento-galvani",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Flaviana de Souza",
+      "slug": "flaviana-de-souza",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Elizangela Campos da Rosa Broetto",
+      "slug": "elizangela-campos-da-rosa-broetto",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Daniel Arrais",
+      "slug": "daniel-arrais",
+      "acoes_comuns": 1
     },
     {
       "nome": "Estácio Righette Pereira",
@@ -403,11 +597,6 @@
     {
       "nome": "Denise Rocco de Sena",
       "slug": "denise-rocco-de-sena",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Flávio Barcelos Braz da Silva",
-      "slug": "flavio-barcelos-braz-da-silva",
       "acoes_comuns": 1
     },
     {

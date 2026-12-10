@@ -40,6 +40,17 @@
       ]
     },
     {
+      "acao_id": "5641",
+      "titulo": "LabMaker 4.0: capacitando professores para a cultura maker e tecnologias da Indústria 4.0",
+      "tipo": "Projeto",
+      "ano": "2025",
+      "n": 73,
+      "pub": 17,
+      "funcoes": [
+        "ALUNO(A) BOLSISTA"
+      ]
+    },
+    {
       "acao_id": "5677",
       "titulo": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
       "tipo": "Projeto",
@@ -55,6 +66,13 @@
   "atividades": [
     {
       "ano": "2023",
+      "atividade_id": "19697",
+      "acao_id": "4655",
+      "atividade": "SerraMaker: fomentando a cultura Maker no município da Serra",
+      "pub": 0
+    },
+    {
+      "ano": "2023",
       "atividade_id": "17046",
       "acao_id": "4655",
       "atividade": "Semana Nacional de Ciência e Tecnologia do IFES campus Serra",
@@ -68,13 +86,6 @@
       "pub": 18
     },
     {
-      "ano": "2023",
-      "atividade_id": "19697",
-      "acao_id": "4655",
-      "atividade": "SerraMaker: fomentando a cultura Maker no município da Serra",
-      "pub": 0
-    },
-    {
       "ano": "2024",
       "atividade_id": "22201",
       "acao_id": "5086",
@@ -83,10 +94,10 @@
     },
     {
       "ano": "2025",
-      "atividade_id": "21872",
-      "acao_id": "5677",
-      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
-      "pub": 28
+      "atividade_id": "20613",
+      "acao_id": "5641",
+      "atividade": "LabMaker 4.0: capacitando professores para a cultura maker e tecnologias da Indústria 4.0",
+      "pub": 0
     },
     {
       "ano": "2025",
@@ -94,6 +105,13 @@
       "acao_id": "5677",
       "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
       "pub": 0
+    },
+    {
+      "ano": "2025",
+      "atividade_id": "21872",
+      "acao_id": "5677",
+      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
+      "pub": 28
     }
   ],
   "imp_coord": 0,
@@ -102,7 +120,7 @@
   "temas": [
     {
       "tema": "Robótica e cultura maker",
-      "n": 2
+      "n": 3
     },
     {
       "tema": "Mulheres e inclusão",
@@ -113,17 +131,32 @@
     {
       "nome": "Rosiane Ribeiro Rocha",
       "slug": "rosiane-ribeiro-rocha",
-      "acoes_comuns": 3
+      "acoes_comuns": 4
     },
     {
       "nome": "Richard Junior Manuel Godinez Tello",
       "slug": "richard-junior-manuel-godinez-tello",
-      "acoes_comuns": 3
+      "acoes_comuns": 4
     },
     {
       "nome": "Gabriel Tozatto Zago",
       "slug": "gabriel-tozatto-zago",
-      "acoes_comuns": 2
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Flávio Garcia Pereira",
+      "slug": "flavio-garcia-pereira",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Leticia Comissario da Silva",
+      "slug": "leticia-comissario-da-silva",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Julia Almeida Nascimento Lopes",
+      "slug": "julia-almeida-nascimento-lopes",
+      "acoes_comuns": 3
     },
     {
       "nome": "Marco Aurélio Tiago Filho",
@@ -141,23 +174,13 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Flávio Garcia Pereira",
-      "slug": "flavio-garcia-pereira",
+      "nome": "Marcos Simão Guimarães",
+      "slug": "marcos-simao-guimaraes",
       "acoes_comuns": 2
     },
     {
       "nome": "Karin Satie Komati",
       "slug": "karin-satie-komati",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Leticia Comissario da Silva",
-      "slug": "leticia-comissario-da-silva",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Julia Almeida Nascimento Lopes",
-      "slug": "julia-almeida-nascimento-lopes",
       "acoes_comuns": 2
     },
     {
@@ -263,11 +286,6 @@
     {
       "nome": "Christofer de Oliveira Viana",
       "slug": "christofer-de-oliveira-viana",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcos Simão Guimarães",
-      "slug": "marcos-simao-guimaraes",
       "acoes_comuns": 1
     },
     {
@@ -433,6 +451,21 @@
     {
       "nome": "Anyssa Satimi Komati Andrade",
       "slug": "anyssa-satimi-komati-andrade",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Vitor Lopes Barbosa",
+      "slug": "vitor-lopes-barbosa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Yasmin Soares Cavatti",
+      "slug": "yasmin-soares-cavatti",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "João Vitor Oliveira Scheidegger",
+      "slug": "joao-vitor-oliveira-scheidegger",
       "acoes_comuns": 1
     },
     {

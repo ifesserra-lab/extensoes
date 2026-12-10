@@ -4,15 +4,17 @@
     "medida": "atendimentos",
     "crumb_all": "Todos os temas",
     "colors": {
+      "Programa em Rede": "var(--c2)",
       "Curso": "var(--c1)",
-      "Projeto": "var(--c4)",
       "Programa": "var(--c2)",
+      "Projeto": "var(--c4)",
       "Evento": "var(--c3)"
     },
     "labels": {
+      "Programa em Rede": "Programa em Rede",
       "Curso": "Curso",
-      "Projeto": "Projeto",
       "Programa": "Programa",
+      "Projeto": "Projeto",
       "Evento": "Evento"
     },
     "groups": [
@@ -20,12 +22,12 @@
         "nome": "Robótica e cultura maker",
         "parts": [
           [
-            "Projeto",
-            529
+            "Programa",
+            1821
           ],
           [
-            "Programa",
-            490
+            "Projeto",
+            586
           ],
           [
             "Evento",
@@ -59,11 +61,32 @@
         "parts": [
           [
             "Projeto",
-            406
+            731
           ],
           [
             "Curso",
-            222
+            213
+          ]
+        ]
+      },
+      {
+        "nome": "Empreendedorismo e incubação",
+        "parts": [
+          [
+            "Programa",
+            151
+          ],
+          [
+            "Curso",
+            55
+          ],
+          [
+            "Projeto",
+            45
+          ],
+          [
+            "Evento",
+            17
           ]
         ]
       },
@@ -75,12 +98,20 @@
             193
           ],
           [
-            "Curso",
-            53
+            "Evento",
+            37
           ],
           [
             "Programa",
             18
+          ],
+          [
+            "Curso",
+            17
+          ],
+          [
+            "Programa em Rede",
+            0
           ]
         ]
       },
@@ -98,36 +129,11 @@
         ]
       },
       {
-        "nome": "Empreendedorismo e incubação",
-        "parts": [
-          [
-            "Curso",
-            71
-          ],
-          [
-            "Programa",
-            25
-          ],
-          [
-            "Evento",
-            17
-          ],
-          [
-            "Projeto",
-            0
-          ]
-        ]
-      },
-      {
         "nome": "Outros / formação",
         "parts": [
           [
             "Curso",
             74
-          ],
-          [
-            "Programa",
-            1
           ]
         ]
       },
@@ -136,29 +142,11 @@
         "parts": [
           [
             "Curso",
-            25
+            26
           ],
           [
             "Projeto",
             11
-          ]
-        ]
-      },
-      {
-        "nome": "Escola e formação de professores",
-        "parts": [
-          [
-            "Curso",
-            6
-          ]
-        ]
-      },
-      {
-        "nome": "Ciência e divulgação",
-        "parts": [
-          [
-            "Projeto",
-            0
           ]
         ]
       }
@@ -169,11 +157,6 @@
           "t": "Curso de Auxiliar Administrativo",
           "c": "Curso",
           "v": 74
-        },
-        {
-          "t": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
-          "c": "Programa",
-          "v": 1
         }
       ],
       "Saúde e bem-estar": [
@@ -198,7 +181,86 @@
           "v": 1
         }
       ],
+      "Empreendedorismo e incubação": [
+        {
+          "t": "Programa Local Núcleo Incubador Campus Serra – NIS",
+          "c": "Programa",
+          "v": 126
+        },
+        {
+          "t": "Academia Cisco nas Escolas Municipais da Serra - ES",
+          "c": "Projeto",
+          "v": 44
+        },
+        {
+          "t": "Curso de Pré-Incubação para Empreendedores – Modalidade Comp",
+          "c": "Curso",
+          "v": 29
+        },
+        {
+          "t": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluçõe",
+          "c": "Programa",
+          "v": 25
+        },
+        {
+          "t": "ELETRICISTA INSTALADOR PREDIAL DE BAIXA TENSÃO",
+          "c": "Curso",
+          "v": 23
+        },
+        {
+          "t": "ISA SHOW ES 2014 - XIII Seminário e Exposição de Instrumenta",
+          "c": "Evento",
+          "v": 17
+        },
+        {
+          "t": "Curso de Pré-Incubação de Empreendimentos – modalidade Resid",
+          "c": "Curso",
+          "v": 3
+        },
+        {
+          "t": "My Pay: Um ERP em nuvem para foodtrucks",
+          "c": "Projeto",
+          "v": 1
+        }
+      ],
+      "Cultura e arte": [
+        {
+          "t": "Circuito Audiovisual",
+          "c": "Projeto",
+          "v": 192
+        },
+        {
+          "t": "Maratona de Programação",
+          "c": "Evento",
+          "v": 37
+        },
+        {
+          "t": "Ifes para todos",
+          "c": "Programa",
+          "v": 17
+        },
+        {
+          "t": "Operador de Computador",
+          "c": "Curso",
+          "v": 17
+        },
+        {
+          "t": "SIPAC - Sistema de Informação da Produção Agropecuária capix",
+          "c": "Projeto",
+          "v": 1
+        },
+        {
+          "t": "Programa Regular de Promoção da Cultura e da Arte no Ifes Ca",
+          "c": "Programa",
+          "v": 1
+        }
+      ],
       "Mulheres e inclusão": [
+        {
+          "t": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
+          "c": "Projeto",
+          "v": 325
+        },
         {
           "t": "Atividades físicas adaptadas e inclusão (AFAI)",
           "c": "Projeto",
@@ -225,11 +287,6 @@
           "v": 38
         },
         {
-          "t": "PRÉ – IFES Campus Serra",
-          "c": "Curso",
-          "v": 33
-        },
-        {
           "t": "Informática Básica Para Agentes Multiplicadores.",
           "c": "Curso",
           "v": 32
@@ -245,6 +302,11 @@
           "v": 28
         },
         {
+          "t": "MULHERES MIL - Artesão em Bordado a mão",
+          "c": "Curso",
+          "v": 24
+        },
+        {
           "t": "Mulheres na Ciência",
           "c": "Projeto",
           "v": 11
@@ -253,65 +315,6 @@
           "t": "Tutoria de Estudos Orientados: Compartilhando Saberes",
           "c": "Projeto",
           "v": 5
-        }
-      ],
-      "Empreendedorismo e incubação": [
-        {
-          "t": "Curso de Pré-Incubação para Empreendedores – Modalidade Comp",
-          "c": "Curso",
-          "v": 29
-        },
-        {
-          "t": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluçõe",
-          "c": "Programa",
-          "v": 25
-        },
-        {
-          "t": "ELETRICISTA INSTALADOR PREDIAL DE BAIXA TENSÃO",
-          "c": "Curso",
-          "v": 23
-        },
-        {
-          "t": "ISA SHOW ES 2014 - XIII Seminário e Exposição de Instrumenta",
-          "c": "Evento",
-          "v": 17
-        },
-        {
-          "t": "Curso de Pré-Incubação para Empreendedores",
-          "c": "Curso",
-          "v": 11
-        },
-        {
-          "t": "Curso de Pré-Incubação de Empreendimentos – modalidade Resid",
-          "c": "Curso",
-          "v": 8
-        }
-      ],
-      "Cultura e arte": [
-        {
-          "t": "Circuito Audiovisual",
-          "c": "Projeto",
-          "v": 192
-        },
-        {
-          "t": "Despertar da Força - Processos e Ferramentas para o Gerencia",
-          "c": "Curso",
-          "v": 53
-        },
-        {
-          "t": "Ifes para todos",
-          "c": "Programa",
-          "v": 17
-        },
-        {
-          "t": "SIPAC - Sistema de Informação da Produção Agropecuária capix",
-          "c": "Projeto",
-          "v": 1
-        },
-        {
-          "t": "Programa Regular de Promoção da Cultura e da Arte no Ifes Ca",
-          "c": "Programa",
-          "v": 1
         }
       ],
       "Captação e ingresso": [
@@ -353,6 +356,11 @@
       ],
       "Robótica e cultura maker": [
         {
+          "t": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+          "c": "Programa",
+          "v": 1318
+        },
+        {
           "t": "LabMaker Serra: Espaço Maker Multiusuário de Apoio ao Ensino",
           "c": "Programa",
           "v": 490
@@ -373,9 +381,19 @@
           "v": 147
         },
         {
+          "t": "LabMaker 4.0: capacitando professores para a cultura maker e",
+          "c": "Projeto",
+          "v": 58
+        },
+        {
           "t": "Programação Visual Criativa com Scratch",
           "c": "Curso",
           "v": 20
+        },
+        {
+          "t": "SprintLab - Laboratório de Prototipação Acelerada",
+          "c": "Programa",
+          "v": 13
         },
         {
           "t": "Programação Visual Criativa com Scratch + Arduino",
@@ -391,18 +409,6 @@
           "t": "Lampex + empreendedor",
           "c": "Projeto",
           "v": 2
-        },
-        {
-          "t": "Desenvolvimento de um sistema multiplataforma para robôs de ",
-          "c": "Projeto",
-          "v": 1
-        }
-      ],
-      "Escola e formação de professores": [
-        {
-          "t": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
-          "c": "Curso",
-          "v": 6
         }
       ],
       "Software, dados e sistemas": [
@@ -415,40 +421,49 @@
           "t": "STEM - Experiência de Imersão e desenvolvimento de soluções ",
           "c": "Projeto",
           "v": 11
+        },
+        {
+          "t": "Introdução à Programação Competitiva",
+          "c": "Curso",
+          "v": 1
         }
       ]
     },
     "zero": {
-      "Software, dados e sistemas": 4,
-      "Ciência e divulgação": 1,
-      "Saúde e bem-estar": 5,
+      "Software, dados e sistemas": 5,
+      "Saúde e bem-estar": 4,
       "Empreendedorismo e incubação": 3,
-      "Cultura e arte": 4,
       "Mulheres e inclusão": 1,
       "Captação e ingresso": 2,
-      "Robótica e cultura maker": 2
+      "Robótica e cultura maker": 2,
+      "Cultura e arte": 4
     }
   },
   "temas": [
     {
       "tema": "Robótica e cultura maker",
-      "acoes": 11,
-      "publico": 1198,
-      "pessoas": 786,
+      "acoes": 13,
+      "publico": 2586,
+      "pessoas": 1560,
       "coordenadores": [
-        {
-          "nome": "Richard Junior Manuel Godinez Tello",
-          "slug": "richard-junior-manuel-godinez-tello",
-          "n": 3
-        },
         {
           "nome": "Moisés Savedra Omena",
           "slug": "moises-savedra-omena",
           "n": 3
         },
         {
+          "nome": "Richard Junior Manuel Godinez Tello",
+          "slug": "richard-junior-manuel-godinez-tello",
+          "n": 2
+        },
+        {
           "nome": "Rosilene de Sá Ribeiro",
           "slug": "rosilene-de-sa-ribeiro",
+          "n": 1
+        },
+        {
+          "nome": "Ronaldo Aparecida Marques",
+          "slug": "ronaldo-aparecida-marques",
           "n": 1
         },
         {
@@ -457,24 +472,19 @@
           "n": 1
         },
         {
-          "nome": "Gabriel Tozatto Zago",
-          "slug": "gabriel-tozatto-zago",
-          "n": 1
-        },
-        {
-          "nome": "Rodrigo Fernandes Calhau",
-          "slug": "rodrigo-fernandes-calhau",
+          "nome": "Fidelis Zanetti de Castro",
+          "slug": "fidelis-zanetti-de-castro",
           "n": 1
         }
       ],
       "exemplos": [
         {
-          "titulo": "Desenvolvimento de um sistema multiplataforma para robôs de ",
-          "acao_id": "1829"
-        },
-        {
           "titulo": "Física ao Alcance de Todos",
           "acao_id": "2021"
+        },
+        {
+          "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+          "acao_id": "3140"
         },
         {
           "titulo": "Lampex + empreendedor",
@@ -541,10 +551,15 @@
     },
     {
       "tema": "Mulheres e inclusão",
-      "acoes": 12,
-      "publico": 628,
-      "pessoas": 581,
+      "acoes": 13,
+      "publico": 944,
+      "pessoas": 815,
       "coordenadores": [
+        {
+          "nome": "Tatiane Policário Chagas",
+          "slug": "tatiane-policario-chagas",
+          "n": 3
+        },
         {
           "nome": "Giordana dos Santos Sperandio",
           "slug": "giordana-dos-santos-sperandio",
@@ -561,26 +576,17 @@
           "n": 2
         },
         {
-          "nome": "Tatiane Policário Chagas",
-          "slug": "tatiane-policario-chagas",
-          "n": 2
-        },
-        {
-          "nome": "Alessandro Bermudes Gomes",
-          "slug": "alessandro-bermudes-gomes",
+          "nome": "Emilene Coco dos Santos",
+          "slug": "emilene-coco-dos-santos",
           "n": 1
         },
         {
-          "nome": "Emilene Coco dos Santos",
-          "slug": "emilene-coco-dos-santos",
+          "nome": "Nauvia Maria Cancelieri",
+          "slug": "nauvia-maria-cancelieri",
           "n": 1
         }
       ],
       "exemplos": [
-        {
-          "titulo": "PRÉ – IFES Campus Serra",
-          "acao_id": "1117"
-        },
         {
           "titulo": "Mulheres na Ciência",
           "acao_id": "1633"
@@ -592,16 +598,82 @@
         {
           "titulo": "Incluir & Multiplicar",
           "acao_id": "2595"
+        },
+        {
+          "titulo": "Tutoria de Estudos Orientados: Compartilhando Saberes",
+          "acao_id": "2675"
+        }
+      ],
+      "resumo": null
+    },
+    {
+      "tema": "Empreendedorismo e incubação",
+      "acoes": 11,
+      "publico": 268,
+      "pessoas": 238,
+      "coordenadores": [
+        {
+          "nome": "Emmanuel Marques Silva",
+          "slug": "emmanuel-marques-silva",
+          "n": 3
+        },
+        {
+          "nome": "Francisco José Casarim Rapchan",
+          "slug": "francisco-jose-casarim-rapchan",
+          "n": 2
+        },
+        {
+          "nome": "Felipe Frechiani de Oliveira",
+          "slug": "felipe-frechiani-de-oliveira",
+          "n": 2
+        },
+        {
+          "nome": "Gilberto Neves Sudre Filho",
+          "slug": "gilberto-neves-sudre-filho",
+          "n": 1
+        },
+        {
+          "nome": "Rodrigo Fernandes Calhau",
+          "slug": "rodrigo-fernandes-calhau",
+          "n": 1
+        },
+        {
+          "nome": "Wagner Teixeira da Costa",
+          "slug": "wagner-teixeira-da-costa",
+          "n": 1
+        }
+      ],
+      "exemplos": [
+        {
+          "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+          "acao_id": "1116"
+        },
+        {
+          "titulo": "Academia Cisco nas Escolas Municipais da Serra - ES",
+          "acao_id": "1818"
+        },
+        {
+          "titulo": "Inova Serra",
+          "acao_id": "1883"
+        },
+        {
+          "titulo": "My Pay: Um ERP em nuvem para foodtrucks",
+          "acao_id": "2786"
         }
       ],
       "resumo": null
     },
     {
       "tema": "Cultura e arte",
-      "acoes": 9,
-      "publico": 264,
-      "pessoas": 141,
+      "acoes": 10,
+      "publico": 265,
+      "pessoas": 142,
       "coordenadores": [
+        {
+          "nome": "Victorio Albani de Carvalho",
+          "slug": "victorio-albani-de-carvalho",
+          "n": 2
+        },
         {
           "nome": "Ana Paula Klauck",
           "slug": "ana-paula-klauck",
@@ -618,18 +690,13 @@
           "n": 1
         },
         {
-          "nome": "Carlos Lins Borges Azevedo",
-          "slug": "carlos-lins-borges-azevedo",
+          "nome": "Flavio Severiano Lamas de Souza",
+          "slug": "flavio-severiano-lamas-de-souza",
           "n": 1
         },
         {
           "nome": "Amarildo Mendes Lemos",
           "slug": "amarildo-mendes-lemos",
-          "n": 1
-        },
-        {
-          "nome": "Sergio Nery Simões",
-          "slug": "sergio-nery-simoes",
           "n": 1
         }
       ],
@@ -639,34 +706,34 @@
           "acao_id": "1546"
         },
         {
-          "titulo": "LifeBox: transporte e monitoramento de córnea de forma intel",
-          "acao_id": "2193"
+          "titulo": "Maratona de Programação",
+          "acao_id": "1816"
         },
         {
           "titulo": "Circuito Audiovisual",
           "acao_id": "2505"
         },
         {
-          "titulo": "Gametalk: vamos falar sobre games?",
-          "acao_id": "628"
+          "titulo": "Operador de Computador",
+          "acao_id": "4210"
         }
       ],
       "resumo": null
     },
     {
       "tema": "Saúde e bem-estar",
-      "acoes": 9,
+      "acoes": 8,
       "publico": 199,
       "pessoas": 170,
       "coordenadores": [
         {
-          "nome": "Carlos Lins Borges Azevedo",
-          "slug": "carlos-lins-borges-azevedo",
-          "n": 3
-        },
-        {
           "nome": "Elizangela Campos da Rosa Broetto",
           "slug": "elizangela-campos-da-rosa-broetto",
+          "n": 2
+        },
+        {
+          "nome": "Carlos Lins Borges Azevedo",
+          "slug": "carlos-lins-borges-azevedo",
           "n": 2
         },
         {
@@ -711,76 +778,14 @@
       "resumo": null
     },
     {
-      "tema": "Empreendedorismo e incubação",
-      "acoes": 9,
-      "publico": 113,
-      "pessoas": 105,
-      "coordenadores": [
-        {
-          "nome": "Emmanuel Marques Silva",
-          "slug": "emmanuel-marques-silva",
-          "n": 3
-        },
-        {
-          "nome": "Felipe Frechiani de Oliveira",
-          "slug": "felipe-frechiani-de-oliveira",
-          "n": 2
-        },
-        {
-          "nome": "Francisco José Casarim Rapchan",
-          "slug": "francisco-jose-casarim-rapchan",
-          "n": 1
-        },
-        {
-          "nome": "Rodrigo Fernandes Calhau",
-          "slug": "rodrigo-fernandes-calhau",
-          "n": 1
-        },
-        {
-          "nome": "Wagner Teixeira da Costa",
-          "slug": "wagner-teixeira-da-costa",
-          "n": 1
-        },
-        {
-          "nome": "Renner Sartório Camargo",
-          "slug": "renner-sartorio-camargo",
-          "n": 1
-        }
-      ],
-      "exemplos": [
-        {
-          "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Resid",
-          "acao_id": "1406"
-        },
-        {
-          "titulo": "Inova Serra",
-          "acao_id": "1883"
-        },
-        {
-          "titulo": "Curso de Pré-Incubação para Empreendedores",
-          "acao_id": "320"
-        },
-        {
-          "titulo": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluçõe",
-          "acao_id": "3422"
-        }
-      ],
-      "resumo": null
-    },
-    {
       "tema": "Outros / formação",
-      "acoes": 2,
-      "publico": 75,
-      "pessoas": 75,
+      "acoes": 1,
+      "publico": 74,
+      "pessoas": 74,
       "coordenadores": [
         {
           "nome": "Elizangela Campos da Rosa Broetto",
           "slug": "elizangela-campos-da-rosa-broetto",
-          "n": 1
-        },
-        {
-          "nome": "Felipe Frechiani de Oliveira",
-          "slug": "felipe-frechiani-de-oliveira",
           "n": 1
         }
       ],
@@ -788,23 +793,24 @@
         {
           "titulo": "Curso de Auxiliar Administrativo",
           "acao_id": "108"
-        },
-        {
-          "titulo": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
-          "acao_id": "1838"
         }
       ],
       "resumo": null
     },
     {
       "tema": "Software, dados e sistemas",
-      "acoes": 6,
-      "publico": 36,
-      "pessoas": 35,
+      "acoes": 8,
+      "publico": 37,
+      "pessoas": 36,
       "coordenadores": [
         {
           "nome": "Paulo Sérgio dos Santos Júnior",
           "slug": "paulo-sergio-dos-santos-junior",
+          "n": 1
+        },
+        {
+          "nome": "Daniel Ribeiro Trindade",
+          "slug": "daniel-ribeiro-trindade",
           "n": 1
         },
         {
@@ -826,11 +832,6 @@
           "nome": "Adelson Pereira do Nascimento",
           "slug": "adelson-pereira-do-nascimento",
           "n": 1
-        },
-        {
-          "nome": "Giovani Zanetti Neto",
-          "slug": "giovani-zanetti-neto",
-          "n": 1
         }
       ],
       "exemplos": [
@@ -839,56 +840,16 @@
           "acao_id": "1786"
         },
         {
+          "titulo": "ALGolfSwing: Análise de Desempenho Esportivo para Golf",
+          "acao_id": "1831"
+        },
+        {
           "titulo": "ES Na Palma da Mão: Uma Plataforma baseado em serviços para ",
           "acao_id": "2285"
         },
         {
           "titulo": "I Am Here: Registro de Frequência por Reconhecimento Facial",
           "acao_id": "2823"
-        },
-        {
-          "titulo": "Stone Connection",
-          "acao_id": "3021"
-        }
-      ],
-      "resumo": null
-    },
-    {
-      "tema": "Escola e formação de professores",
-      "acoes": 1,
-      "publico": 6,
-      "pessoas": 6,
-      "coordenadores": [
-        {
-          "nome": "Bruno Ramos Gonzaga",
-          "slug": "bruno-ramos-gonzaga",
-          "n": 1
-        }
-      ],
-      "exemplos": [
-        {
-          "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
-          "acao_id": "2773"
-        }
-      ],
-      "resumo": null
-    },
-    {
-      "tema": "Ciência e divulgação",
-      "acoes": 1,
-      "publico": 0,
-      "pessoas": 0,
-      "coordenadores": [
-        {
-          "nome": "Moisés Savedra Omena",
-          "slug": "moises-savedra-omena",
-          "n": 1
-        }
-      ],
-      "exemplos": [
-        {
-          "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empreg",
-          "acao_id": "1795"
         }
       ],
       "resumo": null

@@ -41,10 +41,10 @@
   "atividades": [
     {
       "ano": "2023",
-      "atividade_id": "19702",
+      "atividade_id": "19697",
       "acao_id": "4655",
-      "atividade": "Minicurso \"Robótica\" do Projeto SerraMaker: fomentando a cultura Maker no município da Serra",
-      "pub": 18
+      "atividade": "SerraMaker: fomentando a cultura Maker no município da Serra",
+      "pub": 0
     },
     {
       "ano": "2023",
@@ -55,9 +55,16 @@
     },
     {
       "ano": "2023",
-      "atividade_id": "19697",
+      "atividade_id": "19702",
       "acao_id": "4655",
-      "atividade": "SerraMaker: fomentando a cultura Maker no município da Serra",
+      "atividade": "Minicurso \"Robótica\" do Projeto SerraMaker: fomentando a cultura Maker no município da Serra",
+      "pub": 18
+    },
+    {
+      "ano": "2025",
+      "atividade_id": "20756",
+      "acao_id": "5677",
+      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
       "pub": 0
     },
     {
@@ -66,13 +73,6 @@
       "acao_id": "5677",
       "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
       "pub": 28
-    },
-    {
-      "ano": "2025",
-      "atividade_id": "20756",
-      "acao_id": "5677",
-      "atividade": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
-      "pub": 0
     }
   ],
   "imp_coord": 0,

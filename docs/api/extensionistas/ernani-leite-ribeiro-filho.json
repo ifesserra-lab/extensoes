@@ -8,7 +8,6 @@
     "2018"
   ],
   "funcoes": [
-    "AVALIADOR(A)",
     "COLABORADOR(A)",
     "ORGANIZADOR(A)",
     "PROFESSOR(A)"
@@ -35,17 +34,6 @@
       "pub": 20,
       "funcoes": [
         "COLABORADOR(A)"
-      ]
-    },
-    {
-      "acao_id": "569",
-      "titulo": "Desafio Ifes de Negócios Socais",
-      "tipo": "Evento",
-      "ano": "2015",
-      "n": 40,
-      "pub": 0,
-      "funcoes": [
-        "AVALIADOR(A)"
       ]
     },
     {
@@ -87,13 +75,6 @@
       "pub": 20
     },
     {
-      "ano": "2015",
-      "atividade_id": "1271",
-      "acao_id": "569",
-      "atividade": "Desafio Ifes de Negócios Socais",
-      "pub": 0
-    },
-    {
       "ano": "2016",
       "atividade_id": "1545",
       "acao_id": "718",
@@ -114,7 +95,7 @@
   "temas": [
     {
       "tema": "Robótica e cultura maker",
-      "n": 3
+      "n": 2
     },
     {
       "tema": "Mulheres e inclusão",
@@ -134,16 +115,11 @@
     {
       "nome": "Moisés Savedra Omena",
       "slug": "moises-savedra-omena",
-      "acoes_comuns": 4
+      "acoes_comuns": 3
     },
     {
       "nome": "Ana Paula Klauck",
       "slug": "ana-paula-klauck",
-      "acoes_comuns": 3
-    },
-    {
-      "nome": "Emmanuel Marques Silva",
-      "slug": "emmanuel-marques-silva",
       "acoes_comuns": 2
     },
     {
@@ -179,6 +155,11 @@
     {
       "nome": "Nauvia Maria Cancelieri",
       "slug": "nauvia-maria-cancelieri",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "slug": "emmanuel-marques-silva",
       "acoes_comuns": 1
     },
     {
@@ -224,186 +205,6 @@
     {
       "nome": "Renato Eugênio da Mota",
       "slug": "renato-eugenio-da-mota",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rodrigo Fernandes Calhau",
-      "slug": "rodrigo-fernandes-calhau",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "André Silva Aguiar",
-      "slug": "andre-silva-aguiar",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Jennifer Camille Gomes Duarte",
-      "slug": "jennifer-camille-gomes-duarte",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ivana Amorim Julião",
-      "slug": "ivana-amorim-juliao",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Hanna Tátila de Sousa",
-      "slug": "hanna-tatila-de-sousa",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Caio Abelar Kinupp Monteiro",
-      "slug": "caio-abelar-kinupp-monteiro",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Thanner Soares Silva",
-      "slug": "thanner-soares-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Thamiris Ramos Oliveira",
-      "slug": "thamiris-ramos-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Eduardo Sousa Lima",
-      "slug": "eduardo-sousa-lima",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "João Vitor Zanchetta Corres",
-      "slug": "joao-vitor-zanchetta-corres",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rafael Rabello de Carvalho Guzzo",
-      "slug": "rafael-rabello-de-carvalho-guzzo",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Juliana Yuri Kanezaki de Souza",
-      "slug": "juliana-yuri-kanezaki-de-souza",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Paulo Gabriel Mello Mota",
-      "slug": "paulo-gabriel-mello-mota",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Fellipe Pesente",
-      "slug": "fellipe-pesente",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Beatriz Ramos Souza",
-      "slug": "beatriz-ramos-souza",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Juliana Duarte Acerbi",
-      "slug": "juliana-duarte-acerbi",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Rodrigo Lampier dos Santos",
-      "slug": "rodrigo-lampier-dos-santos",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "João Paulo Lebarck Pizzaia",
-      "slug": "joao-paulo-lebarck-pizzaia",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Caio Fabio Vargas Morais",
-      "slug": "caio-fabio-vargas-morais",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Timoteo de Rezende Potin",
-      "slug": "timoteo-de-rezende-potin",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Bruno Lima Zattoni",
-      "slug": "bruno-lima-zattoni",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Veronica Maia Viana Marcial",
-      "slug": "veronica-maia-viana-marcial",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "José Inácio Serafini",
-      "slug": "jose-inacio-serafini",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Elton Siqueira Moura",
-      "slug": "elton-siqueira-moura",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Celio Proliciano Maioli",
-      "slug": "celio-proliciano-maioli",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Renata Có e Gomes",
-      "slug": "renata-co-e-gomes",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lucas Lorenzon de Aragão",
-      "slug": "lucas-lorenzon-de-aragao",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Ieda Zannoti",
-      "slug": "ieda-zannoti",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Sandro de Freitas Nascimento",
-      "slug": "sandro-de-freitas-nascimento",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Walber Antonio Ramos Beltrame",
-      "slug": "walber-antonio-ramos-beltrame",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Paulo Sérgio dos Santos Júnior",
-      "slug": "paulo-sergio-dos-santos-junior",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Aurélia Hubner Peixouto",
-      "slug": "aurelia-hubner-peixouto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Marcos Vinícius Forecchi Accioly",
-      "slug": "marcos-vinicius-forecchi-accioly",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Leticia Schulthais Senna",
-      "slug": "leticia-schulthais-senna",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Maria Luiza Guimaraes Silva",
-      "slug": "maria-luiza-guimaraes-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Kamila Maria Vieira Pralon",
-      "slug": "kamila-maria-vieira-pralon",
       "acoes_comuns": 1
     },
     {

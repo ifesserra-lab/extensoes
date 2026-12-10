@@ -7,6 +7,7 @@
     "2018"
   ],
   "funcoes": [
+    "COORDENADOR(A)",
     "PALESTRANTE"
   ],
   "acoes_coordenadas": [
@@ -15,11 +16,22 @@
       "titulo": "Academia Cisco nas Escolas Municipais da Serra - ES",
       "tipo": "Projeto",
       "ano": "2018",
-      "n": 0,
-      "pub": 0
+      "n": 46,
+      "pub": 22
     }
   ],
   "participacoes_equipe": [
+    {
+      "acao_id": "1818",
+      "titulo": "Academia Cisco nas Escolas Municipais da Serra - ES",
+      "tipo": "Projeto",
+      "ano": "2018",
+      "n": 46,
+      "pub": 22,
+      "funcoes": [
+        "COORDENADOR(A)"
+      ]
+    },
     {
       "acao_id": "718",
       "titulo": "Programa Regular de Promoção da Cultura e da Arte no Ifes Campus Serra",
@@ -45,6 +57,20 @@
   ],
   "atividades": [
     {
+      "ano": "2018",
+      "atividade_id": "7952",
+      "acao_id": "1818",
+      "atividade": "Cursos: \"Conecte-se, Introdução a Cybersegurança, Empreendedorismo e Introdução a IoT\"",
+      "pub": 22
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "5722",
+      "acao_id": "1818",
+      "atividade": "Academia Cisco nas Escolas Municipais da Serra - ES",
+      "pub": 22
+    },
+    {
       "ano": "2016",
       "atividade_id": "4845",
       "acao_id": "718",
@@ -59,10 +85,14 @@
       "pub": 69
     }
   ],
-  "imp_coord": 0,
+  "imp_coord": 22,
   "imp_eq": 69,
-  "impacto": 69,
+  "impacto": 91,
   "temas": [
+    {
+      "tema": "Empreendedorismo e incubação",
+      "n": 2
+    },
     {
       "tema": "Cultura e arte",
       "n": 1

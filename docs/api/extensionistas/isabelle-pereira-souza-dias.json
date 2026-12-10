@@ -34,17 +34,17 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "7750",
-      "acao_id": "2021",
-      "atividade": "Trabalho de Iniciação Científica",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
       "atividade_id": "6521",
       "acao_id": "2021",
       "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
       "pub": 12
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "7750",
+      "acao_id": "2021",
+      "atividade": "Trabalho de Iniciação Científica",
+      "pub": 0
     }
   ],
   "imp_coord": 0,

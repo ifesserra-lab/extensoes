@@ -41,13 +41,6 @@
     },
     {
       "ano": "2026",
-      "atividade_id": "23050",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 15
-    },
-    {
-      "ano": "2026",
       "atividade_id": "22251",
       "acao_id": "5852",
       "atividade": "Palestra promovida pelo LIEFIS: \"Compreendendo a Lei do Superendividamento\".",
@@ -55,10 +48,10 @@
     },
     {
       "ano": "2026",
-      "atividade_id": "22069",
+      "atividade_id": "22070",
       "acao_id": "5852",
       "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 9
+      "pub": 13
     },
     {
       "ano": "2026",
@@ -69,10 +62,17 @@
     },
     {
       "ano": "2026",
-      "atividade_id": "22070",
+      "atividade_id": "23050",
       "acao_id": "5852",
       "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 13
+      "pub": 15
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22069",
+      "acao_id": "5852",
+      "atividade": "SOF - Serviço de Orientação Financeira",
+      "pub": 9
     }
   ],
   "imp_coord": 0,

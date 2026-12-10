@@ -8,7 +8,8 @@
   ],
   "funcoes": [
     "ALUNO(A) BOLSISTA",
-    "ALUNO(A) VOLUNTARIO"
+    "ALUNO(A) VOLUNTARIO",
+    "MONITOR(A)"
   ],
   "acoes_coordenadas": [],
   "participacoes_equipe": [
@@ -33,6 +34,17 @@
       "funcoes": [
         "ALUNO(A) BOLSISTA"
       ]
+    },
+    {
+      "acao_id": "4210",
+      "titulo": "Operador de Computador",
+      "tipo": "Curso",
+      "ano": "2022",
+      "n": 23,
+      "pub": 17,
+      "funcoes": [
+        "MONITOR(A)"
+      ]
     }
   ],
   "atividades": [
@@ -56,6 +68,13 @@
       "acao_id": "3643",
       "atividade": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
       "pub": 7
+    },
+    {
+      "ano": "2022",
+      "atividade_id": "14475",
+      "acao_id": "4210",
+      "atividade": "Operador de Computador",
+      "pub": 0
     }
   ],
   "imp_coord": 0,
@@ -68,6 +87,10 @@
     },
     {
       "tema": "Software, dados e sistemas",
+      "n": 1
+    },
+    {
+      "tema": "Cultura e arte",
       "n": 1
     }
   ],
@@ -165,6 +188,16 @@
     {
       "nome": "Marlon de Oliveira Silva",
       "slug": "marlon-de-oliveira-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Victorio Albani de Carvalho",
+      "slug": "victorio-albani-de-carvalho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "David de Assis",
+      "slug": "david-de-assis",
       "acoes_comuns": 1
     }
   ]

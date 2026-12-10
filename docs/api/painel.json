@@ -1,21 +1,21 @@
 {
   "visao_geral": {
     "n_acoes": 207,
-    "n_acoes_ativas": 127,
+    "n_acoes_ativas": 126,
     "n_processos_part": 207,
-    "total_atividades": 346,
-    "total_publico": 5890,
-    "total_equipe": 1508,
-    "media_equipe": 11.874015748031496,
-    "taxa_cert": 78.62478777589133,
+    "total_atividades": 505,
+    "total_publico": 7425,
+    "total_equipe": 2142,
+    "media_equipe": 17.0,
+    "taxa_cert": 85.58922558922559,
     "natureza": [
       [
         "Extensão",
-        69
+        73
       ],
       [
         "Ensino",
-        54
+        49
       ],
       [
         "Desenv. Institucional",
@@ -28,30 +28,34 @@
     ],
     "tipo": [
       [
-        "Projeto",
-        49
+        "Curso",
+        46
       ],
       [
-        "Curso",
-        47
+        "Projeto",
+        46
       ],
       [
         "Evento",
-        18
+        19
       ],
       [
         "Programa",
-        13
+        14
+      ],
+      [
+        "Programa em Rede",
+        1
       ]
     ],
     "fomento": [
       [
         "SEM VÍNCULO",
-        99
+        98
       ],
       [
         "PAEX-IFES",
-        23
+        22
       ],
       [
         "PRONATEC",
@@ -59,7 +63,7 @@
       ],
       [
         "MULHERES MIL",
-        1
+        2
       ],
       [
         "FAPES",
@@ -73,11 +77,11 @@
       ],
       [
         "2014",
-        15
+        13
       ],
       [
         "2015",
-        3
+        4
       ],
       [
         "2016",
@@ -85,43 +89,43 @@
       ],
       [
         "2017",
-        7
-      ],
-      [
-        "2018",
-        19
-      ],
-      [
-        "2019",
-        12
-      ],
-      [
-        "2020",
-        4
-      ],
-      [
-        "2021",
-        5
-      ],
-      [
-        "2022",
-        12
-      ],
-      [
-        "2023",
-        11
-      ],
-      [
-        "2024",
-        5
-      ],
-      [
-        "2025",
         6
       ],
       [
-        "2026",
+        "2018",
+        17
+      ],
+      [
+        "2019",
+        11
+      ],
+      [
+        "2020",
+        5
+      ],
+      [
+        "2021",
+        6
+      ],
+      [
+        "2022",
+        15
+      ],
+      [
+        "2023",
+        13
+      ],
+      [
+        "2024",
+        3
+      ],
+      [
+        "2025",
         7
+      ],
+      [
+        "2026",
+        5
       ]
     ],
     "coordenadores": [
@@ -130,15 +134,11 @@
         9
       ],
       [
-        "Moisés Savedra Omena",
-        8
-      ],
-      [
         "Paulo Cezar Camargo Guedes",
         7
       ],
       [
-        "Vinícius Secchin de Melo",
+        "Moisés Savedra Omena",
         7
       ],
       [
@@ -146,11 +146,11 @@
         6
       ],
       [
-        "Richard Junior Manuel Godinez Tello",
-        5
+        "Vinícius Secchin de Melo",
+        6
       ],
       [
-        "Bruno Ramos Gonzaga",
+        "Tatiane Policário Chagas",
         5
       ],
       [
@@ -158,133 +158,145 @@
         4
       ],
       [
-        "Carlos Lins Borges Azevedo",
+        "Richard Junior Manuel Godinez Tello",
         4
       ],
       [
-        "Tatiane Policário Chagas",
+        "Rosiane Ribeiro Rocha",
+        4
+      ],
+      [
+        "Bruno Ramos Gonzaga",
         4
       ]
     ],
     "grande_area": [
       [
-        "(não informado)",
-        73
+        "Engenharias",
+        43
       ],
       [
         "Ciências Exatas e da Terra",
+        29
+      ],
+      [
+        "Ciências Sociais Aplicadas",
         16
       ],
       [
-        "Engenharias",
-        11
+        "Ciências Humanas",
+        12
       ],
       [
         "Linguística, Letras e Artes",
         11
       ],
       [
-        "Ciências Sociais Aplicadas",
-        5
-      ],
-      [
-        "Ciências Humanas",
-        5
+        "Ciências da Saúde",
+        8
       ]
     ],
     "area_tematica": [
       [
-        "(não informado)",
-        63
-      ],
-      [
         "Tecnologia e Produção",
-        30
+        60
       ],
       [
         "Educação",
-        28
+        47
+      ],
+      [
+        "Cultura",
+        11
       ],
       [
         "Saúde",
         3
       ],
       [
-        "Cultura",
-        3
+        "Trabalho",
+        2
+      ],
+      [
+        "Direitos Humanos e Justiça",
+        2
       ]
     ],
-    "n_ga_inferida": 0,
-    "n_at_inferida": 0,
+    "n_ga_inferida": 75,
+    "n_at_inferida": 58,
     "relatorio": [
       [
         "Sim",
-        106
+        110
       ],
       [
         "Não",
-        21
+        16
       ]
     ],
     "situacao": [
       [
         "APROVADO",
-        4944
+        6630
       ],
       [
         "CURSANDO",
-        771
+        640
       ],
       [
         "REPROVADO",
-        175
+        155
       ]
     ],
     "certificado": [
       [
         "Emitido",
-        4631
+        6355
       ],
       [
         "Não emitido",
-        1259
+        1070
       ]
     ],
     "funcao": [
       [
         "ALUNO(A) VOLUNTARIO",
-        207
+        310
       ],
       [
-        "COORDENADOR(A)",
-        143
+        "ALUNO(A) BOLSISTA",
+        237
       ],
       [
         "COLABORADOR(A)",
-        142
+        214
       ],
       [
-        "PROFESSOR(A)",
-        113
+        "COORDENADOR(A)",
+        185
+      ],
+      [
+        "ORGANIZADOR(A)",
+        123
+      ],
+      [
+        "MONITOR(A)",
+        109
       ],
       [
         "ALUNO(A) EM ATIVIDADE CURRICULAR",
         103
       ],
       [
-        "MONITOR(A)",
-        83
-      ],
-      [
-        "ORGANIZADOR(A)",
-        83
-      ],
-      [
         "INSTRUTOR(A)",
-        78
+        99
       ]
     ],
     "top_publico": [
+      [
+        "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+        1318
+      ],
       [
         "Ifes Portas Abertas",
         501
@@ -302,12 +314,12 @@
         349
       ],
       [
-        "Semana destinada à Educação Especial Inclusiva no Campus Serra",
-        251
+        "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
+        325
       ],
       [
-        "Semana destinada à Educação Especial Inclusiva - Setembro Verde",
-        216
+        "Semana destinada à Educação Especial Inclusiva no Campus Serra",
+        251
       ],
       [
         "Tutoria de Estudos Orientados",
@@ -320,13 +332,21 @@
       [
         "Atividades físicas adaptadas e inclusão (AFAI)",
         197
-      ],
-      [
-        "Circuito Audiovisual",
-        192
       ]
     ],
     "sem_participacao": [
+      [
+        "Desafio Ifes de Negócios Socais",
+        "23158.000717/2015-58",
+        "Evento",
+        "Rodrigo Fernandes Calhau"
+      ],
+      [
+        "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+        "23158.001300/2017-74",
+        "Curso",
+        "Felipe Frechiani de Oliveira"
+      ],
       [
         "II Vivências de Queimado",
         "23158.002614/2019-82",
@@ -364,22 +384,28 @@
         "Wagner Kirmse Caldas"
       ],
       [
+        "Sistema de apoio para monitorar temperatura para preparaçãode caixas para transporte de órgão.",
+        "23158.000571/2016-21",
+        "Projeto",
+        "Carlos Lins Borges Azevedo"
+      ],
+      [
+        "PRÉ – IFES Campus Serra",
+        "23158.000208/2017-97",
+        "Curso",
+        "Alessandro Bermudes Gomes"
+      ],
+      [
         "Projeto Expedição IFES – Conhecendo o Brasil",
         "23158.000142/2019-05",
         "Projeto",
         "Alessandro Bermudes Gomes"
       ],
       [
-        "My Pay: Um ERP em nuvem para foodtrucks",
-        "23158.002323/2019-82",
-        "Projeto",
-        "Felipe Frechiani de Oliveira"
-      ],
-      [
-        "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
-        "23158.003281/2023-69",
-        "Programa em Rede",
-        "Victorio Albani de Carvalho"
+        "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+        "23158.001963/2019-05",
+        "Curso",
+        "Bruno Ramos Gonzaga"
       ],
       [
         "Escrita de Material Instrucional",
@@ -388,10 +414,22 @@
         "Vinícius Secchin de Melo"
       ],
       [
+        "Projeto Competição de Construção de Pontes de Palitos e Macarrão",
+        "23151.001872/2026-12",
+        "Programa",
+        "Weverthon Lobo de Oliveira"
+      ],
+      [
         "Inclusão e Tecnologia: Robótica para Pessoas com Autismo no IFES Serra",
         "23158.002421/2024-62",
         "Projeto",
         "Marco Antônio de Souza Leite Cuadros"
+      ],
+      [
+        "Intenção Profissional",
+        "23158.001069/2018-08",
+        "Projeto",
+        "Wallas Gusmão Thomas"
       ],
       [
         "Let's Talk - Oficinas de conversação em língua inglesa",
@@ -404,6 +442,12 @@
         "23158.001150/2019-61",
         "Projeto",
         "Moisés Savedra Omena"
+      ],
+      [
+        "Jogos Estaduais do IFES 2025",
+        "23158.000213/2025-18",
+        "Projeto",
+        "Milainy Ludmila Santos Goulart"
       ],
       [
         "Coral Musicante",
@@ -448,16 +492,22 @@
         "Adelson Pereira do Nascimento"
       ],
       [
+        "Introdução à Linguagem LáTex para escrita de materiais acadêmicos",
+        "23158.001120/2024-11",
+        "Curso",
+        "Vinícius Secchin de Melo"
+      ],
+      [
+        "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
+        "23158.000386/2018-07",
+        "Projeto",
+        "Moisés Savedra Omena"
+      ],
+      [
         "Jornalismo",
         "23158.000096/2019-36",
         "Projeto",
         "Ana Paula Klauck"
-      ],
-      [
-        "Operador de Computador",
-        "23158.004090/2022-33",
-        "Curso",
-        "Victorio Albani de Carvalho"
       ],
       [
         "Tutoria de Estudos Orientados: Compartilhando Saberes",
@@ -472,10 +522,16 @@
         "Paulo Cezar Camargo Guedes"
       ],
       [
-        "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-        "23158.001185/2020-56",
-        "Programa",
-        "Ronaldo Aparecida Marques"
+        "11ª Semana Estadual de Ciência e Tecnologia: Ciência e Tecnologia para o Desenvolvimento Social",
+        "23158.000623/2014-06",
+        "Evento",
+        "Emmanuel Marques Silva"
+      ],
+      [
+        "Despertar da Força - Processos e Ferramentas para o Gerenciamento Ágil de Projetos: Uma Abordagem Prática",
+        "23158.000635/2016-94",
+        "Curso",
+        "Paulo Sérgio dos Santos Júnior"
       ],
       [
         "Oficina de Tutoria em Matemática",
@@ -500,6 +556,12 @@
         "23158.002839/2025-51",
         "Projeto",
         "Alessandra Aguiar Vilarinho"
+      ],
+      [
+        "LifeBox: transporte e monitoramento de córnea de forma inteligente",
+        "23158.000424/2016-51",
+        "Projeto",
+        "Carlos Lins Borges Azevedo"
       ],
       [
         "JOVEM APRENDIZ IFES CAMPUS SERRA",
@@ -532,12 +594,6 @@
         "Adrianna Machado Meneguelli"
       ],
       [
-        "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
-        "23158.002622/2025-41",
-        "Projeto",
-        "Emmanuel Marques Silva"
-      ],
-      [
         "2º Seminário do Núcleo de Estudos Afro-Brasileiros e Indígenas do IFES Campus Serra – “Educação e Patrimônio: O Caso de São José do Queimado”",
         "23158.000371/2020-15",
         "Projeto",
@@ -556,16 +612,28 @@
         "Fernanda de Souza Hott"
       ],
       [
-        "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-        "23158.000537/2015-76",
+        "Programação de Máquinas CNC",
+        "23158.000280/2016-33",
         "Curso",
-        "Emmanuel Marques Silva"
+        "Felipe Nascimento Martins"
+      ],
+      [
+        "Oficina de Redação",
+        "23158.002256/2026-19",
+        "Projeto",
+        "Marta Talitha Carvalho Freire Mendes"
       ],
       [
         "CAIS: Ancorando Cultura e Arte no Ifes Serra",
         "23158.000377/2024-56",
         "Projeto",
         "Emerson Atílio Birchler"
+      ],
+      [
+        "Semana destinada à Educação Especial Inclusiva - Setembro Verde",
+        "23158.001293/2024-30",
+        "Evento",
+        "Emilene Coco dos Santos"
       ],
       [
         "Multiplicadores Maker nas Escolas do Futuro: Popularização da Cultura Científica por Meio de Tecnologias Digitais e Prototipagem",
@@ -586,22 +654,10 @@
         "Giordana dos Santos Sperandio"
       ],
       [
-        "Seminário dos Grupos de Pesquisa do Campus Serra",
-        "23158.000402/2015-19",
-        "Evento",
-        "Cristina Klippel Dominicini"
-      ],
-      [
-        "Academia Cisco nas Escolas Municipais da Serra - ES",
-        "23158.000258/2018-55",
+        "Coral Musicante",
+        "23158.000122/2018-45",
         "Projeto",
-        "Gilberto Neves Sudre Filho"
-      ],
-      [
-        "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
-        "23158.002841/2022-87",
-        "Projeto",
-        "Fidelis Zanetti de Castro"
+        "Ricardo Ramos Costa"
       ],
       [
         "Curso de Leitura em Língua Inglesa",
@@ -628,16 +684,10 @@
         "Wagner Kirmse Caldas"
       ],
       [
-        "Programa Local Núcleo Incubador Campus Serra – NIS",
-        "23158.000163/2017-51",
-        "Programa",
-        "Francisco José Casarim Rapchan"
-      ],
-      [
-        "Projeto Expedição IFES",
-        "23158.002529/2023-74",
-        "Evento",
-        "Bene Regis Figueiredo"
+        "Desenvolvimento de um sistema multiplataforma para robôs de assistência e manutenção de quadras esportivas",
+        "23158.000341/2017-43",
+        "Projeto",
+        "Richard Junior Manuel Godinez Tello"
       ],
       [
         "Sistema de Informação para Notificação, Captação, Distribuição de Órgão",
@@ -694,24 +744,6 @@
         "Diego Ramiro Araoz Alves"
       ],
       [
-        "Curso de Introdução ao Arduino - Módulo Básico",
-        "23158.001183/2014-04",
-        "Curso",
-        "Flávio Lopes da Silva"
-      ],
-      [
-        "MULHERES MIL - Artesão em Bordado a mão",
-        "23158.000236/2025-14",
-        "Curso",
-        "Tatiane Policário Chagas"
-      ],
-      [
-        "SprintLab - Laboratório de Prototipação Acelerada",
-        "23158.004089/2022-17",
-        "Programa",
-        "Felipe Frechiani de Oliveira"
-      ],
-      [
         "Ritornelo",
         "23158.002203/2019-24",
         "Projeto",
@@ -724,22 +756,10 @@
         "Alessandro Bermudes Gomes"
       ],
       [
-        "Introdução à Programação Competitiva",
-        "23158.000470/2015-71",
-        "Curso",
-        "Jefferson Oliveira Andrade"
-      ],
-      [
-        "LabMaker 4.0: capacitando professores para a cultura maker e tecnologias da Indústria 4.0",
-        "23158.001715/2025-58",
-        "Projeto",
-        "Rosiane Ribeiro Rocha"
-      ],
-      [
-        "ALGolfSwing: Análise de Desempenho Esportivo para Golf",
-        "23158.000342/2017-98",
-        "Projeto",
-        "Daniel Ribeiro Trindade"
+        "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
+        "23158.000318/2018-30",
+        "Programa",
+        "Felipe Frechiani de Oliveira"
       ],
       [
         "Nova plataforma NVIDIA para HPC e Inteligência Artificial (IA)",
@@ -766,28 +786,16 @@
         "Diego Ramiro Araoz Alves"
       ],
       [
-        "Oficina de Libras na prática",
-        "23158.002356/2023-94",
-        "Evento",
-        "Emilene Coco dos Santos"
-      ],
-      [
         "Expedição Ifes",
         "23158.002269/2022-56",
         "Projeto",
         "Alessandro Bermudes Gomes"
       ],
       [
-        "A mitologia grega vista a partir da arte e da literatura",
-        "23158.002558/2021-36",
-        "Curso",
-        "Maikon Chaider Silva Scaldaferro"
-      ],
-      [
-        "Maratona de Programação",
-        "23158.000452/2018-31",
-        "Evento",
-        "Flavio Severiano Lamas de Souza"
+        "Oficinas e Tutorias de Apoio às Disciplinas Curriculares na Perspectiva Inclusiva – NAPNE",
+        "23158.000710/2026-99",
+        "Projeto",
+        "Nauvia Maria Cancelieri"
       ],
       [
         "O povo preto realmente é livre?",
@@ -806,9 +814,31 @@
         "23158.000915/2024-11",
         "Projeto",
         "Marta Talitha Carvalho Freire Mendes"
+      ],
+      [
+        "Curso de Pré-Incubação para Empreendedores",
+        "23158.000836/2014-21",
+        "Curso",
+        "Emmanuel Marques Silva"
       ]
     ],
     "sem_participacao_det": [
+      {
+        "titulo": "Desafio Ifes de Negócios Socais",
+        "processo": "23158.000717/2015-58",
+        "tipo": "Evento",
+        "coordenador": "Rodrigo Fernandes Calhau",
+        "ano": "2015",
+        "natureza": "Extensão"
+      },
+      {
+        "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+        "processo": "23158.001300/2017-74",
+        "tipo": "Curso",
+        "coordenador": "Felipe Frechiani de Oliveira",
+        "ano": "2017",
+        "natureza": "Extensão"
+      },
       {
         "titulo": "II Vivências de Queimado",
         "processo": "23158.002614/2019-82",
@@ -858,6 +888,22 @@
         "natureza": "Ensino"
       },
       {
+        "titulo": "Sistema de apoio para monitorar temperatura para preparaçãode caixas para transporte de órgão.",
+        "processo": "23158.000571/2016-21",
+        "tipo": "Projeto",
+        "coordenador": "Carlos Lins Borges Azevedo",
+        "ano": "2016",
+        "natureza": "Extensão"
+      },
+      {
+        "titulo": "PRÉ – IFES Campus Serra",
+        "processo": "23158.000208/2017-97",
+        "tipo": "Curso",
+        "coordenador": "Alessandro Bermudes Gomes",
+        "ano": "2017",
+        "natureza": "Extensão"
+      },
+      {
         "titulo": "Projeto Expedição IFES – Conhecendo o Brasil",
         "processo": "23158.000142/2019-05",
         "tipo": "Projeto",
@@ -866,19 +912,11 @@
         "natureza": "Ensino"
       },
       {
-        "titulo": "My Pay: Um ERP em nuvem para foodtrucks",
-        "processo": "23158.002323/2019-82",
-        "tipo": "Projeto",
-        "coordenador": "Felipe Frechiani de Oliveira",
+        "titulo": "Ambientação Pedagógica: Didática e Técnicas de Ensino.",
+        "processo": "23158.001963/2019-05",
+        "tipo": "Curso",
+        "coordenador": "Bruno Ramos Gonzaga",
         "ano": "2019",
-        "natureza": "Extensão"
-      },
-      {
-        "titulo": "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
-        "processo": "23158.003281/2023-69",
-        "tipo": "Programa em Rede",
-        "coordenador": "Victorio Albani de Carvalho",
-        "ano": "2016",
         "natureza": "Extensão"
       },
       {
@@ -890,12 +928,28 @@
         "natureza": "Ensino"
       },
       {
+        "titulo": "Projeto Competição de Construção de Pontes de Palitos e Macarrão",
+        "processo": "23151.001872/2026-12",
+        "tipo": "Programa",
+        "coordenador": "Weverthon Lobo de Oliveira",
+        "ano": "2026",
+        "natureza": "Ensino"
+      },
+      {
         "titulo": "Inclusão e Tecnologia: Robótica para Pessoas com Autismo no IFES Serra",
         "processo": "23158.002421/2024-62",
         "tipo": "Projeto",
         "coordenador": "Marco Antônio de Souza Leite Cuadros",
         "ano": "2024",
         "natureza": "Extensão"
+      },
+      {
+        "titulo": "Intenção Profissional",
+        "processo": "23158.001069/2018-08",
+        "tipo": "Projeto",
+        "coordenador": "Wallas Gusmão Thomas",
+        "ano": "2018",
+        "natureza": "Ensino"
       },
       {
         "titulo": "Let's Talk - Oficinas de conversação em língua inglesa",
@@ -912,6 +966,14 @@
         "coordenador": "Moisés Savedra Omena",
         "ano": "2019",
         "natureza": "Extensão"
+      },
+      {
+        "titulo": "Jogos Estaduais do IFES 2025",
+        "processo": "23158.000213/2025-18",
+        "tipo": "Projeto",
+        "coordenador": "Milainy Ludmila Santos Goulart",
+        "ano": "2025",
+        "natureza": "Ensino"
       },
       {
         "titulo": "Coral Musicante",
@@ -970,20 +1032,28 @@
         "natureza": "Extensão"
       },
       {
+        "titulo": "Introdução à Linguagem LáTex para escrita de materiais acadêmicos",
+        "processo": "23158.001120/2024-11",
+        "tipo": "Curso",
+        "coordenador": "Vinícius Secchin de Melo",
+        "ano": "2024",
+        "natureza": "Ensino"
+      },
+      {
+        "titulo": "ESPM-Empregos: Um serviço inteligente para promover a empregabilidade",
+        "processo": "23158.000386/2018-07",
+        "tipo": "Projeto",
+        "coordenador": "Moisés Savedra Omena",
+        "ano": "2018",
+        "natureza": "Extensão"
+      },
+      {
         "titulo": "Jornalismo",
         "processo": "23158.000096/2019-36",
         "tipo": "Projeto",
         "coordenador": "Ana Paula Klauck",
         "ano": "2019",
         "natureza": "Ensino"
-      },
-      {
-        "titulo": "Operador de Computador",
-        "processo": "23158.004090/2022-33",
-        "tipo": "Curso",
-        "coordenador": "Victorio Albani de Carvalho",
-        "ano": "2022",
-        "natureza": "Extensão"
       },
       {
         "titulo": "Tutoria de Estudos Orientados: Compartilhando Saberes",
@@ -1002,11 +1072,19 @@
         "natureza": "Ensino"
       },
       {
-        "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-        "processo": "23158.001185/2020-56",
-        "tipo": "Programa",
-        "coordenador": "Ronaldo Aparecida Marques",
-        "ano": "2020",
+        "titulo": "11ª Semana Estadual de Ciência e Tecnologia: Ciência e Tecnologia para o Desenvolvimento Social",
+        "processo": "23158.000623/2014-06",
+        "tipo": "Evento",
+        "coordenador": "Emmanuel Marques Silva",
+        "ano": "2014",
+        "natureza": "Ensino"
+      },
+      {
+        "titulo": "Despertar da Força - Processos e Ferramentas para o Gerenciamento Ágil de Projetos: Uma Abordagem Prática",
+        "processo": "23158.000635/2016-94",
+        "tipo": "Curso",
+        "coordenador": "Paulo Sérgio dos Santos Júnior",
+        "ano": "2016",
         "natureza": "Extensão"
       },
       {
@@ -1040,6 +1118,14 @@
         "coordenador": "Alessandra Aguiar Vilarinho",
         "ano": "2026",
         "natureza": "Ensino"
+      },
+      {
+        "titulo": "LifeBox: transporte e monitoramento de córnea de forma inteligente",
+        "processo": "23158.000424/2016-51",
+        "tipo": "Projeto",
+        "coordenador": "Carlos Lins Borges Azevedo",
+        "ano": "2019",
+        "natureza": "Extensão"
       },
       {
         "titulo": "JOVEM APRENDIZ IFES CAMPUS SERRA",
@@ -1082,14 +1168,6 @@
         "natureza": "Ensino"
       },
       {
-        "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
-        "processo": "23158.002622/2025-41",
-        "tipo": "Projeto",
-        "coordenador": "Emmanuel Marques Silva",
-        "ano": "2026",
-        "natureza": "Extensão"
-      },
-      {
         "titulo": "2º Seminário do Núcleo de Estudos Afro-Brasileiros e Indígenas do IFES Campus Serra – “Educação e Patrimônio: O Caso de São José do Queimado”",
         "processo": "23158.000371/2020-15",
         "tipo": "Projeto",
@@ -1114,12 +1192,20 @@
         "natureza": "Extensão"
       },
       {
-        "titulo": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-        "processo": "23158.000537/2015-76",
+        "titulo": "Programação de Máquinas CNC",
+        "processo": "23158.000280/2016-33",
         "tipo": "Curso",
-        "coordenador": "Emmanuel Marques Silva",
+        "coordenador": "Felipe Nascimento Martins",
         "ano": "2016",
-        "natureza": "Extensão"
+        "natureza": "Ensino"
+      },
+      {
+        "titulo": "Oficina de Redação",
+        "processo": "23158.002256/2026-19",
+        "tipo": "Projeto",
+        "coordenador": "Marta Talitha Carvalho Freire Mendes",
+        "ano": "2026",
+        "natureza": "Ensino"
       },
       {
         "titulo": "CAIS: Ancorando Cultura e Arte no Ifes Serra",
@@ -1128,6 +1214,14 @@
         "coordenador": "Emerson Atílio Birchler",
         "ano": "2024",
         "natureza": "Extensão"
+      },
+      {
+        "titulo": "Semana destinada à Educação Especial Inclusiva - Setembro Verde",
+        "processo": "23158.001293/2024-30",
+        "tipo": "Evento",
+        "coordenador": "Emilene Coco dos Santos",
+        "ano": "2024",
+        "natureza": "Ensino"
       },
       {
         "titulo": "Multiplicadores Maker nas Escolas do Futuro: Popularização da Cultura Científica por Meio de Tecnologias Digitais e Prototipagem",
@@ -1154,28 +1248,12 @@
         "natureza": "Ensino"
       },
       {
-        "titulo": "Seminário dos Grupos de Pesquisa do Campus Serra",
-        "processo": "23158.000402/2015-19",
-        "tipo": "Evento",
-        "coordenador": "Cristina Klippel Dominicini",
-        "ano": "2015",
-        "natureza": "Ensino"
-      },
-      {
-        "titulo": "Academia Cisco nas Escolas Municipais da Serra - ES",
-        "processo": "23158.000258/2018-55",
+        "titulo": "Coral Musicante",
+        "processo": "23158.000122/2018-45",
         "tipo": "Projeto",
-        "coordenador": "Gilberto Neves Sudre Filho",
+        "coordenador": "Ricardo Ramos Costa",
         "ano": "2018",
-        "natureza": "Extensão"
-      },
-      {
-        "titulo": "Pink Pepper Qualifier: Determinação da qualidade produtiva dos frutos da Aroeira (Schinus terebinthifolius Raddi) usando Inteligência Computacional",
-        "processo": "23158.002841/2022-87",
-        "tipo": "Projeto",
-        "coordenador": "Fidelis Zanetti de Castro",
-        "ano": "2022",
-        "natureza": "Extensão"
+        "natureza": "Ensino"
       },
       {
         "titulo": "Curso de Leitura em Língua Inglesa",
@@ -1210,20 +1288,12 @@
         "natureza": "Ensino"
       },
       {
-        "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
-        "processo": "23158.000163/2017-51",
-        "tipo": "Programa",
-        "coordenador": "Francisco José Casarim Rapchan",
-        "ano": "2017",
+        "titulo": "Desenvolvimento de um sistema multiplataforma para robôs de assistência e manutenção de quadras esportivas",
+        "processo": "23158.000341/2017-43",
+        "tipo": "Projeto",
+        "coordenador": "Richard Junior Manuel Godinez Tello",
+        "ano": "2018",
         "natureza": "Extensão"
-      },
-      {
-        "titulo": "Projeto Expedição IFES",
-        "processo": "23158.002529/2023-74",
-        "tipo": "Evento",
-        "coordenador": "Bene Regis Figueiredo",
-        "ano": "2023",
-        "natureza": "Ensino"
       },
       {
         "titulo": "Sistema de Informação para Notificação, Captação, Distribuição de Órgão",
@@ -1298,30 +1368,6 @@
         "natureza": "Ensino"
       },
       {
-        "titulo": "Curso de Introdução ao Arduino - Módulo Básico",
-        "processo": "23158.001183/2014-04",
-        "tipo": "Curso",
-        "coordenador": "Flávio Lopes da Silva",
-        "ano": "2015",
-        "natureza": "Ensino"
-      },
-      {
-        "titulo": "MULHERES MIL - Artesão em Bordado a mão",
-        "processo": "23158.000236/2025-14",
-        "tipo": "Curso",
-        "coordenador": "Tatiane Policário Chagas",
-        "ano": "2025",
-        "natureza": "Extensão"
-      },
-      {
-        "titulo": "SprintLab - Laboratório de Prototipação Acelerada",
-        "processo": "23158.004089/2022-17",
-        "tipo": "Programa",
-        "coordenador": "Felipe Frechiani de Oliveira",
-        "ano": "2022",
-        "natureza": "Extensão"
-      },
-      {
         "titulo": "Ritornelo",
         "processo": "23158.002203/2019-24",
         "tipo": "Projeto",
@@ -1338,26 +1384,10 @@
         "natureza": "Ensino"
       },
       {
-        "titulo": "Introdução à Programação Competitiva",
-        "processo": "23158.000470/2015-71",
-        "tipo": "Curso",
-        "coordenador": "Jefferson Oliveira Andrade",
-        "ano": "2016",
-        "natureza": "Extensão"
-      },
-      {
-        "titulo": "LabMaker 4.0: capacitando professores para a cultura maker e tecnologias da Indústria 4.0",
-        "processo": "23158.001715/2025-58",
-        "tipo": "Projeto",
-        "coordenador": "Rosiane Ribeiro Rocha",
-        "ano": "2025",
-        "natureza": "Extensão"
-      },
-      {
-        "titulo": "ALGolfSwing: Análise de Desempenho Esportivo para Golf",
-        "processo": "23158.000342/2017-98",
-        "tipo": "Projeto",
-        "coordenador": "Daniel Ribeiro Trindade",
+        "titulo": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
+        "processo": "23158.000318/2018-30",
+        "tipo": "Programa",
+        "coordenador": "Felipe Frechiani de Oliveira",
         "ano": "2018",
         "natureza": "Extensão"
       },
@@ -1394,14 +1424,6 @@
         "natureza": "Pesquisa"
       },
       {
-        "titulo": "Oficina de Libras na prática",
-        "processo": "23158.002356/2023-94",
-        "tipo": "Evento",
-        "coordenador": "Emilene Coco dos Santos",
-        "ano": "2023",
-        "natureza": "Ensino"
-      },
-      {
         "titulo": "Expedição Ifes",
         "processo": "23158.002269/2022-56",
         "tipo": "Projeto",
@@ -1410,20 +1432,12 @@
         "natureza": "Ensino"
       },
       {
-        "titulo": "A mitologia grega vista a partir da arte e da literatura",
-        "processo": "23158.002558/2021-36",
-        "tipo": "Curso",
-        "coordenador": "Maikon Chaider Silva Scaldaferro",
-        "ano": "2021",
+        "titulo": "Oficinas e Tutorias de Apoio às Disciplinas Curriculares na Perspectiva Inclusiva – NAPNE",
+        "processo": "23158.000710/2026-99",
+        "tipo": "Projeto",
+        "coordenador": "Nauvia Maria Cancelieri",
+        "ano": "2026",
         "natureza": "Ensino"
-      },
-      {
-        "titulo": "Maratona de Programação",
-        "processo": "23158.000452/2018-31",
-        "tipo": "Evento",
-        "coordenador": "Flavio Severiano Lamas de Souza",
-        "ano": "2018",
-        "natureza": "Extensão"
       },
       {
         "titulo": "O povo preto realmente é livre?",
@@ -1448,6 +1462,14 @@
         "coordenador": "Marta Talitha Carvalho Freire Mendes",
         "ano": "2024",
         "natureza": "Extensão"
+      },
+      {
+        "titulo": "Curso de Pré-Incubação para Empreendedores",
+        "processo": "23158.000836/2014-21",
+        "tipo": "Curso",
+        "coordenador": "Emmanuel Marques Silva",
+        "ano": "2014",
+        "natureza": "Extensão"
       }
     ],
     "nao_coletados": [],
@@ -1456,6 +1478,16 @@
         "Ana Paula Klauck",
         7,
         9
+      ],
+      [
+        "Marta Talitha Carvalho Freire Mendes",
+        4,
+        4
+      ],
+      [
+        "Alessandro Bermudes Gomes",
+        4,
+        5
       ],
       [
         "Paulo Cezar Camargo Guedes",
@@ -1473,19 +1505,14 @@
         12
       ],
       [
-        "Tatiane Policário Chagas",
+        "Bruno Ramos Gonzaga",
         3,
         7
       ],
       [
-        "Marta Talitha Carvalho Freire Mendes",
+        "Moisés Savedra Omena",
         3,
-        4
-      ],
-      [
-        "Alessandro Bermudes Gomes",
-        3,
-        5
+        10
       ],
       [
         "Giordana dos Santos Sperandio",
@@ -1493,12 +1520,7 @@
         5
       ],
       [
-        "Francisco José Casarim Rapchan",
-        3,
-        4
-      ],
-      [
-        "Wagner Kirmse Caldas",
+        "Rodrigo Fernandes Calhau",
         2,
         3
       ],
@@ -1508,20 +1530,20 @@
         8
       ],
       [
-        "Victorio Albani de Carvalho",
+        "Tatiane Policário Chagas",
         2,
-        2
+        7
       ]
     ]
   },
   "indicadores": {
-    "alunos_unicos": 3949,
-    "total_publico": 5890,
-    "total_equipe": 1508,
-    "equipe_unica": 718,
-    "media_part_pessoa": 1.4915168397062548,
-    "razao_aluno_equipe": 3.905835543766578,
-    "turma_media": 25.94713656387665,
+    "alunos_unicos": 4697,
+    "total_publico": 7425,
+    "total_equipe": 2142,
+    "equipe_unica": 843,
+    "media_part_pessoa": 1.5807962529274004,
+    "razao_aluno_equipe": 3.466386554621849,
+    "turma_media": 25.42808219178082,
     "publico_por_ano": [
       [
         "2013",
@@ -1529,69 +1551,77 @@
       ],
       [
         "2014",
-        198
+        180
       ],
       [
         "2015",
-        58
+        196
       ],
       [
         "2016",
-        576
+        505
       ],
       [
         "2017",
-        362
-      ],
-      [
-        "2018",
-        1474
-      ],
-      [
-        "2019",
-        388
-      ],
-      [
-        "2020",
-        1
-      ],
-      [
-        "2021",
-        25
-      ],
-      [
-        "2022",
-        177
-      ],
-      [
-        "2023",
-        1230
-      ],
-      [
-        "2024",
         447
       ],
       [
+        "2018",
+        1486
+      ],
+      [
+        "2019",
+        383
+      ],
+      [
+        "2020",
+        1319
+      ],
+      [
+        "2021",
+        33
+      ],
+      [
+        "2022",
+        207
+      ],
+      [
+        "2023",
+        1329
+      ],
+      [
+        "2024",
+        221
+      ],
+      [
         "2025",
-        379
+        413
       ],
       [
         "2026",
-        418
+        549
       ]
     ],
     "publico_por_coord": [
       [
-        "Tatiane Policário Chagas",
-        977
+        "Ronaldo Aparecida Marques",
+        1318
       ],
       [
-        "Emilene Coco dos Santos",
-        664
+        "Tatiane Policário Chagas",
+        1001
       ],
       [
         "Gabriel Tozatto Zago",
         490
+      ],
+      [
+        "Emilene Coco dos Santos",
+        466
+      ],
+      [
+        "Emmanuel Marques Silva",
+        412
       ],
       [
         "Rosilene de Sá Ribeiro",
@@ -1602,60 +1632,52 @@
         306
       ],
       [
-        "Milainy Ludmila Santos Goulart",
-        304
-      ],
-      [
         "Bruno Ramos Gonzaga",
-        275
+        269
       ],
       [
         "Richard Junior Manuel Godinez Tello",
-        263
+        262
       ],
       [
-        "Wallas Gusmão Thomas",
-        199
-      ],
-      [
-        "Amarildo Mendes Lemos",
-        192
+        "Milainy Ludmila Santos Goulart",
+        256
       ]
     ],
     "recorrencia": [
       [
         "1 ação",
-        2912
+        3407
       ],
       [
         "2 ações",
-        566
+        658
       ],
       [
         "3–4 ações",
-        374
+        448
       ],
       [
         "5+ ações",
-        97
+        184
       ]
     ],
     "turma_dist": [
       [
         "1–10",
-        80
+        99
       ],
       [
         "11–25",
-        80
+        105
       ],
       [
         "26–50",
-        39
+        51
       ],
       [
         "51–100",
-        20
+        29
       ],
       [
         "100+",
@@ -1664,56 +1686,56 @@
     ],
     "aprovado_por_tipo": [
       [
-        "Curso",
-        91
+        "Programa",
+        96
       ],
       [
-        "Programa",
-        86
+        "Curso",
+        92
       ],
       [
         "Projeto",
-        82
+        86
       ],
       [
         "Evento",
-        76
+        77
       ]
     ],
     "cert_por_tipo": [
       [
-        "Curso",
-        90
+        "Programa",
+        94
       ],
       [
-        "Programa",
-        84
+        "Curso",
+        92
       ],
       [
         "Evento",
-        76
+        77
       ],
       [
         "Projeto",
-        66
+        74
       ]
     ],
     "composicao_equipe": [
       [
         "Outros",
-        973
+        1291
       ],
       [
         "Discente",
-        386
+        650
       ],
       [
         "Docente",
-        120
+        102
       ],
       [
         "Técnico(a)",
-        29
+        99
       ]
     ]
   },
@@ -1723,8 +1745,8 @@
       "Ifes para todos",
       13
     ],
-    "n_coord_colab": 44,
-    "n_parcerias": 234,
+    "n_coord_colab": 47,
+    "n_parcerias": 277,
     "programas": [
       [
         "Ifes para todos",
@@ -1759,30 +1781,42 @@
         3
       ],
       [
-        "Asas para o Futuro",
+        "Educação Profissional integrada ao Ensino Fundamental na modalidade de Educação de Jovens e Adultos",
         2
       ],
       [
-        "Educação Profissional integrada ao Ensino Fundamental na modalidade de Educação de Jovens e Adultos",
+        "Asas para o Futuro",
         2
       ]
     ],
     "programas_publico": [
       [
         "Ifes para todos",
-        1186
+        2498
+      ],
+      [
+        "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+        1645
       ],
       [
         "LabMaker Serra: Espaço Maker Multiusuário de Apoio ao Ensino, Pesquisa e Extensão",
-        541
+        599
       ],
       [
         "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-        120
+        133
+      ],
+      [
+        "Rede de Incubação de Empreendimento",
+        126
       ],
       [
         "Mulheres Mil",
-        62
+        86
+      ],
+      [
+        "Educação Profissional integrada ao Ensino Fundamental na modalidade de Educação de Jovens e Adultos",
+        40
       ],
       [
         "Incluir & Multiplicar",
@@ -1794,532 +1828,540 @@
       ],
       [
         "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
-        25
-      ],
-      [
-        "Educação Profissional integrada ao Ensino Fundamental na modalidade de Educação de Jovens e Adultos",
-        23
-      ],
-      [
-        "Rede de Incubação de Empreendimento",
-        8
-      ],
-      [
-        "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-        2
+        26
       ]
     ],
     "coord_colab": [
       [
-        "Bruno Ramos Gonzaga",
-        31
-      ],
-      [
         "Giordana dos Santos Sperandio",
-        29
+        32
       ],
       [
-        "Wallas Gusmão Thomas",
-        24
-      ],
-      [
-        "Emilene Coco dos Santos",
-        21
+        "Ronaldo Aparecida Marques",
+        32
       ],
       [
         "Emmanuel Marques Silva",
-        21
+        28
       ],
       [
-        "Rodrigo Fernandes Calhau",
-        20
-      ],
-      [
-        "Bruno Cardoso Coutinho",
-        19
-      ],
-      [
-        "Richard Junior Manuel Godinez Tello",
-        19
+        "Tatiane Policário Chagas",
+        26
       ],
       [
         "Felipe Frechiani de Oliveira",
-        18
+        22
       ],
       [
-        "Gabriel Tozatto Zago",
-        17
+        "Emilene Coco dos Santos",
+        22
+      ],
+      [
+        "Moisés Savedra Omena",
+        21
+      ],
+      [
+        "Bruno Ramos Gonzaga",
+        21
+      ],
+      [
+        "Bruno Cardoso Coutinho",
+        20
+      ],
+      [
+        "Francisco José Casarim Rapchan",
+        19
       ]
     ],
     "top_parcerias": [
       [
         "Felipe Frechiani de Oliveira ↔ Moisés Savedra Omena",
-        19
+        29
       ],
       [
         "Gabriel Tozatto Zago ↔ Richard Junior Manuel Godinez Tello",
         13
       ],
       [
-        "Bruno Ramos Gonzaga ↔ Giordana dos Santos Sperandio",
-        11
-      ],
-      [
-        "Carlos Lins Borges Azevedo ↔ Felipe Frechiani de Oliveira",
-        11
-      ],
-      [
-        "Carlos Lins Borges Azevedo ↔ Moisés Savedra Omena",
-        10
-      ],
-      [
-        "Felipe Frechiani de Oliveira ↔ Rodrigo Fernandes Calhau",
-        9
-      ],
-      [
-        "Bruno Ramos Gonzaga ↔ Felipe Frechiani de Oliveira",
-        8
-      ],
-      [
-        "Bruno Ramos Gonzaga ↔ Moisés Savedra Omena",
-        7
-      ],
-      [
-        "Moisés Savedra Omena ↔ Wagner Kirmse Caldas",
-        7
-      ],
-      [
-        "Alessandro Bermudes Gomes ↔ Paulo Cezar Camargo Guedes",
-        6
-      ]
-    ],
-    "grafo_nodes": [
-      "Bruno Ramos Gonzaga",
-      "Giordana dos Santos Sperandio",
-      "Wallas Gusmão Thomas",
-      "Emilene Coco dos Santos",
-      "Emmanuel Marques Silva",
-      "Rodrigo Fernandes Calhau",
-      "Bruno Cardoso Coutinho",
-      "Richard Junior Manuel Godinez Tello",
-      "Felipe Frechiani de Oliveira",
-      "Gabriel Tozatto Zago",
-      "Tatiane Policário Chagas",
-      "Moisés Savedra Omena",
-      "Rosilene de Sá Ribeiro",
-      "Gilmar Luiz Vassoler"
-    ],
-    "grafo_edges": [
-      [
-        1,
-        2,
-        5
-      ],
-      [
-        0,
-        12,
-        6
-      ],
-      [
-        1,
-        5,
-        3
-      ],
-      [
-        5,
-        2,
-        4
-      ],
-      [
-        6,
-        0,
-        2
-      ],
-      [
-        6,
-        3,
-        1
-      ],
-      [
-        6,
-        4,
-        2
-      ],
-      [
-        6,
-        9,
-        1
-      ],
-      [
-        6,
-        1,
-        2
-      ],
-      [
-        6,
-        7,
-        2
-      ],
-      [
-        6,
-        12,
-        1
-      ],
-      [
-        6,
-        2,
-        3
-      ],
-      [
-        0,
-        3,
-        1
-      ],
-      [
-        0,
-        4,
-        3
-      ],
-      [
-        0,
-        9,
-        1
-      ],
-      [
-        0,
-        1,
-        11
-      ],
-      [
-        0,
-        7,
-        2
-      ],
-      [
-        0,
-        2,
-        5
-      ],
-      [
-        3,
-        4,
-        2
-      ],
-      [
-        3,
-        9,
-        2
-      ],
-      [
-        3,
-        1,
-        1
-      ],
-      [
-        3,
-        7,
-        1
-      ],
-      [
-        3,
-        12,
-        1
-      ],
-      [
-        3,
-        2,
-        2
-      ],
-      [
-        4,
-        9,
-        2
-      ],
-      [
-        4,
-        1,
-        2
-      ],
-      [
-        4,
-        7,
-        3
-      ],
-      [
-        4,
-        12,
-        2
-      ],
-      [
-        4,
-        2,
-        3
-      ],
-      [
-        9,
-        1,
-        2
-      ],
-      [
-        9,
-        7,
+        "Emmanuel Marques Silva ↔ Ronaldo Aparecida Marques",
         13
       ],
       [
-        9,
-        12,
-        2
+        "Emmanuel Marques Silva ↔ Francisco José Casarim Rapchan",
+        12
       ],
       [
-        9,
-        2,
-        3
-      ],
-      [
-        1,
-        7,
-        1
-      ],
-      [
-        1,
-        12,
-        2
-      ],
-      [
-        7,
-        12,
-        1
-      ],
-      [
-        7,
-        2,
-        4
-      ],
-      [
-        12,
-        2,
-        2
-      ],
-      [
-        0,
-        11,
-        7
-      ],
-      [
-        0,
-        10,
-        3
-      ],
-      [
-        11,
-        10,
-        1
-      ],
-      [
-        13,
-        10,
-        1
-      ],
-      [
-        4,
-        13,
-        5
-      ],
-      [
-        3,
-        13,
-        2
-      ],
-      [
-        3,
-        11,
-        2
-      ],
-      [
-        13,
-        11,
-        3
-      ],
-      [
-        3,
-        8,
-        1
-      ],
-      [
-        3,
-        5,
-        1
-      ],
-      [
-        4,
-        8,
-        5
-      ],
-      [
-        4,
-        11,
-        4
-      ],
-      [
-        4,
-        5,
-        4
-      ],
-      [
-        8,
-        13,
-        3
-      ],
-      [
-        8,
-        11,
-        19
-      ],
-      [
-        8,
-        5,
+        "Francisco José Casarim Rapchan ↔ Ronaldo Aparecida Marques",
         9
       ],
       [
-        13,
-        5,
-        3
+        "Bruno Ramos Gonzaga ↔ Giordana dos Santos Sperandio",
+        9
       ],
       [
-        11,
-        5,
-        6
-      ],
-      [
-        13,
-        2,
-        2
-      ],
-      [
-        6,
-        8,
-        1
-      ],
-      [
-        6,
-        13,
-        1
-      ],
-      [
-        6,
-        5,
-        1
-      ],
-      [
-        0,
-        8,
+        "Richard Junior Manuel Godinez Tello ↔ Ronaldo Aparecida Marques",
         8
       ],
       [
-        0,
+        "Gabriel Tozatto Zago ↔ Rosiane Ribeiro Rocha",
+        8
+      ],
+      [
+        "Richard Junior Manuel Godinez Tello ↔ Rosiane Ribeiro Rocha",
+        8
+      ],
+      [
+        "Felipe Frechiani de Oliveira ↔ Wagner Kirmse Caldas",
+        8
+      ]
+    ],
+    "grafo_nodes": [
+      "Giordana dos Santos Sperandio",
+      "Ronaldo Aparecida Marques",
+      "Emmanuel Marques Silva",
+      "Tatiane Policário Chagas",
+      "Felipe Frechiani de Oliveira",
+      "Emilene Coco dos Santos",
+      "Moisés Savedra Omena",
+      "Bruno Ramos Gonzaga",
+      "Bruno Cardoso Coutinho",
+      "Francisco José Casarim Rapchan",
+      "Richard Junior Manuel Godinez Tello",
+      "Rosilene de Sá Ribeiro",
+      "Wallas Gusmão Thomas",
+      "Gabriel Tozatto Zago"
+    ],
+    "grafo_edges": [
+      [
+        9,
         13,
-        1
-      ],
-      [
-        0,
-        5,
-        3
-      ],
-      [
-        8,
-        1,
-        3
-      ],
-      [
-        8,
-        2,
-        1
-      ],
-      [
-        13,
-        1,
-        1
-      ],
-      [
-        8,
-        12,
-        1
-      ],
-      [
-        1,
-        11,
-        3
-      ],
-      [
-        1,
-        10,
-        3
-      ],
-      [
-        12,
-        10,
-        1
-      ],
-      [
-        3,
-        10,
-        3
-      ],
-      [
-        10,
-        2,
-        2
+        6
       ],
       [
         9,
         10,
+        5
+      ],
+      [
+        13,
+        10,
+        13
+      ],
+      [
+        8,
+        2,
+        2
+      ],
+      [
+        8,
+        9,
+        2
+      ],
+      [
+        8,
+        0,
+        2
+      ],
+      [
+        8,
+        1,
+        5
+      ],
+      [
+        8,
+        3,
+        1
+      ],
+      [
+        8,
+        12,
+        3
+      ],
+      [
+        2,
+        9,
+        12
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        13
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        12,
+        3
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        9,
+        1,
+        9
+      ],
+      [
+        9,
+        3,
+        1
+      ],
+      [
+        9,
+        12,
+        1
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        12,
+        2
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        12,
+        2
+      ],
+      [
+        3,
+        12,
+        1
+      ],
+      [
+        8,
+        4,
+        1
+      ],
+      [
+        8,
+        10,
+        2
+      ],
+      [
+        4,
+        9,
+        3
+      ],
+      [
+        4,
+        10,
+        2
+      ],
+      [
+        4,
+        1,
+        6
+      ],
+      [
+        10,
+        1,
+        8
+      ],
+      [
+        2,
+        13,
+        3
+      ],
+      [
+        2,
+        10,
+        7
+      ],
+      [
+        13,
+        1,
+        5
+      ],
+      [
+        9,
+        11,
+        2
+      ],
+      [
+        9,
+        6,
+        2
+      ],
+      [
+        2,
+        11,
+        2
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        6,
+        5
+      ],
+      [
+        4,
+        6,
+        29
+      ],
+      [
+        8,
+        5,
+        1
+      ],
+      [
+        8,
+        13,
+        1
+      ],
+      [
+        8,
+        11,
+        1
+      ],
+      [
+        5,
+        2,
+        2
+      ],
+      [
+        5,
+        13,
+        2
+      ],
+      [
+        5,
+        0,
+        1
+      ],
+      [
+        5,
+        10,
+        1
+      ],
+      [
+        5,
+        1,
+        1
+      ],
+      [
+        5,
+        11,
+        1
+      ],
+      [
+        5,
+        12,
+        1
+      ],
+      [
+        13,
+        0,
+        2
+      ],
+      [
+        13,
+        11,
+        2
+      ],
+      [
+        13,
+        12,
+        2
+      ],
+      [
+        0,
+        10,
+        1
+      ],
+      [
+        0,
+        11,
+        2
+      ],
+      [
+        10,
+        11,
+        1
+      ],
+      [
+        10,
+        12,
+        3
+      ],
+      [
+        1,
+        11,
+        5
+      ],
+      [
+        11,
+        12,
+        2
+      ],
+      [
+        6,
+        1,
+        7
+      ],
+      [
+        6,
+        3,
+        2
+      ],
+      [
+        5,
+        4,
+        1
+      ],
+      [
+        5,
+        6,
+        1
+      ],
+      [
+        7,
+        0,
+        9
+      ],
+      [
+        7,
+        6,
+        5
+      ],
+      [
+        0,
+        6,
         2
       ],
       [
         7,
+        1,
+        6
+      ],
+      [
+        7,
+        3,
+        3
+      ],
+      [
+        11,
+        3,
+        1
+      ],
+      [
+        7,
+        4,
+        6
+      ],
+      [
+        4,
+        0,
+        2
+      ],
+      [
+        7,
+        11,
+        5
+      ],
+      [
+        4,
+        11,
+        2
+      ],
+      [
+        7,
+        12,
+        2
+      ],
+      [
+        5,
+        3,
+        3
+      ],
+      [
+        13,
+        3,
+        2
+      ],
+      [
         10,
+        3,
+        1
+      ],
+      [
+        7,
+        10,
+        1
+      ],
+      [
+        7,
+        2,
         1
       ]
     ]
   },
   "formados": null,
   "impacto": {
-    "horas_aluno": 249309,
-    "horas_por_part": 42.32750424448217,
+    "horas_aluno": 248693,
+    "horas_por_part": 33.49400673400673,
     "ch_por_tipo": [
       [
         "Curso",
-        134440
+        126274
       ],
       [
         "Projeto",
-        88234
+        88052
       ],
       [
         "Evento",
-        14149
+        17356
       ],
       [
         "Programa",
-        12486
+        17011
       ]
     ],
-    "funil_conv": 194,
-    "funil_pct": 4.912636110407698,
-    "funil_dias": 412,
-    "gap_cert": 313,
+    "funil_conv": 275,
+    "funil_pct": 5.85480093676815,
+    "funil_dias": 428,
+    "gap_cert": 275,
     "gap_coord": [
       [
         "Rosilene de Sá Ribeiro",
         216
       ],
       [
-        "Milainy Ludmila Santos Goulart",
-        48
-      ],
-      [
         "Felipe Frechiani de Oliveira",
         25
+      ],
+      [
+        "Gilberto Neves Sudre Filho",
+        12
       ],
       [
         "Tatiane Policário Chagas",
@@ -2338,59 +2380,63 @@
         2
       ],
       [
-        "Vinícius Secchin de Melo",
-        2
+        "Paulo Cezar Camargo Guedes",
+        1
       ]
     ],
     "idade": [
       [
         "menor de 15",
-        819
+        817
       ],
       [
         "15–17",
-        2372
+        2473
       ],
       [
         "18–24",
-        1505
+        2402
       ],
       [
         "25–34",
-        499
+        718
       ],
       [
         "35–59",
-        654
+        949
       ],
       [
         "60+",
-        41
+        66
       ]
     ],
-    "cr5": 34,
-    "cr10": 51,
-    "hhi": 366,
+    "cr5": 41,
+    "cr10": 57,
+    "hhi": 557,
     "renovacao": [
       [
-        "2014",
+        "2013",
         100
       ],
       [
+        "2014",
+        88
+      ],
+      [
         "2015",
-        78
+        72
       ],
       [
         "2016",
-        73
+        66
       ],
       [
         "2017",
-        80
+        76
       ],
       [
         "2018",
-        55
+        64
       ],
       [
         "2019",
@@ -2398,127 +2444,133 @@
       ],
       [
         "2020",
-        33
-      ],
-      [
-        "2021",
         45
       ],
       [
+        "2021",
+        49
+      ],
+      [
         "2022",
-        67
+        62
       ],
       [
         "2023",
-        83
+        76
       ],
       [
         "2024",
-        50
+        67
       ],
       [
         "2025",
-        53
+        45
       ],
       [
         "2026",
-        67
+        59
       ]
     ],
     "vinculo": [
       [
         "Aluno",
-        728
+        1148
       ],
       [
         "Servidor",
-        590
+        753
       ],
       [
         "Convidado",
-        190
+        241
       ]
     ],
-    "pct_externo": 12.599469496021221,
+    "pct_externo": 11.251167133520076,
     "meses": [
       [
         "Jan",
-        3
+        13
       ],
       [
         "Fev",
-        10
+        18
       ],
       [
         "Mar",
-        39
+        54
       ],
       [
         "Abr",
-        14
+        25
       ],
       [
         "Mai",
-        19
+        40
       ],
       [
         "Jun",
-        15
-      ],
-      [
-        "Jul",
-        14
-      ],
-      [
-        "Ago",
-        59
-      ],
-      [
-        "Set",
-        71
-      ],
-      [
-        "Out",
-        58
-      ],
-      [
-        "Nov",
         31
       ],
       [
+        "Jul",
+        25
+      ],
+      [
+        "Ago",
+        81
+      ],
+      [
+        "Set",
+        94
+      ],
+      [
+        "Out",
+        61
+      ],
+      [
+        "Nov",
+        45
+      ],
+      [
         "Dez",
-        13
+        18
       ]
     ],
     "duracao": [
       [
         "Pontual (≤1 dia)",
-        123
+        182
       ],
       [
         "Curta (2–30d)",
-        50
+        77
       ],
       [
         "Média (31–180d)",
-        100
+        149
       ],
       [
         "Longa (>180d)",
-        73
+        97
       ]
     ],
-    "multi_ano": 31,
-    "ativas": 127
+    "multi_ano": 39,
+    "ativas": 126
   },
   "forproex": {
     "tot": 207,
     "aprov": 151,
-    "com_part": 127,
+    "com_part": 126,
     "pend": 56,
     "programas": 25,
     "programas_dist": 21,
     "prog_list": [
+      {
+        "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+        "publico": 932,
+        "atividades": 91,
+        "processos": 1
+      },
       {
         "titulo": "Ifes Portas Abertas",
         "publico": 882,
@@ -2532,10 +2584,10 @@
         "processos": 1
       },
       {
-        "titulo": "Projeto Competição de Construção de Pontes de Palitos e Macarrão",
-        "publico": 174,
-        "atividades": 2,
-        "processos": 1
+        "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+        "publico": 126,
+        "atividades": 19,
+        "processos": 2
       },
       {
         "titulo": "PEAM – Programa de Estudos Avançados em Matemática",
@@ -2556,9 +2608,9 @@
         "processos": 1
       },
       {
-        "titulo": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
-        "publico": 1,
-        "atividades": 1,
+        "titulo": "SprintLab - Laboratório de Prototipação Acelerada",
+        "publico": 13,
+        "atividades": 2,
         "processos": 1
       },
       {
@@ -2568,10 +2620,10 @@
         "processos": 1
       },
       {
-        "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+        "titulo": "LEDS – Laboratório de Extensão e Desenvolvimento de Soluções",
         "publico": 0,
         "atividades": 0,
-        "processos": 2
+        "processos": 1
       },
       {
         "titulo": "Inova Serra",
@@ -2580,21 +2632,9 @@
         "processos": 1
       },
       {
-        "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
-        "publico": 0,
-        "atividades": 0,
-        "processos": 1
-      },
-      {
         "titulo": "Estudos e Práticas para Simulação de Organizações Internacionais e Direitos Humanos",
         "publico": 0,
         "atividades": 3,
-        "processos": 1
-      },
-      {
-        "titulo": "SprintLab - Laboratório de Prototipação Acelerada",
-        "publico": 0,
-        "atividades": 0,
         "processos": 1
       },
       {
@@ -2640,22 +2680,32 @@
         "processos": 1
       },
       {
-        "titulo": "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
+        "titulo": "Projeto Competição de Construção de Pontes de Palitos e Macarrão",
         "publico": 0,
         "atividades": 0,
         "processos": 1
+      },
+      {
+        "titulo": "Rede de Laboratórios de Educação em Desenvolvimento de Soluções - LEDS",
+        "publico": 0,
+        "atividades": 1,
+        "processos": 1
       }
     ],
-    "teq": 718,
-    "disc": 447,
-    "serv": 130,
-    "conv": 141,
+    "teq": 843,
+    "disc": 540,
+    "serv": 129,
+    "conv": 174,
     "form_alc": 0,
     "n_form": 0,
-    "npub": 3949,
-    "atend": 5890,
-    "preuni": 2170,
-    "n_idade": 3949,
-    "prod": null
+    "npub": 4697,
+    "atend": 7425,
+    "preuni": 2145,
+    "n_idade": 4697,
+    "prod": {
+      "coord": 41,
+      "com_ext": 32,
+      "fwci": 1.1949999999999998
+    }
   }
 }

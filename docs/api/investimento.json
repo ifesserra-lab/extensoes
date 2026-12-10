@@ -9,111 +9,111 @@
   "impacto_definicao": "registros de público-alvo (atendimentos)",
   "totais": {
     "iniciativas": 207,
-    "publico": 5890,
-    "participacoes": 7398,
-    "ativas": 56,
-    "dormentes": 117,
-    "intermediarias": 34
+    "publico": 7425,
+    "participacoes": 9567,
+    "ativas": 57,
+    "dormentes": 115,
+    "intermediarias": 35
   },
   "por_nicho": [
     {
       "nicho": "Robótica e cultura maker",
       "iniciativas": 27,
-      "publico": 1451,
-      "ativas": 7,
-      "publico_ativo": 667,
-      "dormentes": 18,
-      "publico_dormente": 660,
+      "publico": 2855,
+      "ativas": 8,
+      "publico_ativo": 2056,
+      "dormentes": 17,
+      "publico_dormente": 675,
       "intermediarias": 2
     },
     {
       "nicho": "Mulheres e inclusão",
       "iniciativas": 37,
-      "publico": 1310,
+      "publico": 1427,
       "ativas": 18,
-      "publico_ativo": 949,
+      "publico_ativo": 1081,
       "dormentes": 14,
-      "publico_dormente": 361,
+      "publico_dormente": 328,
       "intermediarias": 5
     },
     {
       "nicho": "Captação e ingresso",
       "iniciativas": 11,
-      "publico": 1210,
+      "publico": 1158,
       "ativas": 1,
       "publico_ativo": 0,
       "dormentes": 6,
-      "publico_dormente": 625,
+      "publico_dormente": 573,
       "intermediarias": 4
     },
     {
       "nicho": "Cultura e arte",
       "iniciativas": 40,
-      "publico": 693,
+      "publico": 620,
       "ativas": 12,
-      "publico_ativo": 340,
-      "dormentes": 22,
-      "publico_dormente": 309,
-      "intermediarias": 6
+      "publico_ativo": 273,
+      "dormentes": 21,
+      "publico_dormente": 278,
+      "intermediarias": 7
     },
     {
       "nicho": "Outros / formação",
       "iniciativas": 13,
-      "publico": 380,
+      "publico": 494,
       "ativas": 0,
       "publico_ativo": 0,
       "dormentes": 13,
-      "publico_dormente": 380,
+      "publico_dormente": 494,
       "intermediarias": 0
     },
     {
-      "nicho": "Ciência e divulgação",
-      "iniciativas": 14,
-      "publico": 331,
-      "ativas": 3,
-      "publico_ativo": 222,
-      "dormentes": 4,
-      "publico_dormente": 39,
-      "intermediarias": 7
+      "nicho": "Empreendedorismo e incubação",
+      "iniciativas": 21,
+      "publico": 287,
+      "ativas": 4,
+      "publico_ativo": 0,
+      "dormentes": 14,
+      "publico_dormente": 263,
+      "intermediarias": 3
     },
     {
       "nicho": "Saúde e bem-estar",
       "iniciativas": 20,
-      "publico": 252,
+      "publico": 242,
       "ativas": 5,
-      "publico_ativo": 125,
+      "publico_ativo": 115,
       "dormentes": 13,
       "publico_dormente": 127,
       "intermediarias": 2
     },
     {
-      "nicho": "Empreendedorismo e incubação",
-      "iniciativas": 21,
-      "publico": 132,
-      "ativas": 4,
-      "publico_ativo": 0,
-      "dormentes": 14,
-      "publico_dormente": 109,
-      "intermediarias": 3
-    },
-    {
       "nicho": "Software, dados e sistemas",
       "iniciativas": 17,
-      "publico": 107,
+      "publico": 167,
       "ativas": 3,
       "publico_ativo": 25,
       "dormentes": 10,
-      "publico_dormente": 76,
+      "publico_dormente": 55,
       "intermediarias": 4
+    },
+    {
+      "nicho": "Ciência e divulgação",
+      "iniciativas": 14,
+      "publico": 157,
+      "ativas": 3,
+      "publico_ativo": 48,
+      "dormentes": 4,
+      "publico_dormente": 39,
+      "intermediarias": 7
     },
     {
       "nicho": "Escola e formação de professores",
       "iniciativas": 3,
-      "publico": 24,
+      "publico": 18,
       "ativas": 1,
       "publico_ativo": 5,
       "dormentes": 2,
-      "publico_dormente": 19,
+      "publico_dormente": 13,
       "intermediarias": 0
     },
     {
@@ -129,6 +129,17 @@
   ],
   "top_ativas": [
     {
+      "acao_id": "3140",
+      "titulo": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
+      "nicho": "Robótica e cultura maker",
+      "tipo": "Programa",
+      "natureza": "Extensão",
+      "fomento": "PAEX-IFES",
+      "publico": 1318,
+      "ano_ultima": 2030,
+      "url": "acoes/3140.html"
+    },
+    {
       "acao_id": "4655",
       "titulo": "LabMaker Serra: Espaço Maker Multiusuário de Apoio ao Ensino, Pesquisa e Extensão",
       "nicho": "Robótica e cultura maker",
@@ -140,6 +151,17 @@
       "url": "acoes/4655.html"
     },
     {
+      "acao_id": "5852",
+      "titulo": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
+      "nicho": "Mulheres e inclusão",
+      "tipo": "Projeto",
+      "natureza": "Extensão",
+      "fomento": "SEM VÍNCULO",
+      "publico": 325,
+      "ano_ultima": 2026,
+      "url": "acoes/5852.html"
+    },
+    {
       "acao_id": "5667",
       "titulo": "Semana destinada à Educação Especial Inclusiva no Campus Serra",
       "nicho": "Mulheres e inclusão",
@@ -149,17 +171,6 @@
       "publico": 251,
       "ano_ultima": 2025,
       "url": "acoes/5667.html"
-    },
-    {
-      "acao_id": "5138",
-      "titulo": "Semana destinada à Educação Especial Inclusiva - Setembro Verde",
-      "nicho": "Mulheres e inclusão",
-      "tipo": "Evento",
-      "natureza": "Ensino",
-      "fomento": "SEM VÍNCULO",
-      "publico": 216,
-      "ano_ultima": 2024,
-      "url": "acoes/5138.html"
     },
     {
       "acao_id": "6146",
@@ -182,17 +193,6 @@
       "publico": 197,
       "ano_ultima": 2026,
       "url": "acoes/4659.html"
-    },
-    {
-      "acao_id": "6297",
-      "titulo": "Projeto Competição de Construção de Pontes de Palitos e Macarrão",
-      "nicho": "Ciência e divulgação",
-      "tipo": "Programa",
-      "natureza": "Ensino",
-      "fomento": "SEM VÍNCULO",
-      "publico": 174,
-      "ano_ultima": 2027,
-      "url": "acoes/6297.html"
     },
     {
       "acao_id": "5086",
@@ -239,6 +239,17 @@
       "url": "acoes/4820.html"
     },
     {
+      "acao_id": "5641",
+      "titulo": "LabMaker 4.0: capacitando professores para a cultura maker e tecnologias da Indústria 4.0",
+      "nicho": "Robótica e cultura maker",
+      "tipo": "Projeto",
+      "natureza": "Extensão",
+      "fomento": "PAEX-IFES",
+      "publico": 58,
+      "ano_ultima": 2025,
+      "url": "acoes/5641.html"
+    },
+    {
       "acao_id": "5677",
       "titulo": "Jovens Inventores: O poder da Tecnologia Maker no Desenvolvimento Social",
       "nicho": "Mulheres e inclusão",
@@ -248,17 +259,6 @@
       "publico": 51,
       "ano_ultima": 2026,
       "url": "acoes/5677.html"
-    },
-    {
-      "acao_id": "4894",
-      "titulo": "Jogos Internos do Campus Serra",
-      "nicho": "Cultura e arte",
-      "tipo": "Evento",
-      "natureza": "Ensino",
-      "fomento": "SEM VÍNCULO",
-      "publico": 49,
-      "ano_ultima": 2024,
-      "url": "acoes/4894.html"
     }
   ],
   "top_dormentes": [
@@ -329,6 +329,17 @@
       "url": "acoes/1238.html"
     },
     {
+      "acao_id": "1116",
+      "titulo": "Programa Local Núcleo Incubador Campus Serra – NIS",
+      "nicho": "Empreendedorismo e incubação",
+      "tipo": "Programa",
+      "natureza": "Extensão",
+      "fomento": "PAEX-IFES",
+      "publico": 126,
+      "ano_ultima": 2021,
+      "url": "acoes/1116.html"
+    },
+    {
       "acao_id": "1263",
       "titulo": "Ciclo de estudos 2017/2 do Ifes campus Serra",
       "nicho": "Outros / formação",
@@ -338,6 +349,17 @@
       "publico": 126,
       "ano_ultima": 2017,
       "url": "acoes/1263.html"
+    },
+    {
+      "acao_id": "454",
+      "titulo": "Seminário dos Grupos de Pesquisa do Campus Serra",
+      "nicho": "Outros / formação",
+      "tipo": "Evento",
+      "natureza": "Ensino",
+      "fomento": "SEM VÍNCULO",
+      "publico": 115,
+      "ano_ultima": 2015,
+      "url": "acoes/454.html"
     },
     {
       "acao_id": "2591",
@@ -371,28 +393,6 @@
       "publico": 74,
       "ano_ultima": 2018,
       "url": "acoes/2081.html"
-    },
-    {
-      "acao_id": "930",
-      "titulo": "Despertar da Força - Processos e Ferramentas para o Gerenciamento Ágil de Projetos: Uma Abordagem Prática",
-      "nicho": "Cultura e arte",
-      "tipo": "Curso",
-      "natureza": "Extensão",
-      "fomento": "PAEX-IFES",
-      "publico": 53,
-      "ano_ultima": 2016,
-      "url": "acoes/930.html"
-    },
-    {
-      "acao_id": "1945",
-      "titulo": "Intenção Profissional",
-      "nicho": "Captação e ingresso",
-      "tipo": "Projeto",
-      "natureza": "Ensino",
-      "fomento": "SEM VÍNCULO",
-      "publico": 52,
-      "ano_ultima": 2018,
-      "url": "acoes/1945.html"
     }
   ],
   "recomendacoes": [
@@ -532,8 +532,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Francisco José Casarim Rapchan",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 126,
+      "participacoes": 220,
       "ano_ultima": 2021,
       "status": "dormente",
       "url": "acoes/1116.html"
@@ -546,8 +546,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Alessandro Bermudes Gomes",
-      "publico": 33,
-      "participacoes": 48,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2017,
       "status": "dormente",
       "url": "acoes/1117.html"
@@ -630,9 +630,9 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Felipe Frechiani de Oliveira",
-      "publico": 8,
-      "participacoes": 12,
-      "ano_ultima": 2019,
+      "publico": 0,
+      "participacoes": 0,
+      "ano_ultima": 2018,
       "status": "dormente",
       "url": "acoes/1406.html"
     },
@@ -714,8 +714,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Ricardo Ramos Costa",
-      "publico": 15,
-      "participacoes": 16,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2018,
       "status": "dormente",
       "url": "acoes/1602.html"
@@ -841,7 +841,7 @@
       "fomento": "SEM VÍNCULO",
       "coordenador": "Moisés Savedra Omena",
       "publico": 0,
-      "participacoes": 7,
+      "participacoes": 0,
       "ano_ultima": 2020,
       "status": "dormente",
       "url": "acoes/1795.html"
@@ -854,8 +854,8 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Flavio Severiano Lamas de Souza",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 37,
+      "participacoes": 49,
       "ano_ultima": 2018,
       "status": "dormente",
       "url": "acoes/1816.html"
@@ -868,8 +868,8 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Gilberto Neves Sudre Filho",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 44,
+      "participacoes": 46,
       "ano_ultima": 2019,
       "status": "dormente",
       "url": "acoes/1818.html"
@@ -882,8 +882,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Richard Junior Manuel Godinez Tello",
-      "publico": 1,
-      "participacoes": 3,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2019,
       "status": "dormente",
       "url": "acoes/1829.html"
@@ -897,7 +897,7 @@
       "fomento": "SEM VÍNCULO",
       "coordenador": "Daniel Ribeiro Trindade",
       "publico": 0,
-      "participacoes": 0,
+      "participacoes": 2,
       "ano_ultima": 2018,
       "status": "dormente",
       "url": "acoes/1831.html"
@@ -924,8 +924,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Felipe Frechiani de Oliveira",
-      "publico": 1,
-      "participacoes": 4,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2019,
       "status": "dormente",
       "url": "acoes/1838.html"
@@ -994,8 +994,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Wallas Gusmão Thomas",
-      "publico": 52,
-      "participacoes": 60,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2018,
       "status": "dormente",
       "url": "acoes/1945.html"
@@ -1065,7 +1065,7 @@
       "fomento": "SEM VÍNCULO",
       "coordenador": "Carlos Lins Borges Azevedo",
       "publico": 0,
-      "participacoes": 8,
+      "participacoes": 0,
       "ano_ultima": 2019,
       "status": "dormente",
       "url": "acoes/2193.html"
@@ -1148,8 +1148,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Emmanuel Marques Silva",
-      "publico": 7,
-      "participacoes": 7,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2014,
       "status": "dormente",
       "url": "acoes/235.html"
@@ -1344,8 +1344,8 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Bruno Ramos Gonzaga",
-      "publico": 6,
-      "participacoes": 13,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2019,
       "status": "dormente",
       "url": "acoes/2773.html"
@@ -1372,8 +1372,8 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Felipe Frechiani de Oliveira",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 1,
+      "participacoes": 12,
       "ano_ultima": 2022,
       "status": "intermediaria",
       "url": "acoes/2786.html"
@@ -1526,10 +1526,10 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Ronaldo Aparecida Marques",
-      "publico": 0,
-      "participacoes": 0,
-      "ano_ultima": 2020,
-      "status": "dormente",
+      "publico": 1318,
+      "participacoes": 1653,
+      "ano_ultima": 2030,
+      "status": "ativa",
       "url": "acoes/3140.html"
     },
     {
@@ -1554,8 +1554,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Emmanuel Marques Silva",
-      "publico": 11,
-      "participacoes": 11,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2014,
       "status": "dormente",
       "url": "acoes/320.html"
@@ -1708,8 +1708,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Maikon Chaider Silva Scaldaferro",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 8,
+      "participacoes": 9,
       "ano_ultima": 2022,
       "status": "intermediaria",
       "url": "acoes/3526.html"
@@ -1862,8 +1862,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Flávio Lopes da Silva",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 23,
+      "participacoes": 23,
       "ano_ultima": 2015,
       "status": "dormente",
       "url": "acoes/391.html"
@@ -1975,7 +1975,7 @@
       "fomento": "SEM VÍNCULO",
       "coordenador": "Fidelis Zanetti de Castro",
       "publico": 0,
-      "participacoes": 0,
+      "participacoes": 165,
       "ano_ultima": 2024,
       "status": "ativa",
       "url": "acoes/4033.html"
@@ -2114,8 +2114,8 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Victorio Albani de Carvalho",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 17,
+      "participacoes": 23,
       "ano_ultima": 2023,
       "status": "intermediaria",
       "url": "acoes/4210.html"
@@ -2128,8 +2128,8 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Felipe Frechiani de Oliveira",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 13,
+      "participacoes": 76,
       "ano_ultima": 2026,
       "status": "ativa",
       "url": "acoes/4215.html"
@@ -2198,8 +2198,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Cristina Klippel Dominicini",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 115,
+      "participacoes": 115,
       "ano_ultima": 2015,
       "status": "dormente",
       "url": "acoes/454.html"
@@ -2254,8 +2254,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Bene Regis Figueiredo",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 81,
+      "participacoes": 87,
       "ano_ultima": 2023,
       "status": "intermediaria",
       "url": "acoes/4617.html"
@@ -2268,8 +2268,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Emilene Coco dos Santos",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 18,
+      "participacoes": 19,
       "ano_ultima": 2023,
       "status": "intermediaria",
       "url": "acoes/4626.html"
@@ -2520,8 +2520,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Emilene Coco dos Santos",
-      "publico": 216,
-      "participacoes": 222,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2024,
       "status": "ativa",
       "url": "acoes/5138.html"
@@ -2534,8 +2534,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Vinícius Secchin de Melo",
-      "publico": 10,
-      "participacoes": 12,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2025,
       "status": "ativa",
       "url": "acoes/5184.html"
@@ -2590,8 +2590,8 @@
       "natureza": "Extensão",
       "fomento": "MULHERES MIL",
       "coordenador": "Tatiane Policário Chagas",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 24,
+      "participacoes": 35,
       "ano_ultima": 2026,
       "status": "ativa",
       "url": "acoes/5357.html"
@@ -2604,8 +2604,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Milainy Ludmila Santos Goulart",
-      "publico": 48,
-      "participacoes": 58,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2025,
       "status": "ativa",
       "url": "acoes/5406.html"
@@ -2702,8 +2702,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Rosiane Ribeiro Rocha",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 58,
+      "participacoes": 73,
       "ano_ultima": 2025,
       "status": "ativa",
       "url": "acoes/5641.html"
@@ -2773,7 +2773,7 @@
       "fomento": "PAEX-IFES",
       "coordenador": "Rodrigo Fernandes Calhau",
       "publico": 0,
-      "participacoes": 40,
+      "participacoes": 0,
       "ano_ultima": 2019,
       "status": "dormente",
       "url": "acoes/569.html"
@@ -2786,8 +2786,8 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Emmanuel Marques Silva",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 325,
+      "participacoes": 398,
       "ano_ultima": 2026,
       "status": "ativa",
       "url": "acoes/5852.html"
@@ -2884,9 +2884,9 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Nauvia Maria Cancelieri",
-      "publico": 1,
-      "participacoes": 26,
-      "ano_ultima": 2027,
+      "publico": 0,
+      "participacoes": 0,
+      "ano_ultima": 2026,
       "status": "ativa",
       "url": "acoes/6059.html"
     },
@@ -3024,9 +3024,9 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Weverthon Lobo de Oliveira",
-      "publico": 174,
-      "participacoes": 193,
-      "ano_ultima": 2027,
+      "publico": 0,
+      "participacoes": 0,
+      "ano_ultima": 2026,
       "status": "ativa",
       "url": "acoes/6297.html"
     },
@@ -3038,8 +3038,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Marta Talitha Carvalho Freire Mendes",
-      "publico": 19,
-      "participacoes": 24,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2026,
       "status": "ativa",
       "url": "acoes/6336.html"
@@ -3052,8 +3052,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Jefferson Oliveira Andrade",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 1,
+      "participacoes": 2,
       "ano_ultima": 2016,
       "status": "dormente",
       "url": "acoes/640.html"
@@ -3094,8 +3094,8 @@
       "natureza": "Ensino",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Felipe Nascimento Martins",
-      "publico": 22,
-      "participacoes": 24,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2016,
       "status": "dormente",
       "url": "acoes/701.html"
@@ -3221,7 +3221,7 @@
       "fomento": "PAEX-IFES",
       "coordenador": "Carlos Lins Borges Azevedo",
       "publico": 0,
-      "participacoes": 7,
+      "participacoes": 0,
       "ano_ultima": 2019,
       "status": "dormente",
       "url": "acoes/848.html"
@@ -3304,8 +3304,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Emmanuel Marques Silva",
-      "publico": 0,
-      "participacoes": 0,
+      "publico": 3,
+      "participacoes": 21,
       "ano_ultima": 2019,
       "status": "dormente",
       "url": "acoes/912.html"
@@ -3332,8 +3332,8 @@
       "natureza": "Extensão",
       "fomento": "PAEX-IFES",
       "coordenador": "Paulo Sérgio dos Santos Júnior",
-      "publico": 53,
-      "participacoes": 68,
+      "publico": 0,
+      "participacoes": 0,
       "ano_ultima": 2016,
       "status": "dormente",
       "url": "acoes/930.html"
@@ -3347,9 +3347,9 @@
       "fomento": "PAEX-IFES",
       "coordenador": "Victorio Albani de Carvalho",
       "publico": 0,
-      "participacoes": 0,
-      "ano_ultima": 2019,
-      "status": "dormente",
+      "participacoes": 4,
+      "ano_ultima": 2023,
+      "status": "intermediaria",
       "url": "acoes/947.html"
     },
     {

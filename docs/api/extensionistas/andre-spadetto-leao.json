@@ -22,17 +22,6 @@
       ]
     },
     {
-      "acao_id": "848",
-      "titulo": "Sistema de apoio para monitorar temperatura para preparaçãode caixas para transporte de órgão.",
-      "tipo": "Projeto",
-      "ano": "2016",
-      "n": 7,
-      "pub": 0,
-      "funcoes": [
-        "ALUNO(A) VOLUNTARIO"
-      ]
-    },
-    {
       "acao_id": "901",
       "titulo": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
       "tipo": "Programa",
@@ -54,13 +43,6 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "1939",
-      "acao_id": "848",
-      "atividade": "Sistema de apoio para monitorar temperatura para preparaçãode caixas para transporte de órgão.",
-      "pub": 0
-    },
-    {
-      "ano": "2016",
       "atividade_id": "2297",
       "acao_id": "901",
       "atividade": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
@@ -73,10 +55,6 @@
   "temas": [
     {
       "tema": "Cultura e arte",
-      "n": 1
-    },
-    {
-      "tema": "Saúde e bem-estar",
       "n": 1
     },
     {
@@ -96,21 +74,6 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Carlos Lins Borges Azevedo",
-      "slug": "carlos-lins-borges-azevedo",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Flávio Lopes da Silva",
-      "slug": "flavio-lopes-da-silva",
-      "acoes_comuns": 2
-    },
-    {
-      "nome": "Paulo Sérgio dos Santos Júnior",
-      "slug": "paulo-sergio-dos-santos-junior",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Juciéli Alves da Costa",
       "slug": "jucieli-alves-da-costa",
       "acoes_comuns": 1
@@ -118,21 +81,6 @@
     {
       "nome": "Aurélia Hubner Peixouto",
       "slug": "aurelia-hubner-peixouto",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Antonione da Silva Mascarenhas Pinho",
-      "slug": "antonione-da-silva-mascarenhas-pinho",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Lucas Almeida de Oliveira",
-      "slug": "lucas-almeida-de-oliveira",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Irisson Junio Máximo Borges",
-      "slug": "irisson-junio-maximo-borges",
       "acoes_comuns": 1
     },
     {
@@ -311,8 +259,23 @@
       "acoes_comuns": 1
     },
     {
+      "nome": "Flávio Lopes da Silva",
+      "slug": "flavio-lopes-da-silva",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Carlos Lins Borges Azevedo",
+      "slug": "carlos-lins-borges-azevedo",
+      "acoes_comuns": 1
+    },
+    {
       "nome": "Sergio Nery Simões",
       "slug": "sergio-nery-simoes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Paulo Sérgio dos Santos Júnior",
+      "slug": "paulo-sergio-dos-santos-junior",
       "acoes_comuns": 1
     },
     {

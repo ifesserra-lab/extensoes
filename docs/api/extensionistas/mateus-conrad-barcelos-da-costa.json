@@ -40,7 +40,7 @@
   "atividades": [
     {
       "ano": "2017",
-      "atividade_id": "3045",
+      "atividade_id": "3044",
       "acao_id": "1116",
       "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
@@ -54,10 +54,17 @@
     },
     {
       "ano": "2017",
-      "atividade_id": "3044",
+      "atividade_id": "3045",
       "acao_id": "1116",
       "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "18849",
+      "acao_id": "3140",
+      "atividade": "I Workshop de Formação sobre Mediação EaD – Curso de Tecnologia em Sistemas para Internet",
+      "pub": 22
     },
     {
       "ano": "2020",
@@ -72,13 +79,6 @@
       "acao_id": "3140",
       "atividade": "Conversa técnica: O trabalho do Engenheiro de Software em colaboração com a Inteligência Artificial: desafios, competências e perspectivas para a formação profissional",
       "pub": 40
-    },
-    {
-      "ano": "2020",
-      "atividade_id": "18849",
-      "acao_id": "3140",
-      "atividade": "I Workshop de Formação sobre Mediação EaD – Curso de Tecnologia em Sistemas para Internet",
-      "pub": 22
     }
   ],
   "imp_coord": 0,
@@ -246,8 +246,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Michele Silva da Mata Caetano",
-      "slug": "michele-silva-da-mata-caetano",
+      "nome": "Michele Silva da Mata",
+      "slug": "michele-silva-da-mata",
       "acoes_comuns": 1
     },
     {

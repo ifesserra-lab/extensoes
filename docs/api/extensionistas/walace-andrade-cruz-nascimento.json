@@ -25,14 +25,7 @@
   "atividades": [
     {
       "ano": "2017",
-      "atividade_id": "3045",
-      "acao_id": "1116",
-      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
-      "pub": 0
-    },
-    {
-      "ano": "2017",
-      "atividade_id": "3046",
+      "atividade_id": "3047",
       "acao_id": "1116",
       "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
@@ -46,7 +39,14 @@
     },
     {
       "ano": "2017",
-      "atividade_id": "3047",
+      "atividade_id": "3046",
+      "acao_id": "1116",
+      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
+      "pub": 0
+    },
+    {
+      "ano": "2017",
+      "atividade_id": "3045",
       "acao_id": "1116",
       "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
@@ -208,8 +208,8 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Michele Silva da Mata Caetano",
-      "slug": "michele-silva-da-mata-caetano",
+      "nome": "Michele Silva da Mata",
+      "slug": "michele-silva-da-mata",
       "acoes_comuns": 1
     },
     {
