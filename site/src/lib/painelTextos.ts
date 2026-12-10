@@ -66,7 +66,7 @@ export const PT: Record<string,{sd:string;ex:string}> = {
   },
   "Formados que participaram de Extensão": {
     "sd": "Formados com ao menos uma participação (público-alvo ou equipe) em ação de Extensão.",
-    "ex": "Cruza a lista oficial de formados do campus (planilhas acadêmicas 2020–2025, deduplicadas por matrícula) com os participantes das ações de natureza Extensão. 'Participou' = o nome do formado aparece ao menos uma vez como público-alvo OU membro de equipe. Como as planilhas não trazem CPF, o casamento é por nome normalizado — homônimos ou grafias diferentes podem gerar pequeno erro."
+    "ex": "Cruza a lista oficial de formados do campus (planilhas acadêmicas 2020–2026, deduplicadas por matrícula) com os participantes das ações de natureza Extensão. 'Participou' = o nome do formado aparece ao menos uma vez como público-alvo OU membro de equipe. Como as planilhas não trazem CPF, o casamento é por nome normalizado — homônimos ou grafias diferentes podem gerar pequeno erro."
   },
   "Formados na Extensão por curso (participantes/total)": {
     "sd": "Nº de formados de cada curso que participaram da Extensão.",
@@ -109,7 +109,7 @@ export const PT: Record<string,{sd:string;ex:string}> = {
     "ex": "Programas são iniciativas contínuas que abrigam várias atividades/edições. Ações de mesmo nome (processos distintos) são agrupadas e as pessoas contadas uma só vez. Servem de proxy de infraestrutura de extensão (o SRC não traz orçamento nem espaços)."
   },
   "3 · Política Acadêmica — protagonismo e formação": {
-    "sd": "Equipe executora por vínculo · 197 de 306 formados passaram pela extensão.",
+    "sd": "Equipe executora por vínculo e formados que passaram pela extensão.",
     "ex": "Quem executa a extensão (protagonismo estudantil) e como ela toca a formação: 566 dos 907 membros de equipe são discentes."
   },
   "4 · Relação Universidade-Sociedade": {

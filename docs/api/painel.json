@@ -1939,43 +1939,43 @@
     ]
   },
   "formados": {
-    "total_formados": 306,
-    "em_ext_publico": 168,
-    "em_ext_equipe": 108,
-    "em_ext_qualquer": 190,
-    "pct_qualquer": 62.091503267973856,
+    "total_formados": 356,
+    "em_ext_publico": 255,
+    "em_ext_equipe": 142,
+    "em_ext_qualquer": 271,
+    "pct_qualquer": 76.12359550561798,
     "participou_dist": [
       [
         "Participou da Extensão",
-        190
+        271
       ],
       [
         "Sem registro",
-        116
+        85
       ]
     ],
     "papel_dist": [
       [
         "Só público-alvo",
-        82
+        129
       ],
       [
         "Só equipe",
-        22
+        16
       ],
       [
         "Ambos",
-        86
+        126
       ]
     ],
     "por_curso": [
       [
-        "Sistemas de Informação (134/196)",
-        134
+        "Sistemas de Informação (199/238)",
+        199
       ],
       [
-        "Engenharia de Controle e A (56/110)",
-        56
+        "Engenharia de Controle e A (72/118)",
+        72
       ]
     ]
   },
@@ -2350,8 +2350,8 @@
     "disc": 608,
     "serv": 140,
     "conv": 219,
-    "form_alc": 197,
-    "n_form": 306,
+    "form_alc": 270,
+    "n_form": 356,
     "npub": 5256,
     "atend": 9524,
     "preuni": 2294,

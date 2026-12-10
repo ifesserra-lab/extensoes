@@ -357,7 +357,9 @@ def exportar_api(
 
     # jornada do formado (ingresso → 1ª extensão → formatura) + público aluno×não-aluno
     try:
-        _grava(api / "jornada.json", agregar_jornada(cons, formandos_dir))
+        jornada = agregar_jornada(cons, formandos_dir)
+        if jornada["n_formados"]:   # sem as planilhas, mantém o último publicado
+            _grava(api / "jornada.json", jornada)
     except Exception as e:      # depende dos formados (xlsx)
         print("jornada:", e)
 

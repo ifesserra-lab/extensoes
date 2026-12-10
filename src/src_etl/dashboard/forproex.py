@@ -112,20 +112,20 @@ def agregar_forproex(cons: dict, *, formandos_dir: str | Path = "data/formandos"
     preuni = sum(1 for x in idades if x < 18)
 
     # formados alcançados como público (por nome)
-    form = {}
+    form: dict[str, str] = {}   # matrícula -> nome (o da planilha mais recente)
     try:
         import openpyxl
-        for f in glob.glob(str(Path(formandos_dir) / "formados_*.xlsx")):
+        for f in sorted(glob.glob(str(Path(formandos_dir) / "formados_*.xlsx"))):
             ws = openpyxl.load_workbook(f, read_only=True).active
             it = ws.iter_rows(values_only=True); next(it, None)
             for r in it:
                 if r and r[0] and re.match(r"^(\d{4})(\d)", str(r[0]).strip()):
-                    form.setdefault(_norm(r[1]), 1)
+                    form[str(r[0]).strip()] = _norm(r[1])
     except Exception:
         form = {}
     pub_nomes = {_norm(p.get("Nome")) for a in acoes for p in a.get("participacoes", [])
                  if (p.get("tipo") or "").startswith("Públic") and p.get("Nome")}
-    form_alc = len(pub_nomes & set(form)) if form else 0
+    form_alc = len(pub_nomes & set(form.values()))
 
     # produção acadêmica (opcional — Horizon)
     prod = None

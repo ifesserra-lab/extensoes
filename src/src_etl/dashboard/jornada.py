@@ -1,14 +1,15 @@
 """Jornada do formado: ingresso (matrícula) × 1ª extensão × formatura.
 
-Cruza as planilhas de formados (matrícula codifica ano/semestre de ingresso;
-o arquivo mais antigo em que a matrícula aparece indica o semestre de formatura)
+Cruza as planilhas de formados (matrícula codifica ano/semestre de ingresso; cada
+arquivo lista quem estava matriculado naquele semestre e depois se formou, então o
+mais recente em que a matrícula aparece indica o semestre de formatura)
 com a primeira participação em ação de Extensão (por nome normalizado).
 
 Resultados são agregados (contagens, medianas, distribuições) — nunca expõem
 matrícula, CPF ou nome ligado a data pessoal.
 
 Ressalvas: casamento por nome (planilhas não têm CPF) pode ter homônimos;
-granularidade semestral; formatura = 1ª aparição nas planilhas.
+granularidade semestral; formatura = última aparição nas planilhas.
 """
 
 from __future__ import annotations
@@ -66,8 +67,8 @@ def _carregar_formados(formandos_dir: str | Path) -> dict[str, dict]:
                 form[mat] = {"nome": r[1], "curso": (r[3] if len(r) > 3 else "") or "—",
                              "ing": (int(x.group(1)), int(x.group(2))),
                              "form": formatura, "prefixo": x.group(3)}
-            elif formatura < reg["form"]:
-                reg["form"] = formatura
+            elif formatura > reg["form"]:
+                reg.update(form=formatura, nome=r[1])
     return form
 
 
@@ -77,6 +78,7 @@ def agregar_jornada(consolidado: dict, formandos_dir: str | Path = "data/formand
     from .temas import tema_de  # cluster temático derivado do título/resumo
 
     prim_ext: dict[str, tuple[datetime, str, str, str]] = {}
+    ult_ext: dict[str, datetime] = {}
     pessoa_papel: dict[str, set] = defaultdict(set)   # nome -> {'Público-alvo','Equipe de execução'}
     pessoa_inic: dict[str, set] = defaultdict(set)     # nome -> {títulos de ação}
     pessoa_clus: dict[str, set] = defaultdict(set)     # nome -> {clusters}
@@ -99,6 +101,8 @@ def agregar_jornada(consolidado: dict, formandos_dir: str | Path = "data/formand
             i = _data(p.get("Início"))
             if i and (n not in prim_ext or i < prim_ext[n][0]):
                 prim_ext[n] = (i, titulo, cluster, area)
+            if i and (n not in ult_ext or i > ult_ext[n]):
+                ult_ext[n] = i
 
     com_ext = 0
     ing_ext, ext_form, dur = [], [], []
@@ -123,7 +127,8 @@ def agregar_jornada(consolidado: dict, formandos_dir: str | Path = "data/formand
         edata, etitulo, ecluster, earea = e
         com_ext += 1
         curso_ext[fo["curso"]] += 1
-        extd = edata.year + (0.0 if edata.month <= 6 else 0.5)
+        extd = _sem(edata.year, 1 if edata.month <= 6 else 2)
+        ultd = _sem(ult_ext[n].year, 1 if ult_ext[n].month <= 6 else 2)
         ing_ext.append(extd - ingd)
         ext_form.append(formd - extd)
         ing_ano[fo["ing"][0]] += 1
@@ -132,7 +137,7 @@ def agregar_jornada(consolidado: dict, formandos_dir: str | Path = "data/formand
             inic_ano[k][etitulo] += 1
             clust_ano[k][ecluster] += 1
             area_ano[k][earea] += 1
-        if extd > formd + 0.05:
+        if ultd > formd:   # qualquer participação depois de formado, não só a 1ª
             apos_formar += 1
         if formd > ingd:
             frac = (extd - ingd) / (formd - ingd)
