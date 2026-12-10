@@ -5,8 +5,10 @@ name: Atualização semanal (ETL → dados)
 # Esse push em docs/** dispara o pages-astro.yml, que rebuilda e publica o site.
 #
 # Secrets necessários (Settings → Secrets and variables → Actions):
-#   SRC_USER     — login do SRC        (fallback lido por etl/gerenciar.py)
-#   SRC_PASS     — senha do SRC
+#   INFISICAL_CLIENT_ID, INFISICAL_CLIENT_SECRET, INFISICAL_PROJECT_ID
+#                — de onde o login e a senha do SRC são lidos em runtime
+#   INFISICAL_HOST, INFISICAL_ENV, INFISICAL_SECRET_PATH — opcionais (há padrões)
+#   SRC_USER, SRC_PASS — opcionais; se os dois existirem, o Infisical não é consultado
 #
 # O CI NÃO faz inferência de categorias (nem API externa, nem modelo no runner):
 # ele só REAPLICA as categorias já persistidas em estado/categorias_inferidas.json
@@ -37,9 +39,6 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    env:
-      SRC_USER: ${{ secrets.SRC_USER }}
-      SRC_PASS: ${{ secrets.SRC_PASS }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -62,6 +61,15 @@ jobs:
         run: src-etl-categorias reaplicar --acoes data/serra
 
       - name: Raspar participações (login)
+        env:   # só este passo precisa das credenciais
+          SRC_USER: ${{ secrets.SRC_USER }}
+          SRC_PASS: ${{ secrets.SRC_PASS }}
+          INFISICAL_HOST: ${{ secrets.INFISICAL_HOST }}
+          INFISICAL_CLIENT_ID: ${{ secrets.INFISICAL_CLIENT_ID }}
+          INFISICAL_CLIENT_SECRET: ${{ secrets.INFISICAL_CLIENT_SECRET }}
+          INFISICAL_PROJECT_ID: ${{ secrets.INFISICAL_PROJECT_ID }}
+          INFISICAL_ENV: ${{ secrets.INFISICAL_ENV }}
+          INFISICAL_SECRET_PATH: ${{ secrets.INFISICAL_SECRET_PATH }}
         run: src-etl-part --from-index data/serra/_index.json --out data/participacoes --workers 3
 
       - name: Consolidar

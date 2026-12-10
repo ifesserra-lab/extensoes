@@ -1,5 +1,5 @@
 // Copia os artefatos do ETL (fora do controle do Astro) para dentro do dist,
-// para servir /src/api, /src/llms.txt, /src/relatorios-odt, /src/dados-abertos.zip.
+// para servir /extensoes/api, /extensoes/llms.txt, /extensoes/relatorios-odt, /extensoes/dados-abertos.zip.
 // Roda entre `astro build` e `pagefind` (pagefind ignora json/pdf).
 import { cpSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';

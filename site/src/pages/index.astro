@@ -86,7 +86,7 @@ const explore = [
     if (pf) return pf;
     // import escondido do Vite (new Function) — evita o wrapper __vitePreload,
     // que deixava um __VITE_PRELOAD__ não-substituído e quebrava o carregamento.
-    // base pode vir sem barra final ('/src') → normaliza p/ não gerar '/srcpagefind'.
+    // base pode vir sem barra final ('/extensoes') → normaliza p/ não gerar '/extensoespagefind'.
     const b = base.endsWith('/') ? base : base + '/';
     const path = `${b}pagefind/pagefind.js`;
     try {
@@ -118,7 +118,7 @@ const explore = [
       const color = KIND_COLOR[kind] || 'var(--muted)';
       const title = d.meta?.title || d.url;
       const sub = d.meta?.sub || '';
-      // d.url do pagefind pode já vir com o base ('/src/...') ou sem — evita '/src/src'
+      // d.url do pagefind pode já vir com o base ('/extensoes/...') ou sem — evita '/extensoes/extensoes'
       const root = base.replace(/\/$/, '');
       const href = d.url.startsWith(root + '/') ? d.url : root + d.url;
       return `<a class="hit" href="${href}">

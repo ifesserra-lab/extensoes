@@ -695,7 +695,7 @@ def _pagina_dados(out_dir: str | Path, stats: dict) -> str:
     n_ex = stats.get("extensionistas", 0)
 
     # pacote completo (ZIP) — gerado no CI, servido no Pages do SRC
-    zip_url = "https://ifesserra-lab.github.io/src/dados-abertos.zip"
+    zip_url = "https://ifesserra-lab.github.io/extensoes/dados-abertos.zip"
     zipc = ('<div class="card" style="margin-top:16px;border-left:3px solid var(--series-1)">'
             '<h2 style="margin-top:0">Baixar tudo (ZIP)</h2>'
             '<p class="sec-desc">Pacote único com <b>toda a API JSON</b> (ações, atividades, '

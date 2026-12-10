@@ -1,8 +1,8 @@
 /**
  * Prefixa links internos com o base do site (import.meta.env.BASE_URL).
  * base '/'    → withBase('/painel.html') = '/painel.html'
- * base '/src/'→ withBase('/painel.html') = '/src/painel.html'
- * Use em TODO href interno para o site funcionar em GitHub Pages (/src/).
+ * base '/extensoes/' → withBase('/painel.html') = '/extensoes/painel.html'
+ * Use em TODO href interno para o site funcionar em GitHub Pages (/extensoes/).
  */
 const BASE = import.meta.env.BASE_URL;
 
