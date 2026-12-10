@@ -5,7 +5,7 @@ Ferramenta de **ETL e análise das ações de extensão/ensino do SRC/Ifes**
 participações (com login), enriquece categorias com IA (persistidas entre execuções), consolida tudo e gera
 um **painel analítico** publicável.
 
-📊 **Painel do Campus Serra:** https://ifesserra-lab.github.io/src/
+📊 **Painel do Campus Serra:** https://ifesserra-lab.github.io/extensoes/
 
 ---
 

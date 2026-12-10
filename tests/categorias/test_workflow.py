@@ -71,6 +71,13 @@ def test_csv_do_horizon_baixado_antes_do_export_e_nao_bloqueante(texto: str):
     assert texto.index("Baixar produção acadêmica") < texto.index("- name: Exportar API JSON")
 
 
+def test_infisical_so_no_passo_de_login(texto: str):
+    p = _passo(texto, "Raspar participações (login)")
+    for nome in ("HOST", "CLIENT_ID", "CLIENT_SECRET", "PROJECT_ID", "ENV", "SECRET_PATH"):
+        linha = f"INFISICAL_{nome}: ${{{{ secrets.INFISICAL_{nome} }}}}"
+        assert linha in p and texto.count(linha) == 1
+
+
 def test_concorrencia_mantida(texto: str):
     assert "group: atualizar-dados" in texto
     assert "cancel-in-progress: false" in texto

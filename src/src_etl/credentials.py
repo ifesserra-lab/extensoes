@@ -17,7 +17,7 @@ import logging
 import os
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Callable, Literal, Mapping
+from typing import Any, Callable, Iterable, Literal, Mapping
 
 from tenacity import (
     Retrying,
@@ -100,6 +100,20 @@ def mask(value: str) -> str:
     if len(value) <= 2:
         return "*" * len(value)
     return value[:2] + "*" * (len(value) - 2)
+
+
+def _ocultar_no_log_do_actions(valores: Iterable[str]) -> None:
+    """No GitHub Actions, registra os valores para serem ocultados (``***``) no log.
+
+    O runner só oculta sozinho os GitHub Secrets; o que vem do Infisical apareceria em
+    texto puro, por exemplo na mensagem de erro do Playwright quando um ``fill`` falha.
+    """
+
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    for valor in valores:
+        escapado = valor.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+        print(f"::add-mask::{escapado}", flush=True)
 
 
 # ------------------------------------------------------------------ leitura do .env (R4)
@@ -410,6 +424,7 @@ def resolve_credentials(
     infisical = config or resolve_infisical_config(env_path)
     segredos = fetch_required_secrets(infisical, client=client)
     mapeados = {destino: segredos[origem] for origem, destino in SECRET_MAPPING}
+    _ocultar_no_log_do_actions(mapeados.values())
     log.info(
         "Credenciais do SRC obtidas do Infisical em runtime (USER=%s); não persistidas.",
         mask(mapeados["USER"]),

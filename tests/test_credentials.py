@@ -339,3 +339,23 @@ def test_load_env_values_quote_aware(tmp_path: Path) -> None:
     assert valores["USER"] == "u#1"
     assert valores["PASSWORD"] == "p=w"
     assert valores["VAZIO"] == ""
+
+
+# ------------------------------------------------------------------ ocultação no log do Actions
+def test_actions_oculta_valores_do_infisical(tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+                                             capsys: pytest.CaptureFixture[str]) -> None:
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    segredos = {"src-user": "usuario-ficticio", "src-password": "100%ficticia"}
+    resolve_credentials(tmp_path / "inexistente.env", client=FakeClient(segredos),
+                        config=_config(tmp_path))
+    assert capsys.readouterr().out.splitlines() == [
+        "::add-mask::usuario-ficticio", "::add-mask::100%25ficticia",
+    ]
+
+
+def test_fora_do_actions_nada_e_impresso(tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+                                         capsys: pytest.CaptureFixture[str]) -> None:
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    resolve_credentials(tmp_path / "inexistente.env", client=FakeClient(_segredos()),
+                        config=_config(tmp_path))
+    assert capsys.readouterr().out == ""
