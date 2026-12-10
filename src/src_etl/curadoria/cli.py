@@ -2,7 +2,7 @@
 
 Exemplos:
     src-etl-curadoria validar                     # usado no CI dos Pull Requests
-    src-etl-curadoria aplicar --acoes data/serra  # usado na atualização semanal
+    src-etl-curadoria aplicar                     # usado na atualização semanal
 """
 
 from __future__ import annotations
@@ -21,6 +21,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = parser.add_subparsers(dest="comando", required=True)
     p_aplicar = sub.add_parser("aplicar", help="Corrige as ações e publica o relatório")
     p_aplicar.add_argument("--acoes", default=str(pipeline.ACOES_PADRAO))
+    p_aplicar.add_argument("--part", default=str(pipeline.PARTICIPACOES_PADRAO))
     p_aplicar.add_argument("--relatorio", default=str(pipeline.RELATORIO_PADRAO))
     p_validar = sub.add_parser("validar", help="Confere o arquivo; sai com 1 se houver problema")
     for p in (p_aplicar, p_validar):
@@ -35,7 +36,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"curadoria válida: {args.arquivo}")
         return 1 if problemas else 0
 
-    rel = pipeline.aplicar(args.acoes, args.arquivo, args.relatorio)
+    rel = pipeline.aplicar(args.acoes, args.arquivo, args.relatorio, args.part)
     n = rel["counts"]
     resumo = (f"Curadoria: {n['applied']} aplicadas, {n['already_matched']} já iguais, "
               f"{n['conflict']} conflitos, {n['invalid']} inválidas, "

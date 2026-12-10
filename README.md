@@ -189,12 +189,13 @@ Todo campo vazio é inferido quando possível, em qualquer natureza de ação (d
 ## Curadoria (correções com prioridade sobre o SRC)
 
 As correções feitas no research_hub ficam em `estado/curadoria.json` e são reaplicadas a cada rodada. O arquivo
-só muda por Pull Request, e o CI o confere. O resultado de cada correção sai em
+só muda por Pull Request, e o CI o confere. Dá para corrigir campos de
+uma ação e a grafia do nome de uma pessoa em todas as ações. O resultado de cada correção sai em
 `docs/api/curadoria_relatorio.json`. Formato: [contrato](specs/003-curadoria/contracts/curadoria.md).
 
 ```bash
 src-etl-curadoria validar                     # confere o arquivo
-src-etl-curadoria aplicar --acoes data/serra  # corrige as ações raspadas, antes de consolidar
+src-etl-curadoria aplicar                     # corrige os dados raspados, antes de consolidar
 ```
 
 > O repositório é público: nunca coloque CPF, e-mail ou telefone no arquivo.

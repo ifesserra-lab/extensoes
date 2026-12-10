@@ -318,6 +318,11 @@ def exportar_api(
                         "coordena": len(p["coordena"]), "equipe": len(p["participa"]),
                         "imp_coord": imp_coord, "imp_eq": imp_eq, "impacto": imp_coord + imp_eq,
                         "url": f"api/extensionistas/{p['slug']}.json"})
+    # quem mudou de nome (ou saiu do SRC) não pode continuar publicado com o nome antigo
+    atuais = {p["slug"] for p in pessoas} | {"index", "todos"}
+    for arq in (api / "extensionistas").glob("*.json") if pessoas else ():
+        if arq.stem not in atuais:
+            arq.unlink()
     _grava(api / "extensionistas" / "index.json", idx_ext)
     # lista completa (todos os extensionistas com trajetória e resumo) num só arquivo
     _grava(api / "extensionistas" / "todos.json", todos_ext)
