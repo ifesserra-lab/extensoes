@@ -6,11 +6,16 @@ capturando o id de cada ação (via iframe do dialog "Detalhes").
 
 from __future__ import annotations
 
+import asyncio
 import re
 from dataclasses import dataclass, field
 from urllib.parse import parse_qs, urljoin, urlparse
 
+from playwright.async_api import Error as PlaywrightError
 from playwright.async_api import async_playwright
+
+from .erros import FalhaDeColeta
+from .paginacao import proxima_pagina
 
 CONSULTA_URL = "https://src.ifes.edu.br/src/public/consulta-acao.xhtml"
 BASE = "https://src.ifes.edu.br/src/public/"
@@ -19,6 +24,8 @@ BASE = "https://src.ifes.edu.br/src/public/"
 _DD_CAMPUS = "j_idt47:j_idt64"
 _BTN_PESQUISAR = "j_idt47:j_idt92"
 _TABELA = "j_idt47:dtblAcoes"
+
+TENTATIVAS = 3
 
 
 @dataclass
@@ -56,8 +63,15 @@ async def listar_campi(*, headless: bool = True) -> list[str]:
     return [o for o in opts if o and o.lower() != "selecione"]
 
 
-async def _selecionar_e_pesquisar(page, campus: str) -> int:
-    """Abre a consulta, seleciona o campus, pesquisa e devolve o total de páginas."""
+def _ler_paginador(texto: str | None) -> tuple[int, int | None]:
+    """(páginas, ações) de "Exibindo registros 1 até 10 - Total: 207 - Página: 1/21"."""
+    paginas = re.search(r"/(\d+)", texto or "")
+    acoes = re.search(r"Total:\s*(\d+)", texto or "")
+    return (int(paginas[1]) if paginas else 1), (int(acoes[1]) if acoes else None)
+
+
+async def _selecionar_e_pesquisar(page, campus: str) -> tuple[int, int | None]:
+    """Abre a consulta, seleciona o campus, pesquisa e devolve (páginas, ações)."""
     await page.goto(CONSULTA_URL, wait_until="networkidle")
     await page.locator(f"[id='{_DD_CAMPUS}']").click()
     await page.wait_for_selector(f"[id='{_DD_CAMPUS}_panel']")
@@ -66,11 +80,8 @@ async def _selecionar_e_pesquisar(page, campus: str) -> int:
     await page.locator(f"[id='{_BTN_PESQUISAR}']").click()
     await page.wait_for_selector(
         f"[id='{_TABELA}'] tbody tr button[title='Detalhes']", timeout=20000)
-    total = 1
-    cur = await page.locator(f"[id='{_TABELA}'] .ui-paginator-current").first.text_content()
-    if cur and (m := re.search(r"/(\d+)", cur)):
-        total = int(m.group(1))
-    return total
+    return _ler_paginador(
+        await page.locator(f"[id='{_TABELA}'] .ui-paginator-current").first.text_content())
 
 
 async def _scrape_pagina(page, log) -> list[LinhaAcao]:
@@ -105,27 +116,15 @@ async def _scrape_pagina(page, log) -> list[LinhaAcao]:
 
 
 async def _proxima_pagina(page) -> None:
-    """Avança de página esperando o indicador mudar (evita re-raspar/pular)."""
-    atual = await page.locator(f"[id='{_TABELA}'] .ui-paginator-current").first.text_content()
-    await page.locator(f"[id='{_TABELA}'] .ui-paginator-next").first.click()
-    try:
-        await page.wait_for_function(
-            """([sel, prev]) => {
-                const e = document.querySelector(sel + ' .ui-paginator-current');
-                return e && e.textContent.trim() !== prev;
-            }""",
-            arg=[f"[id='{_TABELA}']", (atual or "").strip()],
-            timeout=10000,
-        )
-    except Exception:
-        await page.wait_for_timeout(1000)
+    if not await proxima_pagina(page, f"[id='{_TABELA}']"):
+        raise FalhaDeColeta("a lista de ações acabou antes da última página")
 
 
 async def _worker(browser, campus: str, quais: set[int], wid: int, log) -> list[LinhaAcao]:
     """Um worker: percorre todas as páginas, mas só raspa as suas (round-robin)."""
     ctx = await browser.new_context(viewport={"width": 1440, "height": 900})
     page = await ctx.new_page()
-    total = await _selecionar_e_pesquisar(page, campus)
+    total, _ = await _selecionar_e_pesquisar(page, campus)
     coletados: list[LinhaAcao] = []
     for pag in range(1, total + 1):
         if pag in quais:
@@ -155,15 +154,37 @@ async def coletar_campus(
         on_progress: callback(msg:str) para logs de progresso.
         workers: nº de abas paralelas (público, sem login). >1 divide as páginas
                  em round-robin entre workers e ignora max_acoes.
+
+    Levanta FalhaDeColeta se, após TENTATIVAS, vierem menos ações do que o total
+    que o próprio SRC informa.
     """
     log = on_progress or (lambda _m: None)
+    parcial = bool(max_acoes) and workers <= 1
+    motivo = ""
+    for tent in range(1, TENTATIVAS + 1):
+        try:
+            linhas, esperado = await _coletar_uma_vez(
+                campus, headless=headless, max_acoes=max_acoes, log=log, workers=workers)
+            obtidas = len({ln.acao_id for ln in linhas if ln.acao_id})
+            if parcial or (esperado is not None and obtidas == esperado):
+                return linhas
+            motivo = f"{obtidas} ações coletadas, mas o SRC informa {esperado}"
+        except (FalhaDeColeta, PlaywrightError) as e:
+            motivo = str(e).split("\n")[0]
+        log(f"[{campus}] tentativa {tent}/{TENTATIVAS} incompleta: {motivo}")
+    raise FalhaDeColeta(f"{campus}: {motivo}")
 
+
+async def _coletar_uma_vez(
+    campus: str, *, headless: bool, max_acoes: int | None, log, workers: int,
+) -> tuple[list[LinhaAcao], int | None]:
+    """Uma passada completa pela consulta: (ações únicas, total informado pelo SRC)."""
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=headless)
 
         # descobre o total de páginas
         page0 = await browser.new_page(viewport={"width": 1440, "height": 900})
-        total = await _selecionar_e_pesquisar(page0, campus)
+        total, esperado = await _selecionar_e_pesquisar(page0, campus)
         log(f"{campus}: {total} páginas" + (f" | {workers} workers" if workers > 1 else ""))
 
         if workers <= 1:
@@ -174,21 +195,24 @@ async def coletar_campus(
                 if max_acoes and len(_dedup(coletados)) >= max_acoes:
                     await browser.close()
                     log(f"limite max_acoes={max_acoes} atingido")
-                    return _dedup(coletados)[:max_acoes]
+                    return _dedup(coletados)[:max_acoes], esperado
                 if pag < total:
                     await _proxima_pagina(page0)
             await browser.close()
-            return _dedup(coletados)
+            return _dedup(coletados), esperado
 
         # paralelo: cada worker cuida de páginas pag onde (pag-1) % workers == w
         await page0.close()
-        import asyncio
         k = min(workers, total)
         tarefas = [
             _worker(browser, campus, {pag for pag in range(1, total + 1) if (pag - 1) % k == w},
                     w, log)
             for w in range(k)
         ]
-        partes = await asyncio.gather(*tarefas)
+        # espera todos antes de propagar um erro: fechar o navegador no meio sujaria o log
+        partes = await asyncio.gather(*tarefas, return_exceptions=True)
         await browser.close()
-        return _dedup([linha for parte in partes for linha in parte])
+        for parte in partes:
+            if isinstance(parte, BaseException):
+                raise parte
+        return _dedup([linha for parte in partes for linha in parte]), esperado

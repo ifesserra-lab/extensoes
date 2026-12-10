@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import sys
 
+from .etl.erros import FalhaDeColeta
 from .etl.pipeline import run
 from .etl.scraper import listar_campi
 import asyncio
@@ -42,14 +43,19 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     campus = None if args.all else args.campus
-    dados = run(
-        campus,
-        out_dir=args.out,
-        headless=headless,
-        max_acoes=args.max,
-        workers=args.workers,
-        on_progress=lambda m: print(f"[src-etl] {m}", file=sys.stderr),
-    )
+    try:
+        dados = run(
+            campus,
+            out_dir=args.out,
+            headless=headless,
+            max_acoes=args.max,
+            workers=args.workers,
+            on_progress=lambda m: print(f"[src-etl] {m}", file=sys.stderr),
+        )
+    except FalhaDeColeta as e:
+        # Código != 0: sem isto, as ações que faltaram sumiriam do painel.
+        print(f"ERRO: coleta incompleta — {e}", file=sys.stderr)
+        return 2
     total = sum(len(v) for v in dados.values())
     print(f"{total} ações em {len(dados)} campus(es) salvas em {args.out}")
     return 0

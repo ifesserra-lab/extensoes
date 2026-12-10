@@ -17,6 +17,7 @@ from typing import Iterable
 import httpx
 
 from .detail import USER_AGENT, fetch_detalhe
+from .erros import FalhaDeColeta
 from .gerenciar import coletar_participacoes
 from .models import Acao, AcaoParticipacoes
 from .scraper import coletar_campus, listar_campi
@@ -36,6 +37,22 @@ async def _resolver_campi(campus: CampusArg, *, headless: bool) -> list[str]:
     if isinstance(campus, str):
         return [campus]
     return list(campus)
+
+
+async def _detalhe(acao_id: str, cli: httpx.Client, log, tentativas: int = 3) -> dict[str, str]:
+    """Detalhe da ação, com novas tentativas; falha em vez de deixar a ação de fora."""
+    motivo = ""
+    for tent in range(1, tentativas + 1):
+        try:
+            if campos := fetch_detalhe(acao_id, client=cli):
+                return campos
+            motivo = "página sem dados"
+        except httpx.HTTPError as e:
+            motivo = str(e) or type(e).__name__
+        log(f"  ! detalhe da ação {acao_id}, tentativa {tent}/{tentativas}: {motivo}")
+        if tent < tentativas:
+            await asyncio.sleep(2 * tent)
+    raise FalhaDeColeta(f"detalhe da ação {acao_id}: {motivo}")
 
 
 async def extrair_campus(
@@ -59,11 +76,7 @@ async def extrair_campus(
             if not ref.acao_id:
                 log(f"  ! sem acao_id, pulando linha {ref.linha}")
                 continue
-            try:
-                campos = fetch_detalhe(ref.acao_id, client=cli)
-            except Exception as e:  # segue em caso de falha pontual
-                log(f"  ! erro detalhe acao={ref.acao_id}: {e}")
-                continue
+            campos = await _detalhe(ref.acao_id, cli, log)
             acoes.append(
                 Acao.from_labels(ref.acao_id, campos, url_detalhe=ref.url_detalhe, campus=campus)
             )
