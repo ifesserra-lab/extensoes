@@ -76,7 +76,7 @@ jobs:
         run: src-etl-part --from-index data/serra/_index.json --out data/participacoes --workers 3
 
       - name: Aplicar curadoria (correções com prioridade sobre o SRC)
-        run: src-etl-curadoria aplicar --acoes data/serra --part data/participacoes
+        run: src-etl-curadoria aplicar --acoes data/serra
 
       - name: Consolidar
         run: src-etl-consolidate --out data/serra_consolidado.json

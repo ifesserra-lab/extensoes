@@ -68,7 +68,7 @@ if [ "${SRC_SKIP_SCRAPE:-0}" != "1" ]; then
   esac
 
   log "5/9 aplicando a curadoria…"
-  "$VENV/src-etl-curadoria" aplicar --acoes data/serra --part data/participacoes >>"$LOG" 2>&1 || falha "src-etl-curadoria aplicar"
+  "$VENV/src-etl-curadoria" aplicar --acoes data/serra >>"$LOG" 2>&1 || falha "src-etl-curadoria aplicar"
 
   log "6/9 consolidando…"
   "$VENV/src-etl-consolidate" --out data/serra_consolidado.json >>"$LOG" 2>&1 || falha "src-etl-consolidate"

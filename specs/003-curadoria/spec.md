@@ -19,9 +19,7 @@ e são reaplicadas a cada rodada **com prioridade sobre o SRC**. O formato está
 
 - **Campos aceitos nesta versão**: `Campus`, `Coordenador(a)`, `Natureza`, `Tipo ação`,
   `Grande área conhecimento` e `Área temática principal`. Os demais são recusados.
-- **Grafia de nomes**: é a correção mais comum, e a maioria das pessoas só aparece na equipe de execução, que não
-  é campo da ação. Por isso há a operação `rename_person`: corrige a pessoa em todas as ações de uma vez. A
-  identidade é a mesma do site: o nome sem acentos nem maiúsculas.
+- **Grafia de nomes**: usa `set_field` em `Coordenador(a)`, com uma operação por ação em que o nome aparece.
 - **Valores fechados**: exceto `Coordenador(a)`, só valem os valores que existem no SRC. Um valor novo no SRC
   exige atualizar `src_etl/curadoria/models.py`.
 - **Quando aplica**: depois das categorias e das participações, e **antes** de consolidar. A issue pedia depois;
@@ -39,16 +37,11 @@ e são reaplicadas a cada rodada **com prioridade sobre o SRC**. O formato está
 - **FR-003**: arquivo ausente ou inválido e operação inválida nunca interrompem a rodada.
 - **FR-004**: operação com CPF, e-mail ou telefone é recusada, e o valor não é copiado para log nem relatório.
 - **FR-005**: `src-etl-curadoria validar` roda no CI dos Pull Requests e falha se houver problema no arquivo.
-- **FR-006**: um nome corrigido vale para a coordenação e a equipe de todas as ações, e a página com a grafia antiga
-  deixa de ser publicada.
-- **FR-007**: o relatório nunca revela quem está no público-alvo.
 
 ## Limitações
 
 - Corrigir `Campus` não tira a ação do painel: ela continua entre as ações raspadas do campus Serra.
-- Corrigir `Coordenador(a)` troca o coordenador da ação e não mexe na equipe. Para grafia, use `rename_person`.
-- `rename_person` junta as duas pessoas se `new_value` já for o nome de outra. O mantenedor confere no PR.
-- Os `.odt` de `docs/relatorios-odt` não são gerados na rodada e ficam com o nome antigo até serem refeitos.
+- Corrigir `Coordenador(a)` não muda o nome da pessoa na equipe de execução, que vem das participações.
 - `validar` não sabe se a ação existe nem se o `processo` confere: isso só aparece no relatório da rodada.
 - O repositório é público: o arquivo fica no histórico do git. Um dado pessoal num PR já foi publicado, mesmo
   que o CI o recuse.

@@ -52,12 +52,17 @@ def tem_pii(texto: str) -> bool:
     return bool(_RE_PII.search(texto))
 
 
-class _Base(BaseModel):
-    """O que toda operação tem."""
+class Operacao(BaseModel):
+    """Uma correção: ``field`` da ação ``acao_id`` passa a valer ``new_value``."""
 
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
     op_id: str = Field(pattern=_RE_UUID)
+    op: Literal["set_field"]
+    acao_id: str = Field(pattern=_RE_ACAO_ID)
+    processo: str = Field(min_length=1)
+    field: str = Field(min_length=1)
+    old_value: Optional[str]
     new_value: str = Field(min_length=1, max_length=200)
     reason: str = Field(min_length=1)
     author: str = Field(min_length=1)
@@ -69,26 +74,6 @@ class _Base(BaseModel):
         if not isinstance(v, str):  # sem isto, o pydantic aceitaria um número como época Unix
             raise ValueError("created_at deve ser texto ISO 8601")
         return v
-
-
-class CorrecaoCampo(_Base):
-    """``field`` da ação ``acao_id`` passa a valer ``new_value``."""
-
-    op: Literal["set_field"]
-    acao_id: str = Field(pattern=_RE_ACAO_ID)
-    processo: str = Field(min_length=1)
-    field: str = Field(min_length=1)
-    old_value: Optional[str]
-
-
-class CorrecaoNome(_Base):
-    """A pessoa ``old_value`` passa a se chamar ``new_value`` em todas as ações."""
-
-    op: Literal["rename_person"]
-    old_value: str = Field(min_length=1)
-
-
-Operacao = CorrecaoCampo | CorrecaoNome
 
 
 Desfecho = Literal[
@@ -104,7 +89,6 @@ class Resultado:
     """Desfecho de uma operação. Só guarda valores seguros para publicar."""
 
     op_id: Optional[str]
-    op: Optional[str]
     acao_id: Optional[str]
     field: Optional[str]
     outcome: Desfecho

@@ -37,21 +37,14 @@ def rodada(tmp_path):
     acoes, arquivo, rel = tmp_path / "serra", tmp_path / "curadoria.json", tmp_path / "rel.json"
     acoes.mkdir()
 
-    def rodar(ops, *acoes_src, raspar: bool = True, texto: str | None = None, pessoas=()):
-        part = tmp_path / "part"
+    def rodar(ops, *acoes_src, raspar: bool = True, texto: str | None = None):
         if ops is not None or texto is not None:
             arquivo.write_text(texto if texto is not None else
                                json.dumps({"format_version": 1, "operations": ops}), encoding="utf-8")
         if raspar:
             for a in acoes_src or (_acao(),):
                 (acoes / f"acao_{a['acao_id']}.json").write_text(json.dumps(a), encoding="utf-8")
-            part.mkdir(exist_ok=True)
-            listas = {t: [{"Nome": n, "Função": "Docente"} for tipo, n in pessoas if tipo == t]
-                      for t in ("publico_alvo", "equipe_execucao")}
-            (part / "participacoes_1.json").write_text(json.dumps(
-                {"processo": PROC, "atividades": [{"atividade_id": "7", "atividade": "Aula", **listas}]}),
-                encoding="utf-8")
-        pipeline.aplicar(acoes, arquivo, rel, part)
+        pipeline.aplicar(acoes, arquivo, rel)
         return json.loads(rel.read_text(encoding="utf-8"))
 
     rodar.ler = lambda i="108": json.loads((acoes / f"acao_{i}.json").read_text(encoding="utf-8"))
@@ -167,108 +160,6 @@ def test_old_value_nulo_equivale_a_vazio(rodada):
     assert r["outcome"] == "applied"
 
 
-# ------------------------------------------------------------------ grafia do nome
-def _nome(antigo="Joao da Silva", novo="João da Silva", **kw) -> dict:
-    return {"op_id": ID_1, "op": "rename_person", "old_value": antigo, "new_value": novo,
-            "reason": "grafia", "author": "curador1", "created_at": "2026-12-10T12:00:00Z", **kw}
-
-
-def _nomes(rodada) -> dict:
-    [ativ] = json.loads((rodada.dir / "part" / "participacoes_1.json").read_text(encoding="utf-8"))["atividades"]
-    return {t: [p["Nome"] for p in ativ[t]] for t in ("publico_alvo", "equipe_execucao")}
-
-
-@pytest.mark.parametrize("antigo, novo", [
-    ("Joao da Silva", "João da Silva"),     # só acento
-    ("JOAO DA SILVA", "João da Silva"),     # caixa diferente da do SRC
-    ("Joao da Silva", "Jonas da Silva"),    # outra letra
-])
-def test_nome_corrigido_em_todas_as_acoes(rodada, antigo, novo):
-    acoes = [_acao(**{"Coordenador(a)": "Joao da Silva"}), _acao(acao_id="109", **{"Coordenador(a)": "Ana"}),
-             _acao(acao_id="110", **{"Coordenador(a)": "Joao  da Silva"})]
-    [r] = rodada([_nome(antigo, novo)], *acoes, pessoas=[
-        ("equipe_execucao", "Joao da Silva"), ("equipe_execucao", "Ana"), ("publico_alvo", "Joao da Silva")])["operations"]
-    assert (r["op"], r["outcome"], r["source_value"]) == ("rename_person", "applied", "Joao da Silva")
-    assert [rodada.ler(i)["Coordenador(a)"] for i in ("108", "109", "110")] == [novo, "Ana", novo]
-    assert _nomes(rodada) == {"equipe_execucao": [novo, "Ana"], "publico_alvo": [novo]}
-
-
-def test_nome_de_quem_so_esta_na_equipe(rodada):
-    [r] = rodada([_nome()], pessoas=[("equipe_execucao", "Joao da Silva")])["operations"]
-    assert r["outcome"] == "applied" and _nomes(rodada)["equipe_execucao"] == ["João da Silva"]
-
-
-def test_nome_ja_corrigido_no_src(rodada):
-    [r] = rodada([_nome()], pessoas=[("equipe_execucao", "João da Silva")])["operations"]
-    assert r["outcome"] == "already_matched"
-
-
-def test_publico_alvo_nao_e_revelado(rodada):
-    """Dizer `applied` contaria que a pessoa participou: o público-alvo não é publicado."""
-    [r] = rodada([_nome()], pessoas=[("publico_alvo", "Joao da Silva")])["operations"]
-    assert r["outcome"] == "missing_record" and _nomes(rodada)["publico_alvo"] == ["Joao da Silva"]
-
-
-def test_duas_grafias_para_a_mesma_pessoa_vence_a_mais_recente(rodada):
-    rel = rodada([_nome(novo="João Silva", created_at="2026-12-11T00:00:00Z"), _nome("JOÃO DA SILVA", "João S.", op_id=ID_2)],
-                 pessoas=[("equipe_execucao", "Joao da Silva")])
-    assert [(r["op_id"], r["outcome"]) for r in rel["operations"]] == [(ID_1, "applied"), (ID_2, "superseded")]
-    assert _nomes(rodada)["equipe_execucao"] == ["João Silva"]
-
-
-def test_correcoes_de_nome_nao_se_encadeiam(rodada):
-    rodada([_nome("Ana", "Bia"), _nome("Bia", "Caio", op_id=ID_2)],
-           pessoas=[("equipe_execucao", "Ana"), ("equipe_execucao", "Bia")])
-    assert _nomes(rodada)["equipe_execucao"] == ["Bia", "Caio"]
-
-
-def test_grafia_vale_tambem_sobre_coordenador_corrigido(rodada):
-    rodada([_op(field="Coordenador(a)", old_value="Fulana de Tal", new_value="Joao da Silva"), _nome(op_id=ID_2)],
-           pessoas=[("equipe_execucao", "Joao da Silva")])
-    assert rodada.ler()["Coordenador(a)"] == "João da Silva"
-
-
-@pytest.mark.parametrize("ruim, motivo", [
-    ({"new_value": CPF}, "dado pessoal"), ({"old_value": "a@b.com.br"}, "dado pessoal"),
-    ({"old_value": None}, "valor inválido: old_value"), ({"new_value": " "}, "valor inválido: new_value"),
-    ({"new_value": "\u674e"}, "nome sem letras"), ({"acao_id": "108"}, "campo desconhecido na operação"),
-])
-def test_nome_invalido(rodada, ruim, motivo):
-    [r] = rodada([_nome(**ruim)], pessoas=[("equipe_execucao", "Joao da Silva")])["operations"]
-    assert (r["outcome"], r["reason"]) == ("invalid", motivo)
-    assert _nomes(rodada)["equipe_execucao"] == ["Joao da Silva"]
-
-
-def test_nome_repetir_nao_muda_e_retirar_desfaz(rodada):
-    pessoas = [("equipe_execucao", "Joao da Silva"), ("publico_alvo", "Joao da Silva")]
-    arq = rodada.dir / "part" / "participacoes_1.json"
-    rodada([], pessoas=pessoas)
-    original = json.loads(arq.read_text(encoding="utf-8"))
-    rodada([_nome()], pessoas=pessoas)
-    antes, rel = arq.read_bytes(), rodada.relatorio.read_bytes()
-    rodada([_nome()], raspar=False)
-    assert (arq.read_bytes(), rodada.relatorio.read_bytes()) == (antes, rel)
-    rodada([], raspar=False)
-    assert json.loads(arq.read_text(encoding="utf-8")) == original
-
-
-def test_pessoa_com_duas_grafias_vira_uma_so_na_api(rodada):
-    d, api = rodada.dir, rodada.dir / "docs" / "api"
-    src = _acao(**{"Coordenador(a)": "Jessica Souza"})
-
-    def publicar(ops):
-        rodada(ops, src, pessoas=[("equipe_execucao", "Jessika Souza")])
-        cons = consolidar(d / "serra", d / "part", d / "cons.json")
-        exportar_api(cons, d / "serra", d / "part", d / "formandos", d / "docs")
-        return sorted(f.stem for f in (api / "extensionistas").glob("*.json") if f.stem not in ("index", "todos"))
-
-    assert publicar([]) == ["jessica-souza", "jessika-souza"]
-    assert publicar([_nome("Jessika Souza", "Jéssica Souza"), _nome("Jessica Souza", "Jéssica Souza", op_id=ID_2)]) \
-        == ["jessica-souza"]
-    tudo = "".join(f.read_text(encoding="utf-8") for f in api.rglob("*.json"))
-    assert "Jessika" not in tudo and "Jessica" not in tudo and "Jéssica Souza" in tudo
-
-
 # ------------------------------------------------------------------ arquivo
 @pytest.mark.parametrize("texto, motivo", [
     ("{", "JSON inválido ou ilegível"),
@@ -326,7 +217,6 @@ def test_dado_pessoal_nunca_aparece(rodada, capsys, monkeypatch):
     monkeypatch.setattr(pipeline, "RELATORIO_PADRAO", rodada.relatorio)
     cli.main(["validar", "--arquivo", str(rodada.arquivo)])
     cli.main(["aplicar", "--arquivo", str(rodada.arquivo), "--acoes", str(rodada.dir / "serra"),
-              "--part", str(rodada.dir / "part"),
               "--relatorio", str(rodada.relatorio)])
     cap = capsys.readouterr()
     publicado = rodada.relatorio.read_text(encoding="utf-8") + cap.out + cap.err
@@ -365,7 +255,6 @@ def test_cli_aplicar_nunca_falha_por_causa_do_arquivo(rodada, capsys, monkeypatc
     monkeypatch.setenv("GITHUB_ACTIONS", "true")
     rodada(ops)
     assert cli.main(["aplicar", "--acoes", str(rodada.dir / "serra"), "--arquivo", str(rodada.arquivo),
-                     "--part", str(rodada.dir / "part"),
                      "--relatorio", str(rodada.relatorio)]) == 0
     assert capsys.readouterr().out.startswith(marca + "Curadoria: 0 aplicadas")
 
@@ -388,6 +277,26 @@ def test_correcao_chega_a_tudo_o_que_e_publicado(rodada):
     assert ler("painel.json")["forproex"]["programas"] == 1
     tudo = "".join(f.read_text(encoding="utf-8") for f in api.rglob("*.json"))
     assert "Fulana" not in tudo and "_curadoria" not in tudo
+
+
+def test_grafia_do_coordenador_troca_a_pagina_da_pessoa(rodada):
+    d, pessoas = rodada.dir, rodada.dir / "docs" / "api" / "extensionistas"
+    src = _acao(**{"Coordenador(a)": "Jessika Souza"})
+
+    def publicar(ops):
+        rodada(ops, src)
+        cons = consolidar(d / "serra", d / "part", d / "cons.json")
+        exportar_api(cons, d / "serra", d / "part", d / "formandos", d / "docs")
+        return sorted(f.stem for f in pessoas.glob("*.json") if f.stem not in ("index", "todos"))
+
+    assert publicar([]) == ["jessika-souza"]
+    assert publicar([_op(field="Coordenador(a)", old_value="Jessika Souza", new_value="Jéssica Souza")]) \
+        == ["jessica-souza"]
+
+
+def test_so_existe_set_field(rodada):
+    [r] = rodada([_op(op="rename_person")])["operations"]
+    assert (r["outcome"], r["reason"]) == ("invalid", "valor inválido: op")
 
 
 def test_campos_aceitos():

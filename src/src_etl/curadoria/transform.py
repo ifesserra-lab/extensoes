@@ -4,15 +4,11 @@ from __future__ import annotations
 
 import re
 from collections import Counter
-from typing import Any, Iterable, Mapping, Optional
+from typing import Any, Mapping, Optional
 
 from pydantic import ValidationError
 
-from ..dashboard.extensionistas import _norm  # a mesma identidade de pessoa usada no site
-from .models import (
-    _RE_ACAO_ID, _RE_UUID, CAMPOS_ACEITOS, CorrecaoCampo, CorrecaoNome, Desfecho, Operacao, Resultado,
-    tem_pii,
-)
+from .models import _RE_ACAO_ID, _RE_UUID, CAMPOS_ACEITOS, Operacao, Resultado, tem_pii
 
 # valores originais do SRC dos campos corrigidos, guardados na própria ação (só em data/)
 CHAVE_ORIGINAIS = "_curadoria"
@@ -33,7 +29,6 @@ def _identificar(bruta: Any) -> dict[str, Optional[str]]:
     campo = bruta.get("field") if isinstance(bruta, dict) else None
     return {
         "op_id": _seguro(bruta, "op_id", _RE_UUID),
-        "op": _seguro(bruta, "op", "set_field|rename_person"),
         "acao_id": _seguro(bruta, "acao_id", _RE_ACAO_ID),
         "field": campo if isinstance(campo, str) and campo in CAMPOS_ACEITOS else None,
     }
@@ -63,18 +58,14 @@ def validar_operacoes(brutas: list[Any]) -> list[Operacao | str]:
             saida.append("dado pessoal")
             continue
         try:
-            modelo = CorrecaoNome if bruta.get("op") == "rename_person" else CorrecaoCampo
-            op = modelo.model_validate(bruta)
+            op = Operacao.model_validate(bruta)
         except ValidationError as exc:
             saida.append(_motivo_schema(exc))
             continue
-        campo = op.field if isinstance(op, CorrecaoCampo) else None
-        if campo is not None and campo not in CAMPOS_ACEITOS:
+        if op.field not in CAMPOS_ACEITOS:
             saida.append("campo não aceito")
-        elif campo and (validos := CAMPOS_ACEITOS[campo]) is not None and op.new_value not in validos:
+        elif (validos := CAMPOS_ACEITOS[op.field]) is not None and op.new_value not in validos:
             saida.append("new_value não existe no SRC para este campo")
-        elif campo is None and not (_norm(op.old_value) and _norm(op.new_value)):
-            saida.append("nome sem letras")
         elif repetidos[op.op_id.lower()] > 1:
             saida.append("op_id repetido")
         else:
@@ -94,7 +85,7 @@ def restaurar(acao: Mapping[str, Any]) -> dict[str, Any]:
 
 
 def corrigir(acao: Mapping[str, Any], correcoes: Mapping[str, str]) -> dict[str, Any]:
-    """Aplica as correções sobre os dados do SRC (de uma ação ou de uma participação). Idempotente."""
+    """Aplica as correções sobre os dados do SRC. Idempotente."""
     nova = restaurar(acao)
     if not correcoes:
         return nova
@@ -106,92 +97,52 @@ def corrigir(acao: Mapping[str, Any], correcoes: Mapping[str, str]) -> dict[str,
     return nova
 
 
-def trocar_nome(nome: Any, nomes: Mapping[str, str]) -> Optional[str]:
-    """O nome corrigido, ou ``None`` se não há o que corrigir. ``nomes``: nome normalizado -> grafia certa."""
-    novo = nomes.get(_norm(nome))
-    return novo if novo is not None and novo != _texto(nome) else None
-
-
-def _avaliar_campo(op: CorrecaoCampo, acao: Mapping[str, Any]) -> Resultado:
-    origem = _texto(acao.get(op.field))
-    if origem == _texto(op.new_value):
-        desfecho, motivo = "already_matched", None
-    elif origem == _texto(op.old_value):
-        desfecho, motivo = "applied", None
-    else:
-        desfecho, motivo = "conflict", "o SRC mudou para outro valor"
-    return _resultado(op, desfecho, motivo, origem)
-
-
-def _avaliar_nome(op: CorrecaoNome, grafias: Mapping[str, set[str]]) -> Resultado:
-    antigo, novo = _norm(op.old_value), _texto(op.new_value)
-    erradas = sorted(grafias.get(antigo, set()) - {novo})
-    if erradas:
-        return _resultado(op, "applied", None, erradas[0])
-    if _norm(novo) in grafias:
-        return _resultado(op, "already_matched", None, novo)
-    return _resultado(op, "missing_record", "pessoa não encontrada")
-
-
-def _resultado(op: Operacao, desfecho: Desfecho, motivo: Optional[str], origem: Optional[str] = None) -> Resultado:
-    return Resultado(
-        op_id=op.op_id, op=op.op, acao_id=getattr(op, "acao_id", None), field=getattr(op, "field", None),
-        outcome=desfecho, reason=motivo,
-        source_value=None if origem is None or tem_pii(origem) else origem)
-
-
 def avaliar(
-    brutas: list[Any], acoes: Mapping[str, Mapping[str, Any]], equipe: Iterable[str] = (),
-) -> tuple[list[Resultado], dict[str, dict[str, str]], dict[str, str]]:
-    """Desfecho de cada operação (na ordem do arquivo), correções por ação e correções de nome.
+    brutas: list[Any], acoes: Mapping[str, Mapping[str, Any]]
+) -> tuple[list[Resultado], dict[str, dict[str, str]]]:
+    """Desfecho de cada operação (na ordem do arquivo) e as correções por ação.
 
-    ``acoes``: ``acao_id`` -> ação como veio do SRC. ``equipe``: nomes das equipes de execução.
-    O público-alvo fica de fora: um desfecho sobre ele revelaria quem participou.
+    ``acoes``: ``acao_id`` -> ação como veio do SRC.
     """
-    grafias: dict[str, set[str]] = {}
-    for nome in [*(a.get("Coordenador(a)") for a in acoes.values()), *equipe]:
-        if _norm(nome):
-            grafias.setdefault(_norm(nome), set()).add(_texto(nome))
-
-    resultados: dict[int, Resultado] = {}
-    vencedoras: dict[tuple[str, str], tuple[int, Operacao]] = {}  # uma por ação e campo, ou por pessoa
+    resultados: list[Optional[Resultado]] = []
+    vencedoras: dict[tuple[str, str], tuple[int, Operacao]] = {}
     for i, (bruta, op) in enumerate(zip(brutas, validar_operacoes(brutas))):
+        ids = _identificar(bruta)
         if isinstance(op, str):
-            resultados[i] = Resultado(**_identificar(bruta), outcome="invalid", reason=op)
+            resultados.append(Resultado(**ids, outcome="invalid", reason=op))
             continue
-        if isinstance(op, CorrecaoNome):
-            chave = ("", _norm(op.old_value))
-        else:
-            chave = (op.acao_id, op.field)
-            acao = acoes.get(op.acao_id)
-            if acao is None:
-                resultados[i] = _resultado(op, "missing_record", "ação não existe")
+        ids = {"op_id": op.op_id, "acao_id": op.acao_id, "field": op.field}
+        acao = acoes.get(op.acao_id)
+        if acao is None:
+            resultados.append(Resultado(**ids, outcome="missing_record", reason="ação não existe"))
+            continue
+        if _texto(acao.get("Processo nº")) != _texto(op.processo):
+            resultados.append(Resultado(**ids, outcome="invalid", reason="processo divergente"))
+            continue
+        resultados.append(None)  # decidido abaixo: só uma operação vale por ação e campo
+        chave = (op.acao_id, op.field)
+        atual = vencedoras.get(chave)
+        if atual is not None:
+            perdedora = i if op.created_at < atual[1].created_at else atual[0]
+            resultados[perdedora] = Resultado(
+                **ids | {"op_id": brutas[perdedora]["op_id"].strip()},
+                outcome="superseded", reason="substituída por operação mais recente")
+            if perdedora == i:
                 continue
-            if _texto(acao.get("Processo nº")) != _texto(op.processo):
-                resultados[i] = _resultado(op, "invalid", "processo divergente")
-                continue
-        vence, perde = (i, op), vencedoras.get(chave)
-        if perde is not None:
-            if op.created_at < perde[1].created_at:
-                vence, perde = perde, vence
-            resultados[perde[0]] = _resultado(
-                perde[1], "superseded", "substituída por operação mais recente")
-        vencedoras[chave] = vence
+        vencedoras[chave] = (i, op)
 
     correcoes: dict[str, dict[str, str]] = {}
-    nomes: dict[str, str] = {}
-    for i, op in vencedoras.values():
-        if isinstance(op, CorrecaoNome):
-            resultados[i] = _avaliar_nome(op, grafias)
-            if resultados[i].outcome == "applied":
-                nomes[_norm(op.old_value)] = _texto(op.new_value)
+    for (acao_id, campo), (i, op) in vencedoras.items():
+        origem = _texto(acoes[acao_id].get(campo))
+        publicavel = None if tem_pii(origem) else origem
+        ids = {"op_id": op.op_id, "acao_id": acao_id, "field": campo}
+        if origem == _texto(op.new_value):
+            resultados[i] = Resultado(**ids, outcome="already_matched", source_value=publicavel)
+            continue
+        correcoes.setdefault(acao_id, {})[campo] = _texto(op.new_value)
+        if origem == _texto(op.old_value):
+            resultados[i] = Resultado(**ids, outcome="applied", source_value=publicavel)
         else:
-            resultados[i] = _avaliar_campo(op, acoes[op.acao_id])
-            if resultados[i].outcome != "already_matched":
-                correcoes.setdefault(op.acao_id, {})[op.field] = _texto(op.new_value)
-    # a grafia certa vale em todas as ações, inclusive sobre um coordenador já corrigido
-    for acao_id, acao in acoes.items():
-        atual = correcoes.get(acao_id, {}).get("Coordenador(a)", acao.get("Coordenador(a)"))
-        if (novo := trocar_nome(atual, nomes)) is not None:
-            correcoes.setdefault(acao_id, {})["Coordenador(a)"] = novo
-    return [resultados[i] for i in sorted(resultados)], correcoes, nomes
+            resultados[i] = Resultado(
+                **ids, outcome="conflict", reason="o SRC mudou para outro valor", source_value=publicavel)
+    return [r for r in resultados if r is not None], correcoes

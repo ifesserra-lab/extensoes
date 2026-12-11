@@ -16,7 +16,6 @@ from .models import DESFECHOS, VERSAO, Resultado
 log = logging.getLogger("src_etl.curadoria")
 
 ACOES_PADRAO = Path("data/serra")
-PARTICIPACOES_PADRAO = Path("data/participacoes")
 ARQUIVO_PADRAO = Path("estado/curadoria.json")
 RELATORIO_PADRAO = Path("docs/api/curadoria_relatorio.json")
 
@@ -60,47 +59,24 @@ def montar_relatorio(arquivo: Path | str, lido: ArquivoLido, resultados: list[Re
     }
 
 
-def _ler_jsons(pasta: Path | str, padrao: str) -> dict[Path, dict[str, Any]]:
-    return {p: json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(pasta).glob(padrao))}
-
-
-def _corrigir_nomes(participacao: dict[str, Any], nomes: dict[str, str]) -> dict[str, Any]:
-    """Corrige os nomes nas atividades; no público-alvo também, para a pessoa não virar duas."""
-    def corrigir(pessoa: dict[str, Any]) -> dict[str, Any]:
-        novo = transform.trocar_nome(transform.restaurar(pessoa).get("Nome"), nomes)
-        return transform.corrigir(pessoa, {"Nome": novo} if novo else {})
-
-    return {**participacao, "atividades": [
-        {**ativ, **{k: [corrigir(x) for x in ativ[k]] for k in ("publico_alvo", "equipe_execucao") if k in ativ}}
-        for ativ in participacao.get("atividades", [])]}
-
-
 def aplicar(
     acoes_dir: Path | str = ACOES_PADRAO,
     arquivo: Path | str = ARQUIVO_PADRAO,
     relatorio_path: Path | str = RELATORIO_PADRAO,
-    part_dir: Path | str = PARTICIPACOES_PADRAO,
 ) -> dict[str, Any]:
-    """Corrige as ações e as participações e publica o relatório, que também é devolvido.
+    """Corrige as ações em ``acoes_dir`` e publica o relatório, que também é devolvido.
 
     Problema no arquivo de curadoria nunca interrompe a rodada: vira resultado no relatório.
     """
     lido = ler_arquivo(arquivo)
-    caminhos = _ler_jsons(acoes_dir, "acao_*.json")
-    participacoes = _ler_jsons(part_dir, "participacoes_*.json")
+    caminhos: dict[Path, dict[str, Any]] = {
+        p: json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(acoes_dir).glob("acao_*.json"))}
     if not caminhos:
         log.warning("nenhuma ação em %s", acoes_dir)
     do_src = {str(d.get("acao_id")): transform.restaurar(d) for d in caminhos.values()}
-    equipe = [transform.restaurar(pessoa).get("Nome") or ""
-              for d in participacoes.values() for ativ in d.get("atividades", [])
-              for pessoa in ativ.get("equipe_execucao", [])]
-    resultados, correcoes, nomes = transform.avaliar(lido.operacoes, do_src, equipe)
+    resultados, correcoes = transform.avaliar(lido.operacoes, do_src)
     for p, dados in caminhos.items():
         nova = transform.corrigir(dados, correcoes.get(str(dados.get("acao_id")), {}))
-        if nova != dados:
-            escrever_atomico(p, json.dumps(nova, ensure_ascii=False, indent=2))
-    for p, dados in participacoes.items():
-        nova = _corrigir_nomes(dados, nomes)
         if nova != dados:
             escrever_atomico(p, json.dumps(nova, ensure_ascii=False, indent=2))
     relatorio = montar_relatorio(arquivo, lido, resultados)
