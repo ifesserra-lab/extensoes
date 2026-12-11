@@ -29,13 +29,27 @@ class ArquivoLido:
     operacoes: list[Any] = field(default_factory=list)
 
 
+class _ChaveRepetida(ValueError):
+    pass
+
+
+def _sem_repeticao(pares: list[tuple[str, Any]]) -> dict[str, Any]:
+    """O JSON fica só com a última chave repetida: o valor da primeira passaria sem ser conferido."""
+    dados = dict(pares)
+    if len(dados) != len(pares):
+        raise _ChaveRepetida
+    return dados
+
+
 def ler_arquivo(caminho: Path | str) -> ArquivoLido:
     """Lê o arquivo de curadoria; nunca levanta."""
     p = Path(caminho)
     if not p.exists():
         return ArquivoLido("missing")
     try:
-        dados = json.loads(p.read_text(encoding="utf-8"))
+        dados = json.loads(p.read_text(encoding="utf-8"), object_pairs_hook=_sem_repeticao)
+    except _ChaveRepetida:
+        return ArquivoLido("rejected", "chave repetida")
     except (OSError, ValueError, RecursionError):
         return ArquivoLido("rejected", "JSON inválido ou ilegível")
     if not isinstance(dados, dict) or set(dados) != {"format_version", "operations"}:
@@ -87,6 +101,8 @@ def aplicar(
 def validar(arquivo: Path | str = ARQUIVO_PADRAO) -> list[str]:
     """Problemas do arquivo, sem copiar valores; lista vazia se estiver tudo certo."""
     lido = ler_arquivo(arquivo)
+    if lido.status == "missing":  # apagado num PR, as correções deixariam de valer sem ninguém notar
+        return ["arquivo ausente"]
     if lido.status == "rejected":
         return [f"arquivo recusado: {lido.reason}"]
     return [f"operação {i}: {op}"

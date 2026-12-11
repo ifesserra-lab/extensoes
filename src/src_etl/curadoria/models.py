@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass
 from typing import Any, Literal, Optional
 
@@ -35,13 +36,22 @@ CAMPOS_ACEITOS: dict[str, Optional[frozenset[str]]] = {
     "Área temática principal": frozenset(AREAS_TEMATICAS),
 }
 
-# No máximo 10 dígitos no acao_id: com 11, ele poderia ser um CPF, e o id vai para o relatório.
-_RE_ACAO_ID = r"^[0-9]{1,10}$"
+# No máximo 7 dígitos: com mais, o acao_id poderia ser um telefone ou CPF, e ele vai para o relatório.
+_RE_ACAO_ID = r"^[0-9]{1,7}$"
 _RE_UUID = r"^[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}$"
 
+# Limite de qualquer texto: sem ele, um texto enorme prenderia a busca por dados pessoais.
+MAX_TEXTO = 500
+
+# Nome completo: ao menos duas palavras, só com letras, ponto, apóstrofo e hífen. Barra HTML, e também
+# palavras como "CPF" e "Email", que a trava de dados pessoais do export recusaria, parando a rodada.
+_LETRA = "A-Za-zÀ-ÖØ-öø-ſ"
+RE_NOME = re.compile(rf"[{_LETRA}][{_LETRA}.'’-]*(?: [{_LETRA}][{_LETRA}.'’-]*)+")
+
 _RE_PII = re.compile(
-    r"(?<!\d)\d{3}\.?\d{3}\.?\d{3}[-.\s]?\d{2}(?!\d)"                          # CPF
-    r"|[\w.%+-]+@[\w-]+\.[\w.-]+"                                             # e-mail
+    r"(?<!\d)\d{3}[\s./–-]{0,3}\d{3}[\s./–-]{0,3}\d{3}[\s./–-]{0,3}\d{2}(?!\d)"  # CPF
+    r"|[\w.%+-]+\s{0,3}(?:@|[(\[]\s?at\s?[)\]]|\barroba\b)\s{0,3}[\w-]+\.[\w.-]+"  # e-mail
+    r"|(?<!\d)(?!(?:19|20)\d\d\D(?:19|20)\d\d)[2-5]\d{3}[\s.-]\d{4}(?!\d)"  # fixo sem DDD (2020-2024 não é)
     r"|(?<!\d)(?:55[\s.-]?)?\(?\d{2}\)?[\s.-]{0,2}9?[\s.-]?\d{4}[\s.-]?\d{4}(?!\d)"  # telefone c/ DDD
     r"|(?<!\d)9\d{4}[\s.-]?\d{4}(?!\d)"                                       # celular sem DDD
 )
@@ -49,6 +59,8 @@ _RE_PII = re.compile(
 
 def tem_pii(texto: str) -> bool:
     """``True`` se o texto contiver CPF, e-mail ou telefone."""
+    # formas alternativas dos mesmos caracteres (１２３) e caracteres invisíveis no meio do número
+    texto = "".join(c for c in unicodedata.normalize("NFKC", texto) if unicodedata.category(c) != "Cf")
     return bool(_RE_PII.search(texto))
 
 

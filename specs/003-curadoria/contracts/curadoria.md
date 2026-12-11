@@ -24,7 +24,7 @@ Entre o research_hub (produz o arquivo, lê o relatório) e este repositório (l
 }
 ```
 
-Todas as chaves são obrigatórias, e não há outras.
+Todas as chaves são obrigatórias, e não há outras nem repetidas. Nenhum texto passa de 500 caracteres.
 
 Para corrigir a grafia de um nome, use `set_field` no campo `Coordenador(a)`, com uma operação por ação.
 
@@ -32,11 +32,11 @@ Para corrigir a grafia de um nome, use `set_field` no campo `Coordenador(a)`, co
 |---|---|
 | `op_id` | UUID, sem repetição no arquivo |
 | `op` | `set_field` |
-| `acao_id` | texto, só dígitos (até 10) |
+| `acao_id` | texto, só dígitos (até 7) |
 | `processo` | igual ao `Processo nº` da ação |
 | `field` | `Campus`, `Coordenador(a)`, `Natureza`, `Tipo ação`, `Grande área conhecimento` ou `Área temática principal` |
 | `old_value` | valor no SRC quando a correção foi feita; `null` ou `""` se estava vazio. Não é a categoria `(inferida)` |
-| `new_value` | um dos valores do SRC para o campo; em `Coordenador(a)`, texto livre |
+| `new_value` | um dos valores do SRC para o campo; em `Coordenador(a)`, nome e sobrenome, só com letras, espaço, `.`, `'` e `-` |
 | `reason`, `author` | texto não vazio, sem CPF, e-mail ou telefone |
 | `created_at` | ISO 8601 com fuso horário |
 

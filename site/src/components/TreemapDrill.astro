@@ -119,6 +119,8 @@ const estatico = [...payload.groups]
     return out;
   }
 
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
+
   function initOne(root: HTMLElement) {
     if (root.dataset.tmdInit) return;
     root.dataset.tmdInit = '1';
@@ -162,12 +164,12 @@ const estatico = [...payload.groups]
         if (c.w > 46 && c.h > 26) {
           const lbl = document.createElement('div'); lbl.className = 'tmd-lbl';
           const pct = Math.round((c.value / (level ? groupTot : totAll)) * 100);
-          lbl.innerHTML = `<span class="n">${c.label}</span><span class="m">${fmt(c.value)} · ${pct}%</span>`;
+          lbl.innerHTML = `<span class="n">${esc(c.label)}</span><span class="m">${fmt(c.value)} · ${pct}%</span>`;
           el.appendChild(lbl);
         }
         const showTip = (ev: MouseEvent) => {
           const denomG = level ? groupTot : totAll;
-          tip.innerHTML = `<b>${c.label}</b><br>${fmt(c.value)} ${p.medida} · ${Math.round((c.value / denomG) * 100)}%${level ? '' : ' do total'}`;
+          tip.innerHTML = `<b>${esc(c.label)}</b><br>${fmt(c.value)} ${p.medida} · ${Math.round((c.value / denomG) * 100)}%${level ? '' : ' do total'}`;
           tip.hidden = false;
           tip.style.left = Math.min(ev.clientX + 14, window.innerWidth - 250) + 'px';
           tip.style.top = ev.clientY + 14 + 'px';
@@ -181,7 +183,7 @@ const estatico = [...payload.groups]
       }
       // migalhas
       if (level) {
-        crumb.innerHTML = `<span class="tmd-back">‹ ${p.crumb_all}</span><span class="tmd-sep">/</span><b>${level}</b>`;
+        crumb.innerHTML = `<span class="tmd-back">‹ ${p.crumb_all}</span><span class="tmd-sep">/</span><b>${esc(level)}</b>`;
         crumb.querySelector('.tmd-back')!.addEventListener('click', () => { level = null; draw(); });
       } else {
         crumb.innerHTML = `<span>${p.crumb_all}</span>`;

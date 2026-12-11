@@ -160,12 +160,47 @@ def test_old_value_nulo_equivale_a_vazio(rodada):
     assert r["outcome"] == "applied"
 
 
+# ------------------------------------------------------------------ entradas ilegais
+@pytest.mark.parametrize("nome", [
+    "CPF", "Email", "E-mail", "nascimento", "Nasc.", "index", "todos", "Beltrana", "---", "李 小龙", "a" * 201,
+    "Ana <b>Silva</b>", '<img src=x onerror="alert(1)">', 'Ana "Silva"', "Ana Silva\x00", "Ana\u202e Silva",
+    "Ana & Silva", "../../etc/passwd", "=HYPERLINK(1)", "Ana Silva 2", "Ana -Silva", "Ana .",
+])
+def test_nome_ilegal(rodada, nome):
+    """Derrubaria a exportação, sobrescreveria uma página ou levaria código ao site."""
+    [r] = rodada([_op(field="Coordenador(a)", old_value="Fulana de Tal", new_value=nome)])["operations"]
+    assert r["outcome"] == "invalid" and rodada.ler() == _acao()
+
+
+@pytest.mark.parametrize("nome", ["João da Silva", "Ana D'Ávila", "Maria Sant’Anna", "José M. Pérez-Gil Jr.",
+                                  "Joa\u0303o  da\u00a0Silva"])
+def test_nome_legal(rodada, nome):
+    [r] = rodada([_op(field="Coordenador(a)", old_value="Fulana de Tal", new_value=nome)])["operations"]
+    assert r["outcome"] == "applied"
+    auditar_pii(json.dumps(rodada.ler(), ensure_ascii=False))
+
+
+@pytest.mark.parametrize("chave", ["reason", "author", "old_value", "new_value", "field", "op_id", "created_at"])
+def test_texto_enorme_nao_prende_a_rodada(rodada, chave):
+    [r] = rodada([_op(**{chave: "a" * 1_000_000})])["operations"]
+    assert (r["outcome"], r["reason"]) == ("invalid", "texto longo demais")
+
+
+def test_retirar_correcao_de_area_devolve_a_inferida(rodada):
+    original = _acao(**{"Grande área conhecimento (inferida)": "Outros"})
+    rodada([_op(field="Grande área conhecimento", old_value="", new_value="Engenharias")], original)
+    rodada([], raspar=False)
+    assert rodada.ler() == original
+
+
 # ------------------------------------------------------------------ arquivo
 @pytest.mark.parametrize("texto, motivo", [
     ("{", "JSON inválido ou ilegível"),
     ("", "JSON inválido ou ilegível"),
     ("[" * 200_000, "JSON inválido ou ilegível"),
     ("[]", "estrutura inválida"),
+    ('{"format_version": 1, "operations": [1], "operations": []}', "chave repetida"),
+    ('{"format_version": 1, "operations": [{"reason": "' + CPF + '", "reason": "ok"}]}', "chave repetida"),
     ('{"operations": []}', "estrutura inválida"),
     ('{"format_version": 1, "operations": [], "x": 1}', "estrutura inválida"),
     ('{"format_version": 2, "operations": []}', "format_version desconhecida"),
@@ -210,7 +245,7 @@ def test_retirar_a_operacao_devolve_o_valor_do_src(rodada):
 
 # ------------------------------------------------------------------ privacidade
 def test_dado_pessoal_nunca_aparece(rodada, capsys, monkeypatch):
-    segredos = [CPF, "12345678909", "a@b.com.br", "27999998888"]
+    segredos = [CPF, "2733334444", "12345678909", "a@b.com.br", "27999998888"]
     ops = [_op(op_id=s, acao_id=s, field=s, reason=s, old_value=s) for s in segredos]
     ops += [_op(reason=s) for s in segredos] + [{s: s} for s in segredos]
     rodada(ops)
@@ -225,7 +260,7 @@ def test_dado_pessoal_nunca_aparece(rodada, capsys, monkeypatch):
 
 
 def test_valor_do_src_com_dado_pessoal_nao_vai_ao_relatorio(rodada):
-    [r] = rodada([_op(field="Coordenador(a)", old_value="x", new_value="Beltrana")],
+    [r] = rodada([_op(field="Coordenador(a)", old_value="x", new_value="Beltrana da Silva")],
                  _acao(**{"Coordenador(a)": f"Fulana {CPF}"}))["operations"]
     assert r["outcome"] == "conflict" and r["source_value"] is None
 
@@ -233,6 +268,10 @@ def test_valor_do_src_com_dado_pessoal_nao_vai_ao_relatorio(rodada):
 @pytest.mark.parametrize("texto, esperado", [
     (PROC, False), ("Edital 01/2024, de 10/12/2026", False), ("biênio 2020-2024", False),
     ("Desenv. Institucional", False), ("10 11 12 de maio", False), ("R$ 1.234.567,89", False),
+    ("de 2020 2024", False), ("ação 5852 de 2024", False),
+    ("123 456 789 09", True), ("123-456-789-09", True), ("123.456.789/09", True), ("123.456.789 - 09", True),
+    ("123.456\u200b.789-09", True), ("１２３.４５６.７８９-０９", True), ("3333-4444", True),
+    ("a @ b.com", True), ("a＠b.com", True), ("a(at)ifes.edu.br", True), ("a arroba ifes.edu.br", True),
     (CPF, True), ("12345678909", True), ("fulano@ifes.edu.br", True), ("(27) 3333-4444", True),
     ("27 99999-8888", True), ("+55 27 99999-8888", True), ("99999-8888", True),
 ])
@@ -247,7 +286,7 @@ def test_cli_validar(rodada, capsys):
     rodada([_op(), _op(op_id=ID_2, field="Resumo")])
     assert cli.main(["validar", "--arquivo", str(rodada.arquivo)]) == 1
     assert "operação 2: campo não aceito" in capsys.readouterr().err
-    assert cli.main(["validar", "--arquivo", str(rodada.dir / "nao-existe.json")]) == 0
+    assert cli.main(["validar", "--arquivo", str(rodada.dir / "nao-existe.json")]) == 1
 
 
 @pytest.mark.parametrize("ops, marca", [([], "::notice::"), ([None], "::warning::")])

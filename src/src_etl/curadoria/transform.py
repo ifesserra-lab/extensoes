@@ -3,19 +3,22 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from collections import Counter
 from typing import Any, Mapping, Optional
 
 from pydantic import ValidationError
 
-from .models import _RE_ACAO_ID, _RE_UUID, CAMPOS_ACEITOS, Operacao, Resultado, tem_pii
+from .models import (
+    _RE_ACAO_ID, _RE_UUID, CAMPOS_ACEITOS, MAX_TEXTO, RE_NOME, Operacao, Resultado, tem_pii,
+)
 
 # valores originais do SRC dos campos corrigidos, guardados na própria ação (só em data/)
 CHAVE_ORIGINAIS = "_curadoria"
 
 
 def _texto(valor: Any) -> str:
-    return " ".join(str(valor or "").split())
+    return " ".join(unicodedata.normalize("NFC", str(valor or "")).split())
 
 
 def _seguro(bruta: Any, chave: str, padrao: str) -> Optional[str]:
@@ -52,6 +55,10 @@ def validar_operacoes(brutas: list[Any]) -> list[Operacao | str]:
         if not isinstance(bruta, dict):
             saida.append("operação mal formada")
             continue
+        textos = [t for t in (*bruta, *bruta.values()) if isinstance(t, str)]
+        if any(len(t) > MAX_TEXTO for t in textos):
+            saida.append("texto longo demais")
+            continue
         # op_id e created_at têm formato próprio, conferido pelo schema
         textos = [v for k, v in bruta.items() if k not in ("op_id", "created_at") and isinstance(v, str)]
         if any(map(tem_pii, [*bruta, *textos])):
@@ -64,8 +71,10 @@ def validar_operacoes(brutas: list[Any]) -> list[Operacao | str]:
             continue
         if op.field not in CAMPOS_ACEITOS:
             saida.append("campo não aceito")
-        elif (validos := CAMPOS_ACEITOS[op.field]) is not None and op.new_value not in validos:
+        elif (validos := CAMPOS_ACEITOS[op.field]) is not None and _texto(op.new_value) not in validos:
             saida.append("new_value não existe no SRC para este campo")
+        elif validos is None and not RE_NOME.fullmatch(_texto(op.new_value)):
+            saida.append("new_value não é um nome completo")
         elif repetidos[op.op_id.lower()] > 1:
             saida.append("op_id repetido")
         else:
@@ -92,7 +101,8 @@ def corrigir(acao: Mapping[str, Any], correcoes: Mapping[str, str]) -> dict[str,
     originais = {campo: nova.get(campo) for campo in correcoes}
     for campo, valor in correcoes.items():
         nova[campo] = valor
-        nova.pop(f"{campo} (inferida)", None)  # o campo passou a ter valor: a inferência não vale mais
+        if (inferida := f"{campo} (inferida)") in nova:  # o campo passou a ter valor: ela não vale mais
+            originais[inferida] = nova.pop(inferida)
     nova[CHAVE_ORIGINAIS] = originais
     return nova
 
