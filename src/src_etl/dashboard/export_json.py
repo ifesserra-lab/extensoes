@@ -12,6 +12,7 @@ Gera, em <out>/api/, um espelho em dados do que as páginas HTML mostram:
     api/extensionistas/<slug>.json     — trajetória + resumo IA
     api/sem-participacao.json          — ações sem participações (c/ coordenador)
     api/pendencias-relatorio.json      — ações sem relatório aprovado
+    api/curadoria_relatorio.json       — resultado das correções (gravado por src-etl-curadoria)
 
 Privacidade (mesma política das páginas): público-alvo aparece APENAS como
 contagens/situação; equipe de execução sai como crédito público — nome, função
@@ -237,7 +238,7 @@ que aborta se qualquer PII vazar.
 ## Fonte
 
 SRC/Ifes — https://src.ifes.edu.br. Gerado pela biblioteca `src_etl`
-(github.com/ifesserra-lab/src). Página web: dados-abertos.html.
+(github.com/ifesserra-lab/extensoes). Página web: dados-abertos.html.
 """
     auditar_pii(txt, "llms.txt")
     (out_dir / "llms.txt").write_text(txt, encoding="utf-8")
@@ -317,6 +318,11 @@ def exportar_api(
                         "coordena": len(p["coordena"]), "equipe": len(p["participa"]),
                         "imp_coord": imp_coord, "imp_eq": imp_eq, "impacto": imp_coord + imp_eq,
                         "url": f"api/extensionistas/{p['slug']}.json"})
+    # quem mudou de nome (ou saiu do SRC) não pode continuar publicado com o nome antigo
+    atuais = {p["slug"] for p in pessoas} | {"index", "todos"}
+    for arq in (api / "extensionistas").glob("*.json") if pessoas else ():
+        if arq.stem not in atuais:
+            arq.unlink()
     _grava(api / "extensionistas" / "index.json", idx_ext)
     # lista completa (todos os extensionistas com trajetória e resumo) num só arquivo
     _grava(api / "extensionistas" / "todos.json", todos_ext)
@@ -401,7 +407,8 @@ def exportar_api(
                       "api/acoes/<acao_id>.json", "api/atividades/<atividade_id>.json",
                       "api/extensionistas/index.json", "api/extensionistas/todos.json",
                       "api/extensionistas/<slug>.json",
-                      "api/sem-participacao.json", "api/pendencias-relatorio.json"],
+                      "api/sem-participacao.json", "api/pendencias-relatorio.json",
+                      "api/curadoria_relatorio.json"],
         **stats,
         # totais de alcance no próprio índice: quem só quer exibir os números
         # gerais (a home da organização, por exemplo) não precisa baixar o

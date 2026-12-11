@@ -81,7 +81,7 @@ erDiagram
 ## Instalação
 
 ```bash
-pip install "git+https://github.com/ifesserra-lab/src.git"
+pip install "git+https://github.com/ifesserra-lab/extensoes.git"
 playwright install chromium
 ```
 
@@ -186,6 +186,19 @@ Todo campo vazio é inferido quando possível, em qualquer natureza de ação (d
   `reinferir --acao <id> [--campo ...]` (substitui o resultado de uma ação) e `podar` (remove categorias
   inválidas/órfãs; dry-run por padrão, só com `--escrever` grava).
 
+## Curadoria (correções com prioridade sobre o SRC)
+
+As correções feitas no research_hub ficam em `estado/curadoria.json` e são reaplicadas a cada rodada. O arquivo
+só muda por Pull Request, e o CI o confere. O resultado de cada correção sai em
+`docs/api/curadoria_relatorio.json`. Formato: [contrato](specs/003-curadoria/contracts/curadoria.md).
+
+```bash
+src-etl-curadoria validar                     # confere o arquivo
+src-etl-curadoria aplicar --acoes data/serra  # corrige as ações raspadas, antes de consolidar
+```
+
+> O repositório é público: nunca coloque CPF, e-mail ou telefone no arquivo.
+
 ## Comandos
 
 | Comando | O que faz |
@@ -194,6 +207,7 @@ Todo campo vazio é inferido quando possível, em qualquer natureza de ação (d
 | `src-etl-part` | Público-alvo + equipe de cada atividade (login). `--workers` = N abas, 1 sessão. |
 | `src-etl-categorias` | Categorias inferidas persistentes: `reaplicar`, `candidatas`, `inferir`, `reinferir`, `seed-historico`, `relatorio`, `validar`, `podar`, `modelo`. |
 | `src-etl-enrich` | Alias de `src-etl-categorias inferir`: preenche "Grande área" / "Área temática" vazias (não-destrutivo). |
+| `src-etl-curadoria` | Correções versionadas com prioridade sobre o SRC: `aplicar`, `validar`. |
 | `src-etl-consolidate` | Junta ação + participações num único JSON. |
 | `src-etl-vinculadas` | Descobre ações filhas (programas guarda-chuva) na fonte oficial. |
 | `src-etl-report` | Relatório-base (HTML agregado). |

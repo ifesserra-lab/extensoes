@@ -320,11 +320,15 @@ const ge = rp.grafo_edges ?? [];
               <div class="card" style="margin-top:16px">
                 <h2>5 · Produção Acadêmica (extensão × pesquisa)</h2>
                 <p class="sec-desc">{PT['5 · Produção Acadêmica (extensão × pesquisa)'].sd}</p>
-                <div class="statrow">
-                  <div><b class="tnum">{fmt(fpx.prod.coord)}</b><span>coordenadores-pesquisadores</span></div>
-                  <div><b class="tnum">{fmt(fpx.prod.com_ext)}</b><span>com produção + extensão</span></div>
-                  <div><b class="tnum">{fpx.prod.fwci.toFixed(2)}</b><span>FWCI mediano</span></div>
-                </div>
+                {fpx.prod ? (
+                  <div class="statrow">
+                    <div><b class="tnum">{fmt(fpx.prod.coord)}</b><span>coordenadores-pesquisadores</span></div>
+                    <div><b class="tnum">{fmt(fpx.prod.com_ext)}</b><span>com produção + extensão</span></div>
+                    <div><b class="tnum">{fpx.prod.fwci.toFixed(2)}</b><span>FWCI mediano</span></div>
+                  </div>
+                ) : (
+                  <p class="sec-desc">Dados de produção acadêmica indisponíveis nesta geração.</p>
+                )}
                 <p class="explica-static">{PT['5 · Produção Acadêmica (extensão × pesquisa)'].ex}</p>
               </div>
             </>

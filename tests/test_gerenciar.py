@@ -6,6 +6,7 @@ import asyncio
 from types import SimpleNamespace
 
 import pytest
+from playwright.async_api import TimeoutError as PlaywrightTimeout
 
 from src_etl import cli_part
 from src_etl.etl import gerenciar as g
@@ -124,3 +125,29 @@ def test_cli_sai_com_erro_se_a_coleta_for_incompleta(monkeypatch, capsys):
     monkeypatch.setattr(cli_part, "run_participacoes", incompleta)
     assert cli_part.main(["--processo", PROC]) == 2
     assert PROC in capsys.readouterr().err
+
+
+# ------------------------------------------------------------------ login
+class _PaginaDeLogin:
+    """Fica lenta nas primeiras `falhas` tentativas; depois a sessão já está aberta."""
+
+    def __init__(self, falhas: int):
+        self.falhas = falhas
+
+    async def goto(self, *_a, **_k):
+        if self.falhas > 0:
+            self.falhas -= 1
+            raise PlaywrightTimeout("lento; fill('senha-secreta')")
+
+    async def eval_on_selector_all(self, *_a):
+        return 0
+
+
+def test_login_tenta_de_novo_quando_o_src_esta_lento():
+    asyncio.run(g._login(_PaginaDeLogin(falhas=2), "u", "s"))
+
+
+def test_login_que_nunca_responde_falha_sem_expor_a_senha():
+    with pytest.raises(RuntimeError) as e:
+        asyncio.run(g._login(_PaginaDeLogin(falhas=9), "u", "s"))
+    assert "secreta" not in str(e.value) and e.value.__context__ is None

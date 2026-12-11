@@ -49,16 +49,16 @@ git pull --ff-only origin main >>"$LOG" 2>&1 || log "aviso: git pull falhou (seg
 
 # ---- pipeline do ETL ----
 if [ "${SRC_SKIP_SCRAPE:-0}" != "1" ]; then
-  log "1/8 raspando ações públicas (Playwright)…"
+  log "1/9 raspando ações públicas (Playwright)…"
   "$VENV/src-etl" --campus Serra --out data --workers 4 >>"$LOG" 2>&1 || falha "src-etl (ações)"
 
-  log "2/8 reaplicando categorias persistidas…"
+  log "2/9 reaplicando categorias persistidas…"
   "$VENV/src-etl-categorias" reaplicar --acoes data/serra >>"$LOG" 2>&1 || falha "src-etl-categorias reaplicar"
 
-  log "3/8 raspando participações (login)…"
+  log "3/9 raspando participações (login)…"
   "$VENV/src-etl-part" --from-index data/serra/_index.json --out data/participacoes --workers 3 >>"$LOG" 2>&1 || falha "src-etl-part"
 
-  log "4/8 inferindo categorias de ações novas (Mistral → modelo local)…"
+  log "4/9 inferindo categorias de ações novas (Mistral → modelo local)…"
   rc=0
   "$VENV/src-etl-enrich" --acoes data/serra --modo local --min-conf 0.6 >>"$LOG" 2>&1 || rc=$?
   case "$rc" in
@@ -67,22 +67,25 @@ if [ "${SRC_SKIP_SCRAPE:-0}" != "1" ]; then
     *) falha "src-etl-enrich (código $rc)" ;;
   esac
 
-  log "5/8 consolidando…"
+  log "5/9 aplicando a curadoria…"
+  "$VENV/src-etl-curadoria" aplicar --acoes data/serra >>"$LOG" 2>&1 || falha "src-etl-curadoria aplicar"
+
+  log "6/9 consolidando…"
   "$VENV/src-etl-consolidate" --out data/serra_consolidado.json >>"$LOG" 2>&1 || falha "src-etl-consolidate"
 
-  log "6/8 vínculos (programas guarda-chuva)…"
+  log "7/9 vínculos (programas guarda-chuva)…"
   "$VENV/src-etl-vinculadas" --acoes data/serra >>"$LOG" 2>&1 || falha "src-etl-vinculadas"
 else
   log "SRC_SKIP_SCRAPE=1 — pulando raspagem/IA; reexportando do consolidado atual."
 fi
 
-log "7/8 exportando API JSON (docs/api)…"
+log "8/9 exportando API JSON (docs/api)…"
 "$VENV/src-etl-export" \
   --consolidado data/serra_consolidado.json \
   --acoes data/serra --part data/participacoes --formandos data/formandos \
   --out docs >>"$LOG" 2>&1 || falha "src-etl-export"
 
-log "8/8 validando arquivo de categorias (schema, ordenação, privacidade)…"
+log "9/9 validando arquivo de categorias (schema, ordenação, privacidade)…"
 "$VENV/src-etl-categorias" validar >>"$LOG" 2>&1 || falha "categorias inválidas"
 
 # ---- publicar: commit + push do JSON → dispara o deploy Astro no CI ----
