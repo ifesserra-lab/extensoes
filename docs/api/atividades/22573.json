@@ -1,0 +1,29 @@
+{
+  "atividade_id": "22573",
+  "numero": "004",
+  "atividade": "(Prestação de Serviços) Atendimentos Personalizados e Monitorias de Extensão Tecnológica - Área: Matemática, Cálculo e Física",
+  "acao_id": "6104",
+  "acao_titulo": "APEXT 2026 – Atendimentos Personalizados e Monitorias de Extensão Tecnológica",
+  "processo": "23158.000814/2026-01",
+  "coordenador_acao": "Jefferson Ribeiro de Lima",
+  "publico_alvo": {
+    "total": 10,
+    "aprovados": 0,
+    "certificados": 0,
+    "situacao": {
+      "CURSANDO": 10
+    }
+  },
+  "equipe_execucao": [
+    {
+      "nome": "Bruno da Fonseca Chevitarese",
+      "funcao": "MONITOR(A)",
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Adriana Padua Lovatte",
+      "funcao": "ORIENTADOR(A)",
+      "vinculo": "Servidor"
+    }
+  ]
+}

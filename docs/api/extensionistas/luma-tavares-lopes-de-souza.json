@@ -54,17 +54,17 @@
     },
     {
       "ano": "2026",
-      "atividade_id": "22071",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 12
-    },
-    {
-      "ano": "2026",
       "atividade_id": "22070",
       "acao_id": "5852",
       "atividade": "SOF - Serviço de Orientação Financeira",
       "pub": 13
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22071",
+      "acao_id": "5852",
+      "atividade": "SOF - Serviço de Orientação Financeira",
+      "pub": 12
     }
   ],
   "imp_coord": 0,

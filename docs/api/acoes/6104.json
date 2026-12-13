@@ -15,8 +15,8 @@
   "Data de cadastro": "11/06/2026",
   "Resumo": "O Projeto APEX 2026 - Atendimentos Personalizados e Monitorias de Extensão Tecnológica - constituise como um projeto vinculado ao programa LAMPEX – Laboratório Modelo de Práticas de Extensão,\ncom foco na oferta de atendimentos personalizados à comunidade por meio de plantões “tira-dúvidas” e\nmonitorias extensionistas nas áreas de informática, sistemas de informação, automação e gestão.\nA proposta visa estruturar um modelo de atuação em que estudantes do Ifes (especialmente dos cursos\ntécnicos e superiores, como o Bacharelado em Sistemas de Informação e Engenharia de Controle e\nAutomação) atuem como monitores extensionistas, oferecendo suporte técnico, orientação e\ncapacitação a estudantes de cursos técnicos externos (prioritariamente de escolas públicas) e a\ninstituições parceiras, como outros campi do Ifes.\nDiferentemente da monitoria tradicional de ensino, o projeto APEX se caracteriza como uma ação\nextensionista ao promover a interação direta com a comunidade externa, atendendo demandas reais e\ncontribuindo para a democratização do acesso ao conhecimento tecnológico, ao mesmo tempo em que\nfortalece a formação prática, cidadã e profissional dos discentes envolvidos.\nNesse sentido, o projeto fundamenta-se na perspectiva da formação humana e politécnica, ao buscar\narticular teoria e prática no processo formativo dos estudantes. Conforme destaca Saviani (2003, p.\n136), “trata-se de propiciar aos alunos o domínio dos fundamentos científicos das diferentes técnicas\nque caracterizam o processo de trabalho moderno”, evidenciando a importância de iniciativas que\naproximem o conhecimento acadêmico das demandas reais da sociedade.\nAlinhado a essa perspectiva, o Projeto APEX contribui para o fortalecimento da trajetória formativa dos\nestudantes atendidos, ao ampliar suas competências técnicas, sua autonomia intelectual e sua\ncompreensão crítica dos fundamentos científicos que estruturam as áreas tecnológicas. Ao mesmo\ntempo, promove a integração entre dimensões teóricas e práticas do conhecimento, favorecendo uma\nformação mais completa e contextualizada.\nComo desdobramento, espera-se que os participantes externos estejam mais preparados, confiantes e\nmotivados a dar continuidade aos seus estudos, especialmente por meio do ingresso em cursos\ntécnicos e superiores do Ifes. Dessa forma, a iniciativa também se configura como estratégia de\naproximação institucional, contribuindo para a prospecção de novos estudantes oriundos da rede\npública e para o fortalecimento da imagem do Ifes Campus Serra como referência em ensino público,\ngratuito e de excelência.",
   "Campus": "Serra",
-  "total_participacoes": 2,
-  "publico_alvo_total": 0,
+  "total_participacoes": 102,
+  "publico_alvo_total": 74,
   "atividades": [
     {
       "atividade_id": "22428",
@@ -26,15 +26,140 @@
       "aprovados": 0,
       "certificados": 0,
       "equipe": 2
+    },
+    {
+      "atividade_id": "22571",
+      "numero": "002",
+      "atividade": "(Prestação de Serviços) Atendimentos Personalizados e Monitorias de Extensão Tecnológica - Área: Programação e Desenvolvimento",
+      "publico": 14,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 5
+    },
+    {
+      "atividade_id": "22572",
+      "numero": "003",
+      "atividade": "(Prestação de Serviços) Atendimentos Personalizados e Monitorias de Extensão Tecnológica - Área: Lógica e Raciocínio Computacional",
+      "publico": 4,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 5
+    },
+    {
+      "atividade_id": "22573",
+      "numero": "004",
+      "atividade": "(Prestação de Serviços) Atendimentos Personalizados e Monitorias de Extensão Tecnológica - Área: Matemática, Cálculo e Física",
+      "publico": 10,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 2
+    },
+    {
+      "atividade_id": "22576",
+      "numero": "007",
+      "atividade": "(Prestação de Serviços) Atendimentos Personalizados e Monitorias de Extensão Tecnológica - Área: Ensino de Línguas",
+      "publico": 28,
+      "aprovados": 28,
+      "certificados": 0,
+      "equipe": 7
+    },
+    {
+      "atividade_id": "22780",
+      "numero": "008",
+      "atividade": "(Prestação de Serviços) Atendimentos Personalizados e Monitorias de Extensão Tecnológica - Área de Eletrônica Básica e Eletrônica Analógica",
+      "publico": 17,
+      "aprovados": 0,
+      "certificados": 0,
+      "equipe": 4
+    },
+    {
+      "atividade_id": "22781",
+      "numero": "009",
+      "atividade": "(Prestação de Serviços) Atendimentos Personalizados e Monitorias de Extensão Tecnológica - Área: Administração Financeira e Contabilidade",
+      "publico": 1,
+      "aprovados": 1,
+      "certificados": 0,
+      "equipe": 3
     }
   ],
   "equipe_execucao": [
     {
-      "nome": "Emmanuel Marques Silva",
+      "nome": "Adriana Padua Lovatte",
       "funcoes": [
-        "COORDENADOR(A) ADJUNTO(A)"
+        "ORIENTADOR(A)"
       ],
       "vinculo": "Servidor"
+    },
+    {
+      "nome": "Alessandra Aguiar Vilarinho",
+      "funcoes": [
+        "PROFESSOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Brunella Barreiro Souza Vinha",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Bruno da Fonseca Chevitarese",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Bryan Roberto Batista de Souza",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Davi Miguel Dias Godinho",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Emmanuel Marques Silva",
+      "funcoes": [
+        "COORDENADOR(A) ADJUNTO(A)",
+        "ORIENTADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Gabriel dos Reis de Jesus",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Giordana dos Santos Sperandio",
+      "funcoes": [
+        "ORIENTADOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Guilherme Borges Cabral",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Gustavo Firme Fiorot",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
     },
     {
       "nome": "Jefferson Ribeiro de Lima",
@@ -42,6 +167,104 @@
         "COORDENADOR(A)"
       ],
       "vinculo": "Servidor"
+    },
+    {
+      "nome": "Kael Luciano de Souza",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Kevin Gomes Matos",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Leonardo Gabriel de Santana Pereira",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Leonardo dos Santos Barbosa",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Matheus Ferreira de Souza Alves",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Miguel Alves Hamerla Vaz",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Miguel de Almeida",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Misael Rosario Ghiotti",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Pedro Henrique Albani Nunes",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Pedro Henrique Mascarenhas Paglioni",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Rafael Donna Altoé",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Ridenil Ferreira Pereira",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
+    },
+    {
+      "nome": "Wagner Kirmse Caldas",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Servidor"
+    },
+    {
+      "nome": "Yatra Sarlo Venzi",
+      "funcoes": [
+        "MONITOR(A)"
+      ],
+      "vinculo": "Aluno"
     }
   ]
 }

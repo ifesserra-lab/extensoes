@@ -77,17 +77,19 @@
     "slug": "adriana-padua-lovatte",
     "nome": "Adriana Padua Lovatte",
     "funcoes": [
+      "ORIENTADOR(A)",
       "PROFESSOR(A)",
       "SUPERVISOR(A)"
     ],
     "anos": [
-      "2018"
+      "2018",
+      "2026"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
-    "imp_eq": 28,
-    "impacto": 28,
+    "imp_eq": 38,
+    "impacto": 38,
     "url": "api/extensionistas/adriana-padua-lovatte.json"
   },
   {
@@ -267,13 +269,14 @@
       "2016",
       "2018",
       "2020",
-      "2025"
+      "2025",
+      "2026"
     ],
     "coordena": 0,
-    "equipe": 7,
+    "equipe": 8,
     "imp_coord": 0,
-    "imp_eq": 113,
-    "impacto": 113,
+    "imp_eq": 127,
+    "impacto": 127,
     "url": "api/extensionistas/alessandra-aguiar-vilarinho.json"
   },
   {
@@ -1595,6 +1598,22 @@
     "url": "api/extensionistas/breno-siquara-azevedo.json"
   },
   {
+    "slug": "brunella-barreiro-souza-vinha",
+    "nome": "Brunella Barreiro Souza Vinha",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 1,
+    "impacto": 1,
+    "url": "api/extensionistas/brunella-barreiro-souza-vinha.json"
+  },
+  {
     "slug": "brunna-dalzini-de-oliveira",
     "nome": "Brunna Dalzini de Oliveira",
     "funcoes": [
@@ -1747,13 +1766,14 @@
     "anos": [
       "2020",
       "2021",
-      "2022"
+      "2022",
+      "2026"
     ],
     "coordena": 0,
-    "equipe": 3,
+    "equipe": 4,
     "imp_coord": 0,
-    "imp_eq": 42,
-    "impacto": 42,
+    "imp_eq": 52,
+    "impacto": 52,
     "url": "api/extensionistas/bruno-da-fonseca-chevitarese.json"
   },
   {
@@ -1771,6 +1791,22 @@
     "imp_eq": 197,
     "impacto": 197,
     "url": "api/extensionistas/bryan-costa-rodrigues-de-oliveira.json"
+  },
+  {
+    "slug": "bryan-roberto-batista-de-souza",
+    "nome": "Bryan Roberto Batista de Souza",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 14,
+    "impacto": 14,
+    "url": "api/extensionistas/bryan-roberto-batista-de-souza.json"
   },
   {
     "slug": "brigida-penna-rocha-moreira",
@@ -2611,6 +2647,22 @@
     "imp_eq": 197,
     "impacto": 197,
     "url": "api/extensionistas/davi-luiz-soares-siqueira-barros.json"
+  },
+  {
+    "slug": "davi-miguel-dias-godinho",
+    "nome": "Davi Miguel Dias Godinho",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 28,
+    "impacto": 28,
+    "url": "api/extensionistas/davi-miguel-dias-godinho.json"
   },
   {
     "slug": "davi-moura-araujo",
@@ -3688,8 +3740,8 @@
     "coordena": 6,
     "equipe": 16,
     "imp_coord": 344,
-    "imp_eq": 190,
-    "impacto": 534,
+    "imp_eq": 191,
+    "impacto": 535,
     "url": "api/extensionistas/emmanuel-marques-silva.json"
   },
   {
@@ -4631,6 +4683,22 @@
     "url": "api/extensionistas/gabriel-victor-ferreira-de-araujo.json"
   },
   {
+    "slug": "gabriel-dos-reis-de-jesus",
+    "nome": "Gabriel dos Reis de Jesus",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 28,
+    "impacto": 28,
+    "url": "api/extensionistas/gabriel-dos-reis-de-jesus.json"
+  },
+  {
     "slug": "gabriela-maria-machado",
     "nome": "Gabriela Maria Machado",
     "funcoes": [
@@ -4856,13 +4924,14 @@
     "anos": [
       "2017",
       "2018",
-      "2020"
+      "2020",
+      "2026"
     ],
     "coordena": 2,
-    "equipe": 4,
+    "equipe": 5,
     "imp_coord": 36,
-    "imp_eq": 53,
-    "impacto": 89,
+    "imp_eq": 81,
+    "impacto": 117,
     "url": "api/extensionistas/giordana-dos-santos-sperandio.json"
   },
   {
@@ -4942,16 +5011,17 @@
     "slug": "guilherme-borges-cabral",
     "nome": "Guilherme Borges Cabral",
     "funcoes": [
-      "EXPOSITOR(A)"
+      "EXPOSITOR(A)",
+      "MONITOR(A)"
     ],
     "anos": [
       "2026"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
-    "imp_eq": 1,
-    "impacto": 1,
+    "imp_eq": 29,
+    "impacto": 29,
     "url": "api/extensionistas/guilherme-borges-cabral.json"
   },
   {
@@ -5049,6 +5119,22 @@
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/guilherme-silveira-mendes.json"
+  },
+  {
+    "slug": "gustavo-firme-fiorot",
+    "nome": "Gustavo Firme Fiorot",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 28,
+    "impacto": 28,
+    "url": "api/extensionistas/gustavo-firme-fiorot.json"
   },
   {
     "slug": "gustavo-gomes-alves",
@@ -5949,9 +6035,9 @@
     ],
     "coordena": 1,
     "equipe": 4,
-    "imp_coord": 0,
+    "imp_coord": 65,
     "imp_eq": 136,
-    "impacto": 136,
+    "impacto": 201,
     "url": "api/extensionistas/jefferson-ribeiro-de-lima.json"
   },
   {
@@ -7093,6 +7179,22 @@
     "url": "api/extensionistas/kadu-freitas.json"
   },
   {
+    "slug": "kael-luciano-de-souza",
+    "nome": "Kael Luciano de Souza",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 28,
+    "impacto": 28,
+    "url": "api/extensionistas/kael-luciano-de-souza.json"
+  },
+  {
     "slug": "kaio-henrique-da-silva-nezio",
     "nome": "Kaio Henrique da Silva Nezio",
     "funcoes": [
@@ -7340,16 +7442,18 @@
     "slug": "kevin-gomes-matos",
     "nome": "Kevin Gomes Matos",
     "funcoes": [
-      "ALUNO(A) EM ATIVIDADE CURRICULAR"
+      "ALUNO(A) EM ATIVIDADE CURRICULAR",
+      "MONITOR(A)"
     ],
     "anos": [
-      "2023"
+      "2023",
+      "2026"
     ],
     "coordena": 0,
-    "equipe": 1,
+    "equipe": 2,
     "imp_coord": 0,
-    "imp_eq": 197,
-    "impacto": 197,
+    "imp_eq": 214,
+    "impacto": 214,
     "url": "api/extensionistas/kevin-gomes-matos.json"
   },
   {
@@ -7725,6 +7829,22 @@
     "url": "api/extensionistas/leonardo-azevedo-scardua.json"
   },
   {
+    "slug": "leonardo-gabriel-de-santana-pereira",
+    "nome": "Leonardo Gabriel de Santana Pereira",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 18,
+    "impacto": 18,
+    "url": "api/extensionistas/leonardo-gabriel-de-santana-pereira.json"
+  },
+  {
     "slug": "leonardo-goncalves-batista",
     "nome": "Leonardo Gonçalves Batista",
     "funcoes": [
@@ -7803,6 +7923,22 @@
     "imp_eq": 11,
     "impacto": 11,
     "url": "api/extensionistas/leonardo-zene-neves.json"
+  },
+  {
+    "slug": "leonardo-dos-santos-barbosa",
+    "nome": "Leonardo dos Santos Barbosa",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 17,
+    "impacto": 17,
+    "url": "api/extensionistas/leonardo-dos-santos-barbosa.json"
   },
   {
     "slug": "leticia-amaral-valentim",
@@ -9515,6 +9651,22 @@
     "url": "api/extensionistas/matheus-costa-evangelista.json"
   },
   {
+    "slug": "matheus-ferreira-de-souza-alves",
+    "nome": "Matheus Ferreira de Souza Alves",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 17,
+    "impacto": 17,
+    "url": "api/extensionistas/matheus-ferreira-de-souza-alves.json"
+  },
+  {
     "slug": "matheus-florindo-de-deus-barboza-goncalves",
     "nome": "Matheus Florindo de Deus Barboza Gonçalves",
     "funcoes": [
@@ -9861,6 +10013,22 @@
     "url": "api/extensionistas/michelle-kapiche-alonso.json"
   },
   {
+    "slug": "miguel-alves-hamerla-vaz",
+    "nome": "Miguel Alves Hamerla Vaz",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 1,
+    "impacto": 1,
+    "url": "api/extensionistas/miguel-alves-hamerla-vaz.json"
+  },
+  {
     "slug": "miguel-antonio-de-jesus-sperandio",
     "nome": "Miguel Antonio de Jesus Sperandio",
     "funcoes": [
@@ -9909,6 +10077,22 @@
     "url": "api/extensionistas/miguel-fonseca-de-lima.json"
   },
   {
+    "slug": "miguel-de-almeida",
+    "nome": "Miguel de Almeida",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 4,
+    "impacto": 4,
+    "url": "api/extensionistas/miguel-de-almeida.json"
+  },
+  {
     "slug": "miguel-de-menezes-ribeiro",
     "nome": "Miguel de Menezes Ribeiro",
     "funcoes": [
@@ -9941,6 +10125,22 @@
     "imp_eq": 32,
     "impacto": 32,
     "url": "api/extensionistas/mirleni-de-jesus.json"
+  },
+  {
+    "slug": "misael-rosario-ghiotti",
+    "nome": "Misael Rosario Ghiotti",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 14,
+    "impacto": 14,
+    "url": "api/extensionistas/misael-rosario-ghiotti.json"
   },
   {
     "slug": "mizael-fernandes-de-oliveira",
@@ -10559,6 +10759,38 @@
     "url": "api/extensionistas/pedro-carvalho-goularte.json"
   },
   {
+    "slug": "pedro-henrique-albani-nunes",
+    "nome": "Pedro Henrique Albani Nunes",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 14,
+    "impacto": 14,
+    "url": "api/extensionistas/pedro-henrique-albani-nunes.json"
+  },
+  {
+    "slug": "pedro-henrique-mascarenhas-paglioni",
+    "nome": "Pedro Henrique Mascarenhas Paglioni",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 4,
+    "impacto": 4,
+    "url": "api/extensionistas/pedro-henrique-mascarenhas-paglioni.json"
+  },
+  {
     "slug": "pedro-henrique-nascimento-vieira",
     "nome": "Pedro Henrique Nascimento Vieira",
     "funcoes": [
@@ -10771,6 +11003,22 @@
     "imp_eq": 112,
     "impacto": 112,
     "url": "api/extensionistas/rafael-almeida-deps-caldeira.json"
+  },
+  {
+    "slug": "rafael-donna-altoe",
+    "nome": "Rafael Donna Altoé",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 4,
+    "impacto": 4,
+    "url": "api/extensionistas/rafael-donna-altoe.json"
   },
   {
     "slug": "rafael-machado-souza",
@@ -11439,6 +11687,22 @@
     "imp_eq": 0,
     "impacto": 0,
     "url": "api/extensionistas/richard-lucas-pereira-nunes.json"
+  },
+  {
+    "slug": "ridenil-ferreira-pereira",
+    "nome": "Ridenil Ferreira Pereira",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 28,
+    "impacto": 28,
+    "url": "api/extensionistas/ridenil-ferreira-pereira.json"
   },
   {
     "slug": "ridley-francis-miranda-amorim",
@@ -13055,6 +13319,7 @@
     "funcoes": [
       "COLABORADOR(A)",
       "COORDENADOR(A)",
+      "MONITOR(A)",
       "ORIENTADOR(A)",
       "PROFESSOR(A)"
     ],
@@ -13062,13 +13327,14 @@
       "2016",
       "2018",
       "2019",
-      "2020"
+      "2020",
+      "2026"
     ],
     "coordena": 0,
-    "equipe": 5,
+    "equipe": 6,
     "imp_coord": 0,
-    "imp_eq": 319,
-    "impacto": 319,
+    "imp_eq": 323,
+    "impacto": 323,
     "url": "api/extensionistas/wagner-kirmse-caldas.json"
   },
   {
@@ -13325,6 +13591,22 @@
     "imp_eq": 213,
     "impacto": 213,
     "url": "api/extensionistas/yasmin-soares-cavatti.json"
+  },
+  {
+    "slug": "yatra-sarlo-venzi",
+    "nome": "Yatra Sarlo Venzi",
+    "funcoes": [
+      "MONITOR(A)"
+    ],
+    "anos": [
+      "2026"
+    ],
+    "coordena": 0,
+    "equipe": 1,
+    "imp_coord": 0,
+    "imp_eq": 17,
+    "impacto": 17,
+    "url": "api/extensionistas/yatra-sarlo-venzi.json"
   },
   {
     "slug": "ellen-oliveira-silva-neves",

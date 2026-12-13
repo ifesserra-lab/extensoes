@@ -9,8 +9,8 @@
   "impacto_definicao": "registros de público-alvo (atendimentos)",
   "totais": {
     "iniciativas": 207,
-    "publico": 9524,
-    "participacoes": 11991,
+    "publico": 9598,
+    "participacoes": 12091,
     "ativas": 57,
     "dormentes": 115,
     "intermediarias": 35
@@ -49,9 +49,9 @@
     {
       "nicho": "Captação e ingresso",
       "iniciativas": 11,
-      "publico": 1210,
+      "publico": 1284,
       "ativas": 1,
-      "publico_ativo": 0,
+      "publico_ativo": 74,
       "dormentes": 6,
       "publico_dormente": 625,
       "intermediarias": 4
@@ -2912,8 +2912,8 @@
       "natureza": "Extensão",
       "fomento": "SEM VÍNCULO",
       "coordenador": "Jefferson Ribeiro de Lima",
-      "publico": 0,
-      "participacoes": 2,
+      "publico": 74,
+      "participacoes": 102,
       "ano_ultima": 2026,
       "status": "ativa",
       "url": "acoes/6104.html"

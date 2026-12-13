@@ -139,10 +139,10 @@
     },
     {
       "ano": "2017",
-      "atividade_id": "3047",
+      "atividade_id": "11625",
       "acao_id": "1116",
-      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
-      "pub": 0
+      "atividade": "Capacitação em \"Modelagens de Novos Negócios\"",
+      "pub": 2
     },
     {
       "ano": "2017",
@@ -153,10 +153,10 @@
     },
     {
       "ano": "2017",
-      "atividade_id": "11625",
+      "atividade_id": "3045",
       "acao_id": "1116",
-      "atividade": "Capacitação em \"Modelagens de Novos Negócios\"",
-      "pub": 2
+      "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
+      "pub": 0
     },
     {
       "ano": "2017",
@@ -167,7 +167,7 @@
     },
     {
       "ano": "2017",
-      "atividade_id": "3045",
+      "atividade_id": "3047",
       "acao_id": "1116",
       "atividade": "Comitê Gestor do Núcleo Incubador campus Serra do Ifes - NIS",
       "pub": 0
@@ -209,17 +209,17 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "19911",
-      "acao_id": "3643",
-      "atividade": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica - Etapa 2024",
-      "pub": 4
-    },
-    {
-      "ano": "2022",
       "atividade_id": "12942",
       "acao_id": "3643",
       "atividade": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica",
       "pub": 7
+    },
+    {
+      "ano": "2022",
+      "atividade_id": "19911",
+      "acao_id": "3643",
+      "atividade": "STEM - Experiência de Imersão e desenvolvimento de soluções para a área administrativa de uma empresa siderúrgica - Etapa 2024",
+      "pub": 4
     },
     {
       "ano": "2022",

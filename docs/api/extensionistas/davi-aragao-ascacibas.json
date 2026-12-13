@@ -69,13 +69,6 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "9601",
-      "acao_id": "2021",
-      "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 0
-    },
-    {
-      "ano": "2018",
       "atividade_id": "9595",
       "acao_id": "2021",
       "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
@@ -83,10 +76,10 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "6836",
-      "acao_id": "2081",
-      "atividade": "O IFES é o meu lugar",
-      "pub": 40
+      "atividade_id": "9601",
+      "acao_id": "2021",
+      "atividade": "Mostra Tecnológica na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 0
     },
     {
       "ano": "2018",
@@ -94,6 +87,13 @@
       "acao_id": "2081",
       "atividade": "O IFES é o meu lugar",
       "pub": 34
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "6836",
+      "acao_id": "2081",
+      "atividade": "O IFES é o meu lugar",
+      "pub": 40
     },
     {
       "ano": "2019",

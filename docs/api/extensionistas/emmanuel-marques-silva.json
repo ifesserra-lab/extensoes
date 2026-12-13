@@ -211,10 +211,11 @@
       "titulo": "APEXT 2026 – Atendimentos Personalizados e Monitorias de Extensão Tecnológica",
       "tipo": "Projeto",
       "ano": "2026",
-      "n": 2,
-      "pub": 0,
+      "n": 102,
+      "pub": 65,
       "funcoes": [
-        "COORDENADOR(A) ADJUNTO(A)"
+        "COORDENADOR(A) ADJUNTO(A)",
+        "ORIENTADOR(A)"
       ]
     },
     {
@@ -268,10 +269,10 @@
   "atividades": [
     {
       "ano": "2017",
-      "atividade_id": "3053",
+      "atividade_id": "10997",
       "acao_id": "1116",
-      "atividade": "Programa Local Núcleo Incubador Campus Serra – NIS",
-      "pub": 0
+      "atividade": "Capacitação em \"Modelagem de Novos Negócios\"",
+      "pub": 24
     },
     {
       "ano": "2017",
@@ -282,17 +283,10 @@
     },
     {
       "ano": "2017",
-      "atividade_id": "10997",
+      "atividade_id": "3053",
       "acao_id": "1116",
-      "atividade": "Capacitação em \"Modelagem de Novos Negócios\"",
-      "pub": 24
-    },
-    {
-      "ano": "2017",
-      "atividade_id": "4818",
-      "acao_id": "1261",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
-      "pub": 12
+      "atividade": "Programa Local Núcleo Incubador Campus Serra – NIS",
+      "pub": 0
     },
     {
       "ano": "2017",
@@ -300,6 +294,13 @@
       "acao_id": "1261",
       "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
       "pub": 15
+    },
+    {
+      "ano": "2017",
+      "atividade_id": "4818",
+      "acao_id": "1261",
+      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedora",
+      "pub": 12
     },
     {
       "ano": "2017",
@@ -338,17 +339,17 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "21066",
-      "acao_id": "3140",
-      "atividade": "Treinamento JFU - Jornada Financeira Universitária",
-      "pub": 4
-    },
-    {
-      "ano": "2020",
       "atividade_id": "11184",
       "acao_id": "3140",
       "atividade": "LAMPEX – Laboratório Modelo de Práticas de Extensão",
       "pub": 2
+    },
+    {
+      "ano": "2020",
+      "atividade_id": "21066",
+      "acao_id": "3140",
+      "atividade": "Treinamento JFU - Jornada Financeira Universitária",
+      "pub": 4
     },
     {
       "ano": "2020",
@@ -380,45 +381,10 @@
     },
     {
       "ano": "2026",
-      "atividade_id": "23050",
+      "atividade_id": "21690",
       "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 15
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22073",
-      "acao_id": "5852",
-      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
-      "pub": 40
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22250",
-      "acao_id": "5852",
-      "atividade": "Palestra promovida pelo LIEFIS: \"Demandas emocionais e comportamentais no processo de endividamento\".",
-      "pub": 18
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22067",
-      "acao_id": "5852",
-      "atividade": "Palestra promovida pelo LIEFIS: \"Finanças Pessoais: Eu, Meu Dinheiro e Minhas Decisões.",
-      "pub": 79
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22075",
-      "acao_id": "5852",
-      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
-      "pub": 25
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22074",
-      "acao_id": "5852",
-      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
-      "pub": 31
+      "atividade": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
+      "pub": 0
     },
     {
       "ano": "2026",
@@ -426,6 +392,13 @@
       "acao_id": "5852",
       "atividade": "Palestra promovida pelo LIEFIS: \"Finanças Pessoais: Eu, Meu Dinheiro e Minhas Decisões.",
       "pub": 27
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22067",
+      "acao_id": "5852",
+      "atividade": "Palestra promovida pelo LIEFIS: \"Finanças Pessoais: Eu, Meu Dinheiro e Minhas Decisões.",
+      "pub": 79
     },
     {
       "ano": "2026",
@@ -443,6 +416,48 @@
     },
     {
       "ano": "2026",
+      "atividade_id": "22071",
+      "acao_id": "5852",
+      "atividade": "SOF - Serviço de Orientação Financeira",
+      "pub": 12
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22072",
+      "acao_id": "5852",
+      "atividade": "SOF - Serviço de Orientação Financeira",
+      "pub": 10
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22073",
+      "acao_id": "5852",
+      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
+      "pub": 40
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22074",
+      "acao_id": "5852",
+      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
+      "pub": 31
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22075",
+      "acao_id": "5852",
+      "atividade": "Workshop: Mercado de Capitais na Prática – Fundamentos da Compra, Venda e Valorização das Ações",
+      "pub": 25
+    },
+    {
+      "ano": "2026",
+      "atividade_id": "22250",
+      "acao_id": "5852",
+      "atividade": "Palestra promovida pelo LIEFIS: \"Demandas emocionais e comportamentais no processo de endividamento\".",
+      "pub": 18
+    },
+    {
+      "ano": "2026",
       "atividade_id": "22251",
       "acao_id": "5852",
       "atividade": "Palestra promovida pelo LIEFIS: \"Compreendendo a Lei do Superendividamento\".",
@@ -457,24 +472,10 @@
     },
     {
       "ano": "2026",
-      "atividade_id": "22071",
+      "atividade_id": "23050",
       "acao_id": "5852",
       "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 12
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "21690",
-      "acao_id": "5852",
-      "atividade": "SOF – Serviço de Orientação Financeira (unidade Ifes Serra)",
-      "pub": 0
-    },
-    {
-      "ano": "2026",
-      "atividade_id": "22072",
-      "acao_id": "5852",
-      "atividade": "SOF - Serviço de Orientação Financeira",
-      "pub": 10
+      "pub": 15
     },
     {
       "ano": "2026",
@@ -491,11 +492,11 @@
       "pub": 0
     },
     {
-      "ano": "2016",
-      "atividade_id": "1524",
-      "acao_id": "708",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
-      "pub": 15
+      "ano": "2026",
+      "atividade_id": "22781",
+      "acao_id": "6104",
+      "atividade": "(Prestação de Serviços) Atendimentos Personalizados e Monitorias de Extensão Tecnológica - Área: Administração Financeira e Contabilidade",
+      "pub": 1
     },
     {
       "ano": "2016",
@@ -503,6 +504,13 @@
       "acao_id": "708",
       "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
       "pub": 14
+    },
+    {
+      "ano": "2016",
+      "atividade_id": "1524",
+      "acao_id": "708",
+      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
+      "pub": 15
     },
     {
       "ano": "2016",
@@ -520,6 +528,20 @@
     },
     {
       "ano": "2016",
+      "atividade_id": "2127",
+      "acao_id": "912",
+      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+      "pub": 3
+    },
+    {
+      "ano": "2016",
+      "atividade_id": "2128",
+      "acao_id": "912",
+      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+      "pub": 0
+    },
+    {
+      "ano": "2016",
       "atividade_id": "3212",
       "acao_id": "912",
       "atividade": "Banca de Apresentação do Trabalho Final de Curso do aluno Carlos de Melo Batista",
@@ -531,25 +553,11 @@
       "acao_id": "912",
       "atividade": "Banca de Apresentação do Trabalho Final de Curso do aluno Renahn Pazini Marim",
       "pub": 0
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "2128",
-      "acao_id": "912",
-      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-      "pub": 0
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "2127",
-      "acao_id": "912",
-      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-      "pub": 3
     }
   ],
   "imp_coord": 344,
-  "imp_eq": 190,
-  "impacto": 534,
+  "imp_eq": 191,
+  "impacto": 535,
   "temas": [
     {
       "tema": "Empreendedorismo e incubação",
@@ -619,6 +627,11 @@
       "acoes_comuns": 4
     },
     {
+      "nome": "Alessandra Aguiar Vilarinho",
+      "slug": "alessandra-aguiar-vilarinho",
+      "acoes_comuns": 4
+    },
+    {
       "nome": "Francisco José Casarim Rapchan",
       "slug": "francisco-jose-casarim-rapchan",
       "acoes_comuns": 3
@@ -679,8 +692,8 @@
       "acoes_comuns": 3
     },
     {
-      "nome": "Alessandra Aguiar Vilarinho",
-      "slug": "alessandra-aguiar-vilarinho",
+      "nome": "Giordana dos Santos Sperandio",
+      "slug": "giordana-dos-santos-sperandio",
       "acoes_comuns": 3
     },
     {
@@ -691,6 +704,11 @@
     {
       "nome": "Tatiane Policário Chagas",
       "slug": "tatiane-policario-chagas",
+      "acoes_comuns": 3
+    },
+    {
+      "nome": "Wagner Kirmse Caldas",
+      "slug": "wagner-kirmse-caldas",
       "acoes_comuns": 3
     },
     {
@@ -734,11 +752,6 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Giordana dos Santos Sperandio",
-      "slug": "giordana-dos-santos-sperandio",
-      "acoes_comuns": 2
-    },
-    {
       "nome": "Ana Paula Klauck",
       "slug": "ana-paula-klauck",
       "acoes_comuns": 2
@@ -759,8 +772,8 @@
       "acoes_comuns": 2
     },
     {
-      "nome": "Wagner Kirmse Caldas",
-      "slug": "wagner-kirmse-caldas",
+      "nome": "Adriana Padua Lovatte",
+      "slug": "adriana-padua-lovatte",
       "acoes_comuns": 2
     },
     {
@@ -776,6 +789,11 @@
     {
       "nome": "Irene Schmidt da Silva Alves",
       "slug": "irene-schmidt-da-silva-alves",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Bruno da Fonseca Chevitarese",
+      "slug": "bruno-da-fonseca-chevitarese",
       "acoes_comuns": 2
     },
     {
@@ -821,6 +839,11 @@
     {
       "nome": "Kamila Maria Vieira Pralon",
       "slug": "kamila-maria-vieira-pralon",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Guilherme Borges Cabral",
+      "slug": "guilherme-borges-cabral",
       "acoes_comuns": 2
     },
     {
@@ -984,11 +1007,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Adriana Padua Lovatte",
-      "slug": "adriana-padua-lovatte",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Cláudia Ribeiro de Moraes",
       "slug": "claudia-ribeiro-de-moraes",
       "acoes_comuns": 1
@@ -1111,11 +1129,6 @@
     {
       "nome": "Julio Cesar da Silva",
       "slug": "julio-cesar-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Bruno da Fonseca Chevitarese",
-      "slug": "bruno-da-fonseca-chevitarese",
       "acoes_comuns": 1
     },
     {
@@ -1989,13 +2002,98 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Guilherme Borges Cabral",
-      "slug": "guilherme-borges-cabral",
+      "nome": "Leila de Fátima Silva de Abreu",
+      "slug": "leila-de-fatima-silva-de-abreu",
       "acoes_comuns": 1
     },
     {
-      "nome": "Leila de Fátima Silva de Abreu",
-      "slug": "leila-de-fatima-silva-de-abreu",
+      "nome": "Pedro Henrique Albani Nunes",
+      "slug": "pedro-henrique-albani-nunes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Misael Rosario Ghiotti",
+      "slug": "misael-rosario-ghiotti",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leonardo Gabriel de Santana Pereira",
+      "slug": "leonardo-gabriel-de-santana-pereira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Bryan Roberto Batista de Souza",
+      "slug": "bryan-roberto-batista-de-souza",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Pedro Henrique Mascarenhas Paglioni",
+      "slug": "pedro-henrique-mascarenhas-paglioni",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Miguel de Almeida",
+      "slug": "miguel-de-almeida",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rafael Donna Altoé",
+      "slug": "rafael-donna-altoe",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ridenil Ferreira Pereira",
+      "slug": "ridenil-ferreira-pereira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Kael Luciano de Souza",
+      "slug": "kael-luciano-de-souza",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Gustavo Firme Fiorot",
+      "slug": "gustavo-firme-fiorot",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Gabriel dos Reis de Jesus",
+      "slug": "gabriel-dos-reis-de-jesus",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Davi Miguel Dias Godinho",
+      "slug": "davi-miguel-dias-godinho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leonardo dos Santos Barbosa",
+      "slug": "leonardo-dos-santos-barbosa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Kevin Gomes Matos",
+      "slug": "kevin-gomes-matos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Yatra Sarlo Venzi",
+      "slug": "yatra-sarlo-venzi",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Matheus Ferreira de Souza Alves",
+      "slug": "matheus-ferreira-de-souza-alves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Miguel Alves Hamerla Vaz",
+      "slug": "miguel-alves-hamerla-vaz",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Brunella Barreiro Souza Vinha",
+      "slug": "brunella-barreiro-souza-vinha",
       "acoes_comuns": 1
     },
     {

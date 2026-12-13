@@ -8,10 +8,10 @@
   "coordenador_acao": "Emmanuel Marques Silva",
   "publico_alvo": {
     "total": 16,
-    "aprovados": 0,
+    "aprovados": 16,
     "certificados": 0,
     "situacao": {
-      "CURSANDO": 16
+      "APROVADO": 16
     }
   },
   "equipe_execucao": [

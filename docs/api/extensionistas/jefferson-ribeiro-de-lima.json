@@ -18,8 +18,8 @@
       "titulo": "APEXT 2026 – Atendimentos Personalizados e Monitorias de Extensão Tecnológica",
       "tipo": "Projeto",
       "ano": "2026",
-      "n": 2,
-      "pub": 0
+      "n": 102,
+      "pub": 65
     }
   ],
   "participacoes_equipe": [
@@ -61,8 +61,8 @@
       "titulo": "APEXT 2026 – Atendimentos Personalizados e Monitorias de Extensão Tecnológica",
       "tipo": "Projeto",
       "ano": "2026",
-      "n": 2,
-      "pub": 0,
+      "n": 102,
+      "pub": 65,
       "funcoes": [
         "COORDENADOR(A)"
       ]
@@ -98,9 +98,9 @@
       "pub": 0
     }
   ],
-  "imp_coord": 0,
+  "imp_coord": 65,
   "imp_eq": 136,
-  "impacto": 136,
+  "impacto": 201,
   "temas": [
     {
       "tema": "Captação e ingresso",
@@ -171,6 +171,11 @@
       "acoes_comuns": 2
     },
     {
+      "nome": "Bruno da Fonseca Chevitarese",
+      "slug": "bruno-da-fonseca-chevitarese",
+      "acoes_comuns": 2
+    },
+    {
       "nome": "Eglalciane de Lyrio Tongo",
       "slug": "eglalciane-de-lyrio-tongo",
       "acoes_comuns": 2
@@ -183,6 +188,26 @@
     {
       "nome": "Mafe Mattos",
       "slug": "mafe-mattos",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Giordana dos Santos Sperandio",
+      "slug": "giordana-dos-santos-sperandio",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Wagner Kirmse Caldas",
+      "slug": "wagner-kirmse-caldas",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Alessandra Aguiar Vilarinho",
+      "slug": "alessandra-aguiar-vilarinho",
+      "acoes_comuns": 2
+    },
+    {
+      "nome": "Guilherme Borges Cabral",
+      "slug": "guilherme-borges-cabral",
       "acoes_comuns": 2
     },
     {
@@ -398,11 +423,6 @@
     {
       "nome": "Julio Cesar da Silva",
       "slug": "julio-cesar-da-silva",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Bruno da Fonseca Chevitarese",
-      "slug": "bruno-da-fonseca-chevitarese",
       "acoes_comuns": 1
     },
     {
@@ -936,21 +956,6 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Giordana dos Santos Sperandio",
-      "slug": "giordana-dos-santos-sperandio",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Wagner Kirmse Caldas",
-      "slug": "wagner-kirmse-caldas",
-      "acoes_comuns": 1
-    },
-    {
-      "nome": "Alessandra Aguiar Vilarinho",
-      "slug": "alessandra-aguiar-vilarinho",
-      "acoes_comuns": 1
-    },
-    {
       "nome": "Maxine Amorim Silva Gois",
       "slug": "maxine-amorim-silva-gois",
       "acoes_comuns": 1
@@ -1121,13 +1126,103 @@
       "acoes_comuns": 1
     },
     {
-      "nome": "Guilherme Borges Cabral",
-      "slug": "guilherme-borges-cabral",
+      "nome": "Leila de Fátima Silva de Abreu",
+      "slug": "leila-de-fatima-silva-de-abreu",
       "acoes_comuns": 1
     },
     {
-      "nome": "Leila de Fátima Silva de Abreu",
-      "slug": "leila-de-fatima-silva-de-abreu",
+      "nome": "Pedro Henrique Albani Nunes",
+      "slug": "pedro-henrique-albani-nunes",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Misael Rosario Ghiotti",
+      "slug": "misael-rosario-ghiotti",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leonardo Gabriel de Santana Pereira",
+      "slug": "leonardo-gabriel-de-santana-pereira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Bryan Roberto Batista de Souza",
+      "slug": "bryan-roberto-batista-de-souza",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Pedro Henrique Mascarenhas Paglioni",
+      "slug": "pedro-henrique-mascarenhas-paglioni",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Miguel de Almeida",
+      "slug": "miguel-de-almeida",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Rafael Donna Altoé",
+      "slug": "rafael-donna-altoe",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Adriana Padua Lovatte",
+      "slug": "adriana-padua-lovatte",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Ridenil Ferreira Pereira",
+      "slug": "ridenil-ferreira-pereira",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Kael Luciano de Souza",
+      "slug": "kael-luciano-de-souza",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Gustavo Firme Fiorot",
+      "slug": "gustavo-firme-fiorot",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Gabriel dos Reis de Jesus",
+      "slug": "gabriel-dos-reis-de-jesus",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Davi Miguel Dias Godinho",
+      "slug": "davi-miguel-dias-godinho",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Leonardo dos Santos Barbosa",
+      "slug": "leonardo-dos-santos-barbosa",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Kevin Gomes Matos",
+      "slug": "kevin-gomes-matos",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Yatra Sarlo Venzi",
+      "slug": "yatra-sarlo-venzi",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Matheus Ferreira de Souza Alves",
+      "slug": "matheus-ferreira-de-souza-alves",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Miguel Alves Hamerla Vaz",
+      "slug": "miguel-alves-hamerla-vaz",
+      "acoes_comuns": 1
+    },
+    {
+      "nome": "Brunella Barreiro Souza Vinha",
+      "slug": "brunella-barreiro-souza-vinha",
       "acoes_comuns": 1
     }
   ]

@@ -334,17 +334,17 @@
     },
     {
       "ano": "2022",
-      "atividade_id": "17191",
-      "acao_id": "4034",
-      "atividade": "Oficina de Design Sprint",
-      "pub": 2
-    },
-    {
-      "ano": "2022",
       "atividade_id": "13928",
       "acao_id": "4034",
       "atividade": "SmartIdea - Validação de Problemas e Ideias",
       "pub": 1
+    },
+    {
+      "ano": "2022",
+      "atividade_id": "17191",
+      "acao_id": "4034",
+      "atividade": "Oficina de Design Sprint",
+      "pub": 2
     },
     {
       "ano": "2022",
@@ -362,13 +362,6 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "1524",
-      "acao_id": "708",
-      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
-      "pub": 15
-    },
-    {
-      "ano": "2016",
       "atividade_id": "1523",
       "acao_id": "708",
       "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
@@ -376,16 +369,16 @@
     },
     {
       "ano": "2016",
-      "atividade_id": "10014",
-      "acao_id": "730",
-      "atividade": "Assessoria Técnica do projeto de Pré-Incubação denominado “Somartech GRS: Gerenciamento de Riscos e Segurança”",
-      "pub": 0
+      "atividade_id": "1524",
+      "acao_id": "708",
+      "atividade": "Curso de Pré-Incubação para Empreendedores – Modalidade Competências Empreendedoras",
+      "pub": 15
     },
     {
       "ano": "2016",
-      "atividade_id": "10343",
-      "acao_id": "901",
-      "atividade": "Expositor: Apresentação de Projetos do LEDS no Sebrae StartupSummit 2019",
+      "atividade_id": "10014",
+      "acao_id": "730",
+      "atividade": "Assessoria Técnica do projeto de Pré-Incubação denominado “Somartech GRS: Gerenciamento de Riscos e Segurança”",
       "pub": 0
     },
     {
@@ -397,9 +390,30 @@
     },
     {
       "ano": "2016",
+      "atividade_id": "10343",
+      "acao_id": "901",
+      "atividade": "Expositor: Apresentação de Projetos do LEDS no Sebrae StartupSummit 2019",
+      "pub": 0
+    },
+    {
+      "ano": "2016",
       "atividade_id": "2297",
       "acao_id": "901",
       "atividade": "LEDS – Laboratório de Extensão em Desenvolvimento de Soluções",
+      "pub": 0
+    },
+    {
+      "ano": "2016",
+      "atividade_id": "2127",
+      "acao_id": "912",
+      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
+      "pub": 3
+    },
+    {
+      "ano": "2016",
+      "atividade_id": "2128",
+      "acao_id": "912",
+      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
       "pub": 0
     },
     {
@@ -415,20 +429,6 @@
       "acao_id": "912",
       "atividade": "Banca de Apresentação do Trabalho Final de Curso do aluno Renahn Pazini Marim",
       "pub": 0
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "2128",
-      "acao_id": "912",
-      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-      "pub": 0
-    },
-    {
-      "ano": "2016",
-      "atividade_id": "2127",
-      "acao_id": "912",
-      "atividade": "Curso de Pré-Incubação de Empreendimentos – modalidade Residência",
-      "pub": 3
     }
   ],
   "imp_coord": 45,

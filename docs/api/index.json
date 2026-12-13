@@ -14,11 +14,12 @@
     "api/extensionistas/todos.json",
     "api/extensionistas/<slug>.json",
     "api/sem-participacao.json",
-    "api/pendencias-relatorio.json"
+    "api/pendencias-relatorio.json",
+    "api/curadoria_relatorio.json"
   ],
   "acoes": 207,
-  "atividades": 586,
-  "extensionistas": 788,
-  "alunos_unicos": 5256,
-  "total_publico": 9524
+  "atividades": 592,
+  "extensionistas": 805,
+  "alunos_unicos": 5282,
+  "total_publico": 9598
 }

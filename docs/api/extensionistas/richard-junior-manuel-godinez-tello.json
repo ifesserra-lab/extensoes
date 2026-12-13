@@ -249,13 +249,6 @@
     },
     {
       "ano": "2018",
-      "atividade_id": "9596",
-      "acao_id": "2021",
-      "atividade": "Minicurso: Ideias para brincar: Programando com Arduino e Raspberry Pi na Semana Nacional de Ciência e Tecnologia 2019",
-      "pub": 29
-    },
-    {
-      "ano": "2018",
       "atividade_id": "6521",
       "acao_id": "2021",
       "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
@@ -267,6 +260,13 @@
       "acao_id": "2021",
       "atividade": "Minicurso: Introdução ao Arduino e Microcontroladores",
       "pub": 30
+    },
+    {
+      "ano": "2018",
+      "atividade_id": "9596",
+      "acao_id": "2021",
+      "atividade": "Minicurso: Ideias para brincar: Programando com Arduino e Raspberry Pi na Semana Nacional de Ciência e Tecnologia 2019",
+      "pub": 29
     },
     {
       "ano": "2018",
@@ -312,16 +312,16 @@
     },
     {
       "ano": "2020",
-      "atividade_id": "21062",
+      "atividade_id": "19126",
       "acao_id": "3140",
-      "atividade": "Equipe de organização do SCAI 2025",
+      "atividade": "27th Brazilian Symposium on Formal Methods",
       "pub": 0
     },
     {
       "ano": "2020",
-      "atividade_id": "19126",
+      "atividade_id": "21062",
       "acao_id": "3140",
-      "atividade": "27th Brazilian Symposium on Formal Methods",
+      "atividade": "Equipe de organização do SCAI 2025",
       "pub": 0
     },
     {
@@ -340,6 +340,20 @@
     },
     {
       "ano": "2023",
+      "atividade_id": "17035",
+      "acao_id": "4655",
+      "atividade": "Palestra \"Robótica, Programação e Simulações: desenvolvendo o pensamento computacional nas aulas\"",
+      "pub": 80
+    },
+    {
+      "ano": "2023",
+      "atividade_id": "17038",
+      "acao_id": "4655",
+      "atividade": "Oficina \"Introdução aos Sistemas Microcontrolados: uso do Arduino e ESP32\"",
+      "pub": 5
+    },
+    {
+      "ano": "2023",
       "atividade_id": "17046",
       "acao_id": "4655",
       "atividade": "Semana Nacional de Ciência e Tecnologia do IFES campus Serra",
@@ -354,20 +368,6 @@
     },
     {
       "ano": "2023",
-      "atividade_id": "17038",
-      "acao_id": "4655",
-      "atividade": "Oficina \"Introdução aos Sistemas Microcontrolados: uso do Arduino e ESP32\"",
-      "pub": 5
-    },
-    {
-      "ano": "2023",
-      "atividade_id": "17035",
-      "acao_id": "4655",
-      "atividade": "Palestra \"Robótica, Programação e Simulações: desenvolvendo o pensamento computacional nas aulas\"",
-      "pub": 80
-    },
-    {
-      "ano": "2023",
       "atividade_id": "19698",
       "acao_id": "4655",
       "atividade": "Construindo Juntos no LabMaker Serra: Uma proposta de Educação com Sustentabilidade",
@@ -375,17 +375,17 @@
     },
     {
       "ano": "2024",
-      "atividade_id": "21813",
-      "acao_id": "5086",
-      "atividade": "Minicurso: Treinamento em Robótica",
-      "pub": 9
-    },
-    {
-      "ano": "2024",
       "atividade_id": "20161",
       "acao_id": "5086",
       "atividade": "I Torneio e Mostra Tecnológica de Robótica do Ifes - Campus Serra (TMTR)",
       "pub": 51
+    },
+    {
+      "ano": "2024",
+      "atividade_id": "21813",
+      "acao_id": "5086",
+      "atividade": "Minicurso: Treinamento em Robótica",
+      "pub": 9
     },
     {
       "ano": "2024",

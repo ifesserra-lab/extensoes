@@ -4,18 +4,18 @@
     "medida": "atendimentos",
     "crumb_all": "Todos os temas",
     "colors": {
-      "Programa": "var(--c2)",
-      "Evento": "var(--c3)",
-      "Projeto": "var(--c4)",
       "Curso": "var(--c1)",
-      "Programa em Rede": "var(--c2)"
+      "Evento": "var(--c3)",
+      "Programa": "var(--c2)",
+      "Programa em Rede": "var(--c2)",
+      "Projeto": "var(--c4)"
     },
     "labels": {
-      "Programa": "Programa",
-      "Evento": "Evento",
-      "Projeto": "Projeto",
       "Curso": "Curso",
-      "Programa em Rede": "Programa em Rede"
+      "Evento": "Evento",
+      "Programa": "Programa",
+      "Programa em Rede": "Programa em Rede",
+      "Projeto": "Projeto"
     },
     "groups": [
       {
@@ -73,7 +73,7 @@
           ],
           [
             "Projeto",
-            82
+            156
           ]
         ]
       },
@@ -411,6 +411,11 @@
           "v": 74
         },
         {
+          "t": "APEXT 2026 – Atendimentos Personalizados e Monitorias de Ext",
+          "c": "Projeto",
+          "v": 74
+        },
+        {
           "t": "Matemática na Rede",
           "c": "Curso",
           "v": 34
@@ -515,7 +520,7 @@
       "Empreendedorismo e incubação": 4,
       "Cultura e arte": 5,
       "Mulheres e inclusão": 1,
-      "Captação e ingresso": 2,
+      "Captação e ingresso": 1,
       "Robótica e cultura maker": 3
     }
   },
@@ -637,8 +642,8 @@
     {
       "tema": "Captação e ingresso",
       "acoes": 9,
-      "publico": 1156,
-      "pessoas": 1147,
+      "publico": 1230,
+      "pessoas": 1210,
       "coordenadores": [
         {
           "nome": "Paulo Cezar Camargo Guedes",

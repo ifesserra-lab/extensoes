@@ -151,8 +151,8 @@
       "termino": "31/12/2026",
       "ultimo": "nunca enviado",
       "pendente": true,
-      "pub": 0,
-      "eq": 2
+      "pub": 65,
+      "eq": 26
     },
     {
       "acao_id": "6336",
